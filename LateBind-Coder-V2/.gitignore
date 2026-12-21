@@ -1,0 +1,12 @@
+*.pt
+*.tmp
+/bench-*/
+/gpu50m/
+/cpu5m/
+/run*/
+/results*/
+/train.jsonl
+/test.jsonl
+/dev.jsonl
+/vocab.json
+__pycache__/

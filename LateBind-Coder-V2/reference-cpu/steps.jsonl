@@ -1,0 +1,16 @@
+{"step": 1, "source": "oci", "nonpad": 1945, "padded": 2048, "seen": 1945, "answers": 1124, "lr": 0.00065, "late": 6.613769054412842, "transformer": 6.783146858215332, "elapsed_s": 1.0714650209993124}
+{"step": 2, "source": "mix", "nonpad": 1778, "padded": 2048, "seen": 3723, "answers": 1941, "lr": 0.00065, "transformer": 5.318865776062012, "late": 4.987501621246338, "elapsed_s": 2.0601856369994493}
+{"step": 3, "source": "oci", "nonpad": 1900, "padded": 2016, "seen": 5623, "answers": 2923, "lr": 0.00065, "late": 6.3502984046936035, "transformer": 6.051556587219238, "elapsed_s": 3.0073885539986804}
+{"step": 4, "source": "mbpp", "nonpad": 1874, "padded": 2000, "seen": 7497, "answers": 3999, "lr": 0.00065, "transformer": 6.131441593170166, "late": 5.77217435836792, "elapsed_s": 4.046111206000205}
+{"step": 5, "source": "oci", "nonpad": 1861, "padded": 2048, "seen": 9358, "answers": 4749, "lr": 0.00065, "late": 5.368434906005859, "transformer": 5.533366680145264, "elapsed_s": 5.2530920219996915}
+{"step": 6, "source": "mix", "nonpad": 1853, "padded": 2016, "seen": 11211, "answers": 5499, "lr": 0.00065, "transformer": 4.854734897613525, "late": 4.527672290802002, "elapsed_s": 6.475369694000619}
+{"step": 7, "source": "oci", "nonpad": 1833, "padded": 1920, "seen": 13044, "answers": 6429, "lr": 0.00065, "late": 5.71499490737915, "transformer": 5.729135036468506, "elapsed_s": 7.610582170000271}
+{"step": 8, "source": "mix", "nonpad": 1846, "padded": 2048, "seen": 14890, "answers": 7110, "lr": 0.00065, "transformer": 4.441287040710449, "late": 4.323622226715088, "elapsed_s": 8.778568009000082}
+{"step": 9, "source": "oci", "nonpad": 1815, "padded": 1920, "seen": 16705, "answers": 8196, "lr": 0.00065, "late": 5.5231194496154785, "transformer": 5.535731792449951, "elapsed_s": 9.888466522999806}
+{"step": 10, "source": "mix", "nonpad": 1840, "padded": 2048, "seen": 18545, "answers": 8988, "lr": 0.00065, "transformer": 3.9431145191192627, "late": 3.474057912826538, "elapsed_s": 11.096378813999763}
+{"step": 11, "source": "oci", "nonpad": 1858, "padded": 1936, "seen": 20403, "answers": 9976, "lr": 0.00065, "late": 5.121157169342041, "transformer": 5.136987686157227, "elapsed_s": 12.313890211000398}
+{"step": 12, "source": "mbpp", "nonpad": 1917, "padded": 2048, "seen": 22320, "answers": 11112, "lr": 0.00065, "transformer": 5.183952331542969, "late": 5.068761348724365, "elapsed_s": 13.635143313998924}
+{"step": 13, "source": "oci", "nonpad": 1866, "padded": 2016, "seen": 24186, "answers": 11919, "lr": 0.00065, "late": 4.601880073547363, "transformer": 4.727635383605957, "elapsed_s": 14.732295166999393}
+{"step": 14, "source": "mix", "nonpad": 1834, "padded": 2048, "seen": 26020, "answers": 12703, "lr": 0.00065, "transformer": 3.3533501625061035, "late": 2.981713056564331, "elapsed_s": 15.825815238998985}
+{"step": 15, "source": "oci", "nonpad": 1946, "padded": 2048, "seen": 27966, "answers": 13602, "lr": 0.00065, "late": 4.645556926727295, "transformer": 4.7295613288879395, "elapsed_s": 16.77846995299842}
+{"step": 16, "source": "mix", "nonpad": 1860, "padded": 2016, "seen": 29826, "answers": 14345, "lr": 0.00065, "transformer": 3.4430758953094482, "late": 3.1497445106506348, "elapsed_s": 17.758338145997186}

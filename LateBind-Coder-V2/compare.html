@@ -1,0 +1,31 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline'">
+<title>LateBind-Coder V2 · 训练时间估算</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5ef;color:#193838;font:16px/1.6 system-ui,sans-serif}main{max-width:870px;margin:auto;padding:42px 22px}
+header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding-bottom:18px;border-bottom:1px solid #cbd6cb;font-size:13px}
+h1{font-size:clamp(26px,5vw,37px);margin:24px 0 6px;line-height:1.25}p{margin:4px 0;color:#48625e}small{color:#4c6762}section{border:1px solid #d0d9cf;border-radius:12px;padding:21px;background:#fff;margin:20px 0}h2{font-size:18px;margin:0 0 10px}select,input{font:inherit;padding:7px 10px;max-width:100%;border:1px solid #bacdc6;background:white;border-radius:6px;color:inherit}input[type=file]{width:100%;margin:10px 0}label{display:block;font-size:14px}strong{font-size:23px}code{background:#eef1e9;padding:2px 4px}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:right;padding:10px 4px;border-bottom:1px solid #dae2da}th:first-child,td:first-child{text-align:left}th{color:#54716b}.a,.b{background:#ebf0ec;border-radius:5px;overflow:hidden;margin:5px 0 10px}.a div,.b div{background:#007667;height:11px;width:100%}.b div{background:#344d88;width:0}#info{color:#305b86;margin:12px 0;font-size:14px}footer{font-size:13px;color:#59706b}b{font-weight:650}@media(max-width:480px){main{padding:20px 13px}section{padding:16px}strong{font-size:19px}header{gap:3px}}
+</style></head><body><main>
+<header><b>LateBind / Coder V2</b><span>两版各 7,137,920 参数</span></header>
+<h1>两版一起训练，要多久？</h1><p>比较 LateBind 与 Transformer 跑完同一批数据所需的合计时间。预算按每个模型的非填充输入 token 数计算。</p>
+<section><div class="row"><b>每版预算</b><select aria-label="预算" id="amt"><option value="1000000">100 万</option><option value="5000000" selected>500 万</option><option value="50000000">5,000 万</option><option value="100000000">1 亿</option></select></div>
+<div class="row"><b>CPU · 5 线程</b><strong id="time"></strong></div><div class="a"><div id="cb"></div></div>
+<div class="row"><b>AutoDL GPU</b><strong id="gt">等待读入实测值</strong></div><div class="b"><div id="gb"></div></div>
+<div id="info"></div><small>CPU 和 GPU 估算均按短测线性外推，不计环境启动、存盘、评测与数据准备。</small></section>
+<section><h2>用自己的 GPU 测一次</h2><p>在 AutoDL 终端解压 V2 包，进入项目目录并运行 <code>bash start.sh cuda</code>。将新目录中的测速文件下载到本地，在这里读取。</p>
+<label>选择测速产生的 summary.json<input type="file" id="file" accept=".json"></label>
+<label>或填入同样 16 个计时步骤的合计秒数 <input id="secs" type="number" min="0.001" step="any" placeholder="实测秒数"></label><small>本页离线计算，不联网，不会启动实例或上传文件。</small>
+</section><section><h2>不同预算的合计时长</h2><table><thead><tr><th>每版输入</th><th>CPU</th><th>GPU</th></tr></thead><tbody id="data"></tbody></table></section>
+<footer>CPU 参考实测使用 3 步预热和 16 个计时步骤。两版依次更新，每版 29,826 个非填充输入 token，合计 17.758 秒。批次上限约 2,048 个位置。短测无法说明最终代码正确率。GPU 若支持 BF16，默认使用混合精度，CPU 默认 FP32。</footer></main>
+<script>
+const $=x=>document.getElementById(x),cpu=17.758338145997186,n=29826,fmt=s=>s<60?s.toFixed(1)+' 秒':s<3600?(s/60).toFixed(1)+' 分钟':(s/3600).toFixed(2)+' 小时';
+function update(){
+ let g=Number($('secs').value),t=Number($('amt').value),m=Math.max(cpu,g);
+ $('time').textContent=fmt(cpu*t/n);$('gt').textContent=g>0?fmt(g*t/n):'等待读入实测值';
+ $('cb').style.width=100*cpu/m+'%';$('gb').style.width=100*Math.max(g,0)/m+'%';
+ $('info').textContent=g>0?'这次测得的 GPU 训练吞吐为 CPU 的 '+(cpu/g).toFixed(2)+' 倍。':'GPU 未测，先保留空值。';
+ $('data').replaceChildren();for(let option of $('amt').options){const tr=document.createElement('tr');for(let value of [option.text,fmt(cpu*option.value/n),g>0?fmt(g*option.value/n):'待测']){const td=document.createElement('td');td.textContent=value;tr.append(td)}$('data').append(tr)}
+}
+$('file').onchange=async()=>{try{const r=JSON.parse(await $('file').files[0].text());if(r.mode!=='bench'||r.measured!==n||r.steps!==16||!(r.peak_cuda_MiB>0)||!(r.pair_seconds>0))throw Error();$('secs').value=r.pair_seconds;update();$('info').textContent+=' 峰值已分配显存 '+r.peak_cuda_MiB+' MiB。'}catch(e){$('secs').value='';update();$('info').textContent='文件不匹配。请使用默认 V2 GPU 短测的 summary.json。'}}
+$('secs').oninput=update;$('amt').onchange=update;update()
+</script></body></html>

@@ -1,0 +1,19 @@
+{
+ "mode": "bench",
+ "device": "cpu",
+ "threads": 5,
+ "seed": 2702,
+ "tokens": 1000000,
+ "batch_tokens": 2048,
+ "steps": 16,
+ "save_every": 250,
+ "lr": 0.00065,
+ "out": "../workD/timing",
+ "resume": false,
+ "precision": "auto",
+ "actual_bf16": false,
+ "torch": "2.6.0+cpu",
+ "params": 7137920,
+ "hardware": "CPU",
+ "data_id": "be9d334b10c468b9e8342dac97587006995ecd58bfe2fa9c63977ab57c6e61d0"
+}

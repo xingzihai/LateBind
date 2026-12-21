@@ -1,0 +1,21 @@
+{
+ "mode": "bench",
+ "seen": 29826,
+ "measured": 29826,
+ "supervised": 14345,
+ "steps": 16,
+ "pair_seconds": 17.758338145997186,
+ "seconds_per_model": {
+  "late": 8.48385948300529,
+  "transformer": 9.26298163300089
+ },
+ "wall_in_loop": 21.581813152000905,
+ "pair_progress_tokens_s": 1679.5490521010786,
+ "peak_cuda_MiB": null,
+ "estimated_hours_for_both": {
+  "1000000": 0.165,
+  "5000000": 0.827,
+  "50000000": 8.269,
+  "100000000": 16.539
+ }
+}
