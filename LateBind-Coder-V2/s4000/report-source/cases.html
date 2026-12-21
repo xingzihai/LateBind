@@ -1,0 +1,58 @@
+<div id="cases">
+<div class="sectiontag">INTERACTIVE APPENDIX　/　逐题复核</div>
+<h2>把两份答案放在一起看</h2>
+<p>选择分组或筛选胜负，展开题目查看原始代码。绿色标识 LateBind，紫色标识 Transformer。题目下方显示通过用例数及裁判记录，未运行的剩余用例不计为通过。</p>
+<div id="filters">
+<select id="set" aria-label="选择评测集">
+<option value="new">独立新题 · 96 题</option><option value="all">全部记录</option>
+<option value="A">A · 数字外推</option><option value="B">B · 规则组合</option><option value="C">C · 实用函数</option>
+<option value="D">D · 第二套改写</option><option value="E">E · 参数改名</option>
+<option value="controlled">原包 · 组合原题</option><option value="reworded">原包 · 同义改写</option><option value="mbpp">原包 · MBPP</option>
+<option value="dev">开发集复跑</option><option value="names">追加 · 四套改名</option>
+</select>
+<select id="outcome" aria-label="按胜负筛选">
+<option value="any">全部结果</option><option value="l">仅 LateBind 通过</option>
+<option value="t">仅 Transformer 通过</option><option value="both">两版均通过</option>
+<option value="none">两版均失败</option></select>
+<input type="search" id="search" placeholder="题号、题面或代码" aria-label="查找题号题面或代码">
+</div>
+<div class="row rule"><b id="count"></b><span id="index"></span></div>
+<div id="items"></div>
+<div class="row"><button id="prev">← 上一页</button><a href="#cases">回到筛选器 ↑</a><button id="next">下一页 →</button></div>
+<div class="box">独立新题按每题 32 例评分。D、E 和追加改名复用相同底层题目，原包主评测与开发集采用各自原始用例。组合题不同变体不能合并计算为新题通过率。参考函数只用于事后复核。</div>
+</div>
+<script type="application/json" id="data">__RECORDS__</script>
+<script>
+const rows=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id);
+let i=0;
+const make=(tag,cls='',s='')=>{let e=document.createElement(tag);e.className=cls;e.textContent=s;return e};
+function render(){
+ let kind=$('set').value, k=$('outcome').value, q=$('search').value.toLowerCase().trim();
+ let hits=rows.filter(r=>(kind==='all'||(kind==='new'&&['A','B','C'].includes(r.g))||r.g===kind)
+ &&(k==='any'||k===(r.l[0]?(r.t[0]?'both':'l'):(r.t[0]?'t':'none')))
+ &&(!q||[r.id,r.task,r.l[1],r.t[1]].join(' ').toLowerCase().includes(q)));
+ $('items').replaceChildren();
+ $('count').textContent=hits.length+' 条记录　L 通过 '+hits.filter(x=>x.l[0]).length+'　T 通过 '+hits.filter(x=>x.t[0]).length;
+ $('prev').disabled=i<=0;$('next').disabled=(i+1)*12>=hits.length;
+ $('index').textContent=hits.length?'第 '+(i+1)+' / '+Math.ceil(hits.length/12)+' 页':'';
+ if(!hits.length)$('items').append(make('p','note','没有匹配记录，请换一个筛选条件。'));
+ for(const r of hits.slice(i*12,i*12+12)){
+  const det=make('details'),sm=make('summary'),grid=make('div','grid');
+  sm.append(make('span','tag',r.id+'　'),document.createTextNode(r.task));
+  const status=u=>(u[0]?'通过':'未通过')+(u[2]?' · '+u[2]:'');
+  sm.append(make('small','', 'LateBind　'+status(r.l)+'　　 Transformer　'+status(r.t)));
+  for(const [n,v,z] of [['LateBind',r.l,false],['Transformer',r.t,true]]){
+    const block=make('div','snip'+(z?' alt':''));
+    block.append(make('h4',z?'b':'a',n+'　'+status(v)),make('pre','',v[1]));grid.append(block)
+  }
+  det.append(sm,grid);
+  if(r.ref){const ref=make('details'),refhead=make('summary','','查看参考解');ref.append(refhead,make('pre','',r.ref));det.append(ref)}
+  $('items').append(det);
+ }
+}
+for(const el of ['set','outcome','search'])$(el).addEventListener('input',()=>{i=0;render()});
+$('next').onclick=()=>{i++;render();$('cases').scrollIntoView()};
+$('prev').onclick=()=>{i--;render();$('cases').scrollIntoView()};
+render();
+</script>

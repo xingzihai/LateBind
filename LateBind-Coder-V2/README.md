@@ -1,5 +1,9 @@
 # LateBind-Coder V2
 
+**已完成 S4000 训练与对照评测。** [下载实验报告](s4000/LateBind-Coder-V2-Report.pdf) · [获取两份权重、原始日志和独立盲测包](s4000/README.md) · [摩尔线程训练包](s4000/LateBind-S4000-V2.zip)
+
+下方命令针对原有 CPU / NVIDIA CUDA 版本。摩尔线程 MUSA 请使用上面的 S4000 归档。
+
 本分支提供两套各 7,137,920 参数的 Python 代码生成模型和同数据训练脚本。使用一个 GPU 依次更新两个模型。项目不会连到云控制台、创建实例或自动关机。当前发布包已做 CPU 验证，尚无实机 CUDA 测量。
 
 ## 在 AutoDL 跑一轮

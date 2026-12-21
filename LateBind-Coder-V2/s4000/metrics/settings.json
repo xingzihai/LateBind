@@ -1,0 +1,14 @@
+{
+  "experiment": "LateBind-Coder-V2-MUSA-v1",
+  "device": "musa:0",
+  "seed": 2702,
+  "tokens": 50000000,
+  "batch_tokens": 2048,
+  "params_each": 7137920,
+  "peak_lr": 0.00065,
+  "precision": "fp32",
+  "torch": "2.11.0.post1",
+  "torch_musa": "2.11.0.post1+b431668",
+  "hardware": "MTT S4000",
+  "data_id": "be9d334b10c468b9e8342dac97587006995ecd58bfe2fa9c63977ab57c6e61d0"
+}

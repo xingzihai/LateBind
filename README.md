@@ -1,5 +1,13 @@
 # LateBind
 
+## LateBind-Coder V2 · Python 代码生成
+
+[实验归档与权重还原](LateBind-Coder-V2/s4000/README.md) · [实验报告 PDF](LateBind-Coder-V2/s4000/LateBind-Coder-V2-Report.pdf) · [原始结果](LateBind-Coder-V2/s4000/results.zip) · [训练与评测](LateBind-Coder-V2/README.md)
+
+在 MTT S4000 上完成两版各 714 万参数的同预算训练。128 路解码吞吐提升 22.1%，独立新题通过 6/96，对照为 7/96。完整结论、代码和复现说明见实验归档。
+
+## LateBind-Poetry V4
+
 **用 714 万参数写古典诗词曲。** LateBind-Poetry V4 在落笔前先构思四段，写出首句后再调整后文。仓库同时提供 V3 和 V4，方便用同一道题比较两版作品。
 
 [下载完整项目](https://github.com/xingzihai/LateBind/archive/refs/heads/main.zip) · [创作选读](LateBind-Poetry-V4/实例.md) · [评测数据](LateBind-Poetry-V4/对比.md) · [模型与训练说明](LateBind-Poetry-V4/README.md)

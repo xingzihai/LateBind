@@ -1,0 +1,5 @@
+*.zip binary
+*.pdf binary
+weights/*.part* binary
+*.json -text
+*.html -text
