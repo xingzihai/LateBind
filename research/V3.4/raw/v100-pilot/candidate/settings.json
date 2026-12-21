@@ -1,0 +1,24 @@
+{
+  "arm": "candidate",
+  "seed": 2702,
+  "tokens": 1000000,
+  "batch_tokens": 2048,
+  "lr": 0.00065,
+  "interval": 1000000,
+  "precision": "fp32",
+  "deterministic": true,
+  "device": "cuda",
+  "torch": "2.12.1+cu126",
+  "hardware": "Tesla V100-SXM2-16GB",
+  "python": "3.14.4",
+  "cuda": "12.6",
+  "params": 7137920,
+  "data_id": "05018fc35fe09bf99824e1d647fc316da9aae1a1a6720abb4066f0accc5d78f4",
+  "pack_id": "2e4e7ffe457944eb705c81901830fb05084aeff66c7a59611f5294f33a8b10a7",
+  "code": {
+    "pair.py": "b8a092c02f963a08af4c2aa4f4713b2e0db70a5adc709ac683f2b02a3d01f577",
+    "model.py": "7902a83c8399a772ecf8f49689c08b45530165265d331e52a89c7f195cef4d1d",
+    "dataset.py": "ab663675c228d6b55c65a68992efbb4b8ffb93c718c57f1e7dc8cfb126979ee5",
+    "train.py": "5c451e95d225c6e0bb719c2af88978f813db88dd489f52382fbeaa67580a7067"
+  }
+}

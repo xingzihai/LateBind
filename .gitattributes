@@ -3,3 +3,6 @@
 *.npz binary
 *.part* binary
 *.csv -text
+
+research/V3.4/raw/** -text
+research/V3.4/samples/*.jsonl -text

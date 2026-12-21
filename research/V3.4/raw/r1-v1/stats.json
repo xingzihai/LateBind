@@ -1,0 +1,93 @@
+{
+  "verified_rules": 4232,
+  "normalized_answers": 4264,
+  "new_train_shapes": 14,
+  "heldout_shapes": 6,
+  "shared_train_shapes_with_v2": 8,
+  "stats": {
+    "oci": {
+      "rows": 12827,
+      "base_ids": 4553,
+      "token_sequences": 12827,
+      "distinct_input_tokens": 1802606,
+      "trainer_nonpad": 1802606,
+      "corpus_without_eos": 1790576,
+      "supervised": 1031221,
+      "fraction": 0.5720723219605394,
+      "length_p50_p95_max": [
+        130,
+        267,
+        320
+      ],
+      "over_320": 0
+    },
+    "v2-mix": {
+      "rows": 50064,
+      "base_ids": 2257,
+      "token_sequences": 50064,
+      "distinct_input_tokens": 2462747,
+      "trainer_nonpad": 2462747,
+      "corpus_without_eos": 2415120,
+      "supervised": 1034700,
+      "fraction": 0.420140599095238,
+      "length_p50_p95_max": [
+        48,
+        64,
+        77
+      ],
+      "over_320": 0
+    },
+    "mbpp-train": {
+      "rows": 466,
+      "base_ids": 156,
+      "token_sequences": 466,
+      "distinct_input_tokens": 34469,
+      "trainer_nonpad": 34469,
+      "corpus_without_eos": 34032,
+      "supervised": 18338,
+      "fraction": 0.5320142736952044,
+      "length_p50_p95_max": [
+        69,
+        124,
+        164
+      ],
+      "over_320": 0
+    },
+    "r1-filter": {
+      "rows": 16672,
+      "base_ids": 4168,
+      "token_sequences": 16672,
+      "distinct_input_tokens": 953738,
+      "trainer_nonpad": 953738,
+      "corpus_without_eos": 939764,
+      "supervised": 406328,
+      "fraction": 0.4260373393950959,
+      "length_p50_p95_max": [
+        59,
+        70,
+        72
+      ],
+      "over_320": 0
+    }
+  },
+  "dev": {
+    "iid": {
+      "rows": 32,
+      "bases": 32
+    },
+    "shift": {
+      "rows": 64,
+      "bases": 32
+    },
+    "composition": {
+      "rows": 32,
+      "bases": 32
+    },
+    "family": {
+      "rows": 32,
+      "bases": 32
+    }
+  },
+  "control": "be9d334b10c468b9e8342dac97587006995ecd58bfe2fa9c63977ab57c6e61d0",
+  "candidate": "05018fc35fe09bf99824e1d647fc316da9aae1a1a6720abb4066f0accc5d78f4"
+}

@@ -1,0 +1,44 @@
+{
+  "hashes": {
+    "vocab.json": "8add83bc60dd0005ff014d2ca72d0a7d90620f78618efeef18579fdf92a2388e",
+    "batches.jsonl": "86aa1e6c084861349c1742918f6bf3d184517ffecea6f2b79fd24413ede6923b",
+    "exercises.jsonl": "69f38de42baf9726d34f9f27c4cb316d1dcba70712e6ad1724146ffc2bc1e62f",
+    "train-names.json": "5a34b73f33820c9d95e337f0c7fbe78299d71932c3d03782d13e98dd76a08cbb",
+    "verified.jsonl": "4413b6ee1448b36a2cb2f478a5ea9113e61a693ca2510463218c88f62dde0295",
+    "external.jsonl": "d48581563929a9485df92692159a86e909836c143cb2cc5726150ba0f039412f"
+  },
+  "source": "460ac87da95008208ed6e4bb0d69243c3ce43508e2b7d31f307ad4689d67be77",
+  "stats": {
+    "oci": {
+      "rows": 12827,
+      "inputs": 1707404,
+      "answers": 987542
+    },
+    "mix": {
+      "rows": 66736,
+      "inputs": 3319008,
+      "answers": 1432468
+    },
+    "mbpp": {
+      "rows": 466,
+      "inputs": 31104,
+      "answers": 16370
+    },
+    "pairs": {
+      "rows": 560,
+      "inputs": 42964,
+      "answers": 16584
+    },
+    "strides": {
+      "rows": 8192,
+      "inputs": 534528,
+      "answers": 210944
+    },
+    "educational": {
+      "rows": 14812,
+      "inputs": 1746350,
+      "answers": 988522
+    }
+  },
+  "educational_source": "59cc262e240140ca265655a8d14d2a0f28139164a8e532294308692408095759"
+}

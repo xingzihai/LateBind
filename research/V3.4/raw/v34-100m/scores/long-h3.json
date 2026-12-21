@@ -1,0 +1,250 @@
+{
+  "sha256": "478631e576904f432e9ba5ee034700b573a35f913e668cb4a3d0fbb432529aff",
+  "suite": "97e22205894fe2a0735eb347654feab7a9864197bc3736036e12fc93e0a3ee31",
+  "harness": "04876f903079a0a36f28466823363d6f4896ac7c4346bb0e4f6c33d5a7d553c2",
+  "results": {
+    "h3-ring_counter": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 5,
+        "cases": 256,
+        "parsed": 7,
+        "reads_all": 4,
+        "eos": 8,
+        "reasons": {
+          "syntax": 1,
+          "wrong": 3,
+          "TypeError": 4
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 4,
+        "cases": 256,
+        "parsed": 7,
+        "reads_all": 1,
+        "eos": 7,
+        "reasons": {
+          "wrong": 2,
+          "syntax": 1,
+          "TypeError": 4,
+          "NameError": 1
+        }
+      },
+      "both_transformer": 0
+    },
+    "h3-indexed_gather": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 3,
+        "cases": 256,
+        "parsed": 8,
+        "reads_all": 5,
+        "eos": 8,
+        "reasons": {
+          "TypeError": 5,
+          "wrong": 2,
+          "AttributeError": 1
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 26,
+        "cases": 256,
+        "parsed": 6,
+        "reads_all": 3,
+        "eos": 8,
+        "reasons": {
+          "wrong": 5,
+          "syntax": 2,
+          "TypeError": 1
+        }
+      },
+      "both_transformer": 0
+    },
+    "h3-binary_runs": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 40,
+        "cases": 256,
+        "parsed": 7,
+        "reads_all": 7,
+        "eos": 7,
+        "reasons": {
+          "wrong": 6,
+          "TypeError": 1,
+          "syntax": 1
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 39,
+        "cases": 256,
+        "parsed": 8,
+        "reads_all": 8,
+        "eos": 8,
+        "reasons": {
+          "wrong": 4,
+          "UnboundLocalError": 1,
+          "TypeError": 3
+        }
+      },
+      "both_transformer": 0
+    },
+    "h3-box_geometry": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 1,
+        "cases": 256,
+        "parsed": 6,
+        "reads_all": 5,
+        "eos": 8,
+        "reasons": {
+          "wrong": 4,
+          "syntax": 2,
+          "NameError": 1,
+          "TypeError": 1
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 1,
+        "cases": 256,
+        "parsed": 6,
+        "reads_all": 3,
+        "eos": 7,
+        "reasons": {
+          "TypeError": 3,
+          "wrong": 3,
+          "syntax": 2
+        }
+      },
+      "both_transformer": 0
+    },
+    "h3-center_deviation": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 22,
+        "cases": 256,
+        "parsed": 7,
+        "reads_all": 6,
+        "eos": 8,
+        "reasons": {
+          "wrong": 6,
+          "TypeError": 1,
+          "syntax": 1
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 14,
+        "cases": 256,
+        "parsed": 7,
+        "reads_all": 4,
+        "eos": 8,
+        "reasons": {
+          "wrong": 6,
+          "AttributeError": 1,
+          "syntax": 1
+        }
+      },
+      "both_transformer": 0
+    },
+    "h3-join_strings": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 4,
+        "cases": 256,
+        "parsed": 7,
+        "reads_all": 5,
+        "eos": 8,
+        "reasons": {
+          "wrong": 3,
+          "TypeError": 2,
+          "syntax": 1,
+          "AttributeError": 2
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 2,
+        "cases": 256,
+        "parsed": 7,
+        "reads_all": 5,
+        "eos": 8,
+        "reasons": {
+          "wrong": 5,
+          "TypeError": 2,
+          "syntax": 1
+        }
+      },
+      "both_transformer": 0
+    },
+    "h3-walk": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 17,
+        "cases": 256,
+        "parsed": 6,
+        "reads_all": 6,
+        "eos": 8,
+        "reasons": {
+          "syntax": 2,
+          "ValueError": 1,
+          "wrong": 4,
+          "TypeError": 1
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 20,
+        "cases": 256,
+        "parsed": 8,
+        "reads_all": 8,
+        "eos": 8,
+        "reasons": {
+          "wrong": 6,
+          "TypeError": 1,
+          "KeyError": 1
+        }
+      },
+      "both_transformer": 0
+    },
+    "h3-progression": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 26,
+        "cases": 256,
+        "parsed": 6,
+        "reads_all": 3,
+        "eos": 8,
+        "reasons": {
+          "syntax": 2,
+          "TypeError": 2,
+          "wrong": 4
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 21,
+        "cases": 256,
+        "parsed": 8,
+        "reads_all": 5,
+        "eos": 8,
+        "reasons": {
+          "TypeError": 6,
+          "wrong": 2
+        }
+      },
+      "both_transformer": 0
+    }
+  }
+}

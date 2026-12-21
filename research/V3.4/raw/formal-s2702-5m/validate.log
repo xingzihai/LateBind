@@ -1,0 +1,12 @@
+2026-12-21T10:35:34+00:00
+<project>/.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:362: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+{'prepare': 0.9913533333474334, 'transfer': 0.17535221879446303, 'late_forward_backward': 33.227397072986754, 'late_clip': 1.857223749955968, 'late_update': 0.6809188333439428, 'transformer_forward_backward': 35.96093329156247, 'transformer_clip': 1.8028537500072161, 'transformer_update': 0.680769291705019} 75.37680154170326
+<project>/.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:362: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+<project>/.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:362: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+<project>/.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:362: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+Resume at 23, matched all 51 steps
+2026-12-21T10:36:20+00:00

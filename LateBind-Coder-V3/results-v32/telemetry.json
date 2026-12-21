@@ -1,0 +1,39 @@
+{
+  "C": {
+    "n": 240,
+    "maximum": 49.0,
+    "median": 48.0,
+    "mean": 47.829166666666666
+  },
+  "W": {
+    "n": 240,
+    "maximum": 210.88,
+    "median": 185.31,
+    "mean": 176.2495
+  },
+  "MiB": {
+    "n": 240,
+    "maximum": 1779.0,
+    "median": 1779.0,
+    "mean": 1775.25
+  },
+  "busy": {
+    "n": 240,
+    "maximum": 92.0,
+    "median": 91.0,
+    "mean": 86.05833333333334
+  },
+  "MHz": {
+    "n": 240,
+    "maximum": 1530.0,
+    "median": 1530.0,
+    "mean": 1528.1833333333334
+  },
+  "ecc_uncorrectable": {
+    "n": 240,
+    "maximum": 0.0,
+    "median": 0.0,
+    "mean": 0.0
+  },
+  "wall_seconds": 757.0
+}

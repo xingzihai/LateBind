@@ -1,0 +1,3 @@
+{"step": 1, "source": "oci", "nonpad": 1945, "padded": 2048, "seen": 1945, "answers": 1124, "lr": 0.000512126612232617, "late": 7.814377307891846, "transformer": 7.902395725250244, "elapsed_s": 1.4063893320126226}
+{"step": 2, "source": "mix", "nonpad": 1859, "padded": 2048, "seen": 3804, "answers": 1949, "lr": 0.00021167419077160738, "transformer": 7.168916702270508, "late": 6.969849109649658, "elapsed_s": 2.701096878008684}
+{"step": 3, "source": "oci", "nonpad": 1900, "padded": 2016, "seen": 5704, "answers": 2931, "lr": 7.8e-05, "late": 6.825325012207031, "transformer": 6.910820007324219, "elapsed_s": 4.243030099009047}

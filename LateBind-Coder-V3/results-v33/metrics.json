@@ -1,0 +1,3363 @@
+{
+  "pilots": {
+    "2702": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "base": 31,
+        "both_plan_base": 31
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "base": 31,
+        "both_plan_base": 31
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "base": 30,
+        "both_plan_base": 30
+      },
+      "composition": {
+        "n": 32,
+        "late": 31,
+        "transformer": 32,
+        "both": 31,
+        "neither": 0,
+        "base": 32,
+        "both_plan_base": 31
+      },
+      "family": {
+        "n": 32,
+        "late": 24,
+        "transformer": 0,
+        "both": 0,
+        "neither": 8,
+        "base": 22,
+        "both_plan_base": 20
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "base": 31,
+        "both_plan_base": 31
+      },
+      "two": {
+        "n": 32,
+        "late": 9,
+        "transformer": 31,
+        "both": 9,
+        "neither": 1,
+        "base": 24,
+        "both_plan_base": 6
+      },
+      "swap": {
+        "n": 32,
+        "late": 22,
+        "transformer": 30,
+        "both": 21,
+        "neither": 1,
+        "base": 24,
+        "both_plan_base": 18
+      },
+      "new-short": {
+        "n": 32,
+        "late": 31,
+        "transformer": 32,
+        "both": 31,
+        "neither": 0,
+        "base": 30,
+        "both_plan_base": 30
+      },
+      "new-prose": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "base": 32,
+        "both_plan_base": 32
+      },
+      "new-reverse": {
+        "n": 32,
+        "late": 26,
+        "transformer": 30,
+        "both": 24,
+        "neither": 0,
+        "base": 25,
+        "both_plan_base": 22
+      },
+      "new": {
+        "n": 96,
+        "late": 89,
+        "transformer": 94,
+        "both": 87,
+        "neither": 0,
+        "base": 87,
+        "both_plan_base": 84
+      },
+      "all3": {
+        "n": 32,
+        "late": 25,
+        "transformer": 30,
+        "both": 24,
+        "neither": 1,
+        "base": 25,
+        "both_plan_base": 22
+      },
+      "joint": {
+        "n": 32,
+        "late": 0,
+        "transformer": 30,
+        "both": 0,
+        "neither": 2,
+        "base": 24,
+        "both_plan_base": 0
+      },
+      "all4": {
+        "n": 32,
+        "late": 25,
+        "transformer": 30,
+        "both": 24,
+        "neither": 1,
+        "base": 25,
+        "both_plan_base": 22
+      }
+    },
+    "2703": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "base": 32,
+        "both_plan_base": 32
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "base": 32,
+        "both_plan_base": 32
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 32,
+        "transformer": 30,
+        "both": 30,
+        "neither": 0,
+        "base": 30,
+        "both_plan_base": 30
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "base": 32,
+        "both_plan_base": 32
+      },
+      "family": {
+        "n": 32,
+        "late": 32,
+        "transformer": 0,
+        "both": 0,
+        "neither": 0,
+        "base": 30,
+        "both_plan_base": 30
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "base": 32,
+        "both_plan_base": 32
+      },
+      "two": {
+        "n": 32,
+        "late": 13,
+        "transformer": 27,
+        "both": 13,
+        "neither": 5,
+        "base": 2,
+        "both_plan_base": 1
+      },
+      "swap": {
+        "n": 32,
+        "late": 31,
+        "transformer": 28,
+        "both": 28,
+        "neither": 1,
+        "base": 25,
+        "both_plan_base": 25
+      },
+      "new-short": {
+        "n": 32,
+        "late": 30,
+        "transformer": 30,
+        "both": 30,
+        "neither": 2,
+        "base": 30,
+        "both_plan_base": 30
+      },
+      "new-prose": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "base": 32,
+        "both_plan_base": 32
+      },
+      "new-reverse": {
+        "n": 32,
+        "late": 10,
+        "transformer": 26,
+        "both": 9,
+        "neither": 5,
+        "base": 18,
+        "both_plan_base": 8
+      },
+      "new": {
+        "n": 96,
+        "late": 72,
+        "transformer": 88,
+        "both": 71,
+        "neither": 7,
+        "base": 80,
+        "both_plan_base": 70
+      },
+      "all3": {
+        "n": 32,
+        "late": 10,
+        "transformer": 24,
+        "both": 9,
+        "neither": 7,
+        "base": 18,
+        "both_plan_base": 8
+      },
+      "joint": {
+        "n": 32,
+        "late": 13,
+        "transformer": 27,
+        "both": 13,
+        "neither": 5,
+        "base": 1,
+        "both_plan_base": 1
+      },
+      "all4": {
+        "n": 32,
+        "late": 10,
+        "transformer": 24,
+        "both": 9,
+        "neither": 7,
+        "base": 18,
+        "both_plan_base": 8
+      }
+    },
+    "2704": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "base": 32,
+        "both_plan_base": 32
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "base": 32,
+        "both_plan_base": 32
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 30,
+        "transformer": 32,
+        "both": 30,
+        "neither": 0,
+        "base": 32,
+        "both_plan_base": 30
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "base": 32,
+        "both_plan_base": 32
+      },
+      "family": {
+        "n": 32,
+        "late": 25,
+        "transformer": 30,
+        "both": 24,
+        "neither": 1,
+        "base": 8,
+        "both_plan_base": 8
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "base": 32,
+        "both_plan_base": 32
+      },
+      "two": {
+        "n": 32,
+        "late": 29,
+        "transformer": 27,
+        "both": 26,
+        "neither": 2,
+        "base": 32,
+        "both_plan_base": 29
+      },
+      "swap": {
+        "n": 32,
+        "late": 2,
+        "transformer": 23,
+        "both": 1,
+        "neither": 8,
+        "base": 32,
+        "both_plan_base": 2
+      },
+      "new-short": {
+        "n": 32,
+        "late": 30,
+        "transformer": 32,
+        "both": 30,
+        "neither": 0,
+        "base": 32,
+        "both_plan_base": 30
+      },
+      "new-prose": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "base": 32,
+        "both_plan_base": 32
+      },
+      "new-reverse": {
+        "n": 32,
+        "late": 28,
+        "transformer": 16,
+        "both": 14,
+        "neither": 2,
+        "base": 27,
+        "both_plan_base": 27
+      },
+      "new": {
+        "n": 96,
+        "late": 90,
+        "transformer": 80,
+        "both": 76,
+        "neither": 2,
+        "base": 91,
+        "both_plan_base": 89
+      },
+      "all3": {
+        "n": 32,
+        "late": 26,
+        "transformer": 16,
+        "both": 14,
+        "neither": 4,
+        "base": 27,
+        "both_plan_base": 25
+      },
+      "joint": {
+        "n": 32,
+        "late": 1,
+        "transformer": 23,
+        "both": 0,
+        "neither": 8,
+        "base": 32,
+        "both_plan_base": 1
+      },
+      "all4": {
+        "n": 32,
+        "late": 26,
+        "transformer": 16,
+        "both": 14,
+        "neither": 4,
+        "base": 27,
+        "both_plan_base": 25
+      }
+    }
+  },
+  "curve": {
+    "10002246": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "composition": {
+        "n": 32,
+        "late": 30,
+        "transformer": 32,
+        "both": 30,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 22,
+        "transformer": 19,
+        "both": 18,
+        "neither": 9
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "two": {
+        "n": 32,
+        "late": 10,
+        "transformer": 31,
+        "both": 10,
+        "neither": 1
+      },
+      "swap": {
+        "n": 32,
+        "late": 17,
+        "transformer": 31,
+        "both": 17,
+        "neither": 1
+      },
+      "new-short": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-prose": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-reverse": {
+        "n": 32,
+        "late": 32,
+        "transformer": 31,
+        "both": 31,
+        "neither": 0
+      },
+      "new": {
+        "n": 96,
+        "late": 96,
+        "transformer": 95,
+        "both": 95,
+        "neither": 0
+      },
+      "all3": {
+        "n": 32,
+        "late": 32,
+        "transformer": 31,
+        "both": 31,
+        "neither": 0
+      },
+      "joint": {
+        "n": 32,
+        "late": 10,
+        "transformer": 31,
+        "both": 10,
+        "neither": 1
+      },
+      "all4": {
+        "n": 32,
+        "late": 32,
+        "transformer": 31,
+        "both": 31,
+        "neither": 0
+      }
+    },
+    "20003197": {
+      "iid": {
+        "n": 32,
+        "late": 31,
+        "transformer": 32,
+        "both": 31,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 31,
+        "transformer": 32,
+        "both": 31,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 31,
+        "transformer": 32,
+        "both": 31,
+        "neither": 0
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-short": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-prose": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-reverse": {
+        "n": 32,
+        "late": 8,
+        "transformer": 32,
+        "both": 8,
+        "neither": 0
+      },
+      "new": {
+        "n": 96,
+        "late": 72,
+        "transformer": 96,
+        "both": 72,
+        "neither": 0
+      },
+      "all3": {
+        "n": 32,
+        "late": 8,
+        "transformer": 32,
+        "both": 8,
+        "neither": 0
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "all4": {
+        "n": 32,
+        "late": 8,
+        "transformer": 32,
+        "both": 8,
+        "neither": 0
+      }
+    },
+    "30001917": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 17,
+        "both": 17,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 32,
+        "transformer": 24,
+        "both": 24,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-short": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-prose": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-reverse": {
+        "n": 32,
+        "late": 26,
+        "transformer": 31,
+        "both": 26,
+        "neither": 1
+      },
+      "new": {
+        "n": 96,
+        "late": 90,
+        "transformer": 95,
+        "both": 90,
+        "neither": 1
+      },
+      "all3": {
+        "n": 32,
+        "late": 26,
+        "transformer": 31,
+        "both": 26,
+        "neither": 1
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "all4": {
+        "n": 32,
+        "late": 26,
+        "transformer": 31,
+        "both": 26,
+        "neither": 1
+      }
+    },
+    "40000032": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 31,
+        "transformer": 32,
+        "both": 31,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-short": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-prose": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-reverse": {
+        "n": 32,
+        "late": 19,
+        "transformer": 25,
+        "both": 17,
+        "neither": 5
+      },
+      "new": {
+        "n": 96,
+        "late": 83,
+        "transformer": 89,
+        "both": 81,
+        "neither": 5
+      },
+      "all3": {
+        "n": 32,
+        "late": 19,
+        "transformer": 25,
+        "both": 17,
+        "neither": 5
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "all4": {
+        "n": 32,
+        "late": 19,
+        "transformer": 25,
+        "both": 17,
+        "neither": 5
+      }
+    },
+    "50002639": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 30,
+        "transformer": 32,
+        "both": 30,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-short": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-prose": {
+        "n": 32,
+        "late": 30,
+        "transformer": 32,
+        "both": 30,
+        "neither": 0
+      },
+      "new-reverse": {
+        "n": 32,
+        "late": 14,
+        "transformer": 31,
+        "both": 14,
+        "neither": 1
+      },
+      "new": {
+        "n": 96,
+        "late": 76,
+        "transformer": 95,
+        "both": 76,
+        "neither": 1
+      },
+      "all3": {
+        "n": 32,
+        "late": 14,
+        "transformer": 31,
+        "both": 14,
+        "neither": 1
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "all4": {
+        "n": 32,
+        "late": 14,
+        "transformer": 31,
+        "both": 14,
+        "neither": 1
+      }
+    },
+    "60001737": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 31,
+        "transformer": 32,
+        "both": 31,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-short": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-prose": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-reverse": {
+        "n": 32,
+        "late": 22,
+        "transformer": 32,
+        "both": 22,
+        "neither": 0
+      },
+      "new": {
+        "n": 96,
+        "late": 86,
+        "transformer": 96,
+        "both": 86,
+        "neither": 0
+      },
+      "all3": {
+        "n": 32,
+        "late": 22,
+        "transformer": 32,
+        "both": 22,
+        "neither": 0
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "all4": {
+        "n": 32,
+        "late": 22,
+        "transformer": 32,
+        "both": 22,
+        "neither": 0
+      }
+    },
+    "70000583": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 30,
+        "transformer": 28,
+        "both": 26,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-short": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-prose": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-reverse": {
+        "n": 32,
+        "late": 11,
+        "transformer": 32,
+        "both": 11,
+        "neither": 0
+      },
+      "new": {
+        "n": 96,
+        "late": 75,
+        "transformer": 96,
+        "both": 75,
+        "neither": 0
+      },
+      "all3": {
+        "n": 32,
+        "late": 11,
+        "transformer": 32,
+        "both": 11,
+        "neither": 0
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "all4": {
+        "n": 32,
+        "late": 11,
+        "transformer": 32,
+        "both": 11,
+        "neither": 0
+      }
+    },
+    "80003443": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 32,
+        "transformer": 28,
+        "both": 28,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-short": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-prose": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-reverse": {
+        "n": 32,
+        "late": 14,
+        "transformer": 29,
+        "both": 13,
+        "neither": 2
+      },
+      "new": {
+        "n": 96,
+        "late": 78,
+        "transformer": 93,
+        "both": 77,
+        "neither": 2
+      },
+      "all3": {
+        "n": 32,
+        "late": 14,
+        "transformer": 29,
+        "both": 13,
+        "neither": 2
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "all4": {
+        "n": 32,
+        "late": 14,
+        "transformer": 29,
+        "both": 13,
+        "neither": 2
+      }
+    },
+    "90002502": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 32,
+        "transformer": 28,
+        "both": 28,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-short": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-prose": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-reverse": {
+        "n": 32,
+        "late": 11,
+        "transformer": 29,
+        "both": 10,
+        "neither": 2
+      },
+      "new": {
+        "n": 96,
+        "late": 75,
+        "transformer": 93,
+        "both": 74,
+        "neither": 2
+      },
+      "all3": {
+        "n": 32,
+        "late": 11,
+        "transformer": 29,
+        "both": 10,
+        "neither": 2
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "all4": {
+        "n": 32,
+        "late": 11,
+        "transformer": 29,
+        "both": 10,
+        "neither": 2
+      }
+    },
+    "100000169": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 32,
+        "transformer": 28,
+        "both": 28,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-short": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-prose": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-reverse": {
+        "n": 32,
+        "late": 13,
+        "transformer": 22,
+        "both": 12,
+        "neither": 9
+      },
+      "new": {
+        "n": 96,
+        "late": 77,
+        "transformer": 86,
+        "both": 76,
+        "neither": 9
+      },
+      "all3": {
+        "n": 32,
+        "late": 13,
+        "transformer": 22,
+        "both": 12,
+        "neither": 9
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "all4": {
+        "n": 32,
+        "late": 13,
+        "transformer": 22,
+        "both": 12,
+        "neither": 9
+      }
+    }
+  },
+  "quality": {
+    "iid": {
+      "n": 32,
+      "late": 32,
+      "transformer": 32,
+      "both": 32,
+      "neither": 0
+    },
+    "rename": {
+      "n": 32,
+      "late": 32,
+      "transformer": 32,
+      "both": 32,
+      "neither": 0
+    },
+    "rewrite": {
+      "n": 32,
+      "late": 32,
+      "transformer": 32,
+      "both": 32,
+      "neither": 0
+    },
+    "composition": {
+      "n": 32,
+      "late": 32,
+      "transformer": 32,
+      "both": 32,
+      "neither": 0
+    },
+    "family": {
+      "n": 32,
+      "late": 32,
+      "transformer": 28,
+      "both": 28,
+      "neither": 0
+    },
+    "fresh": {
+      "n": 32,
+      "late": 32,
+      "transformer": 32,
+      "both": 32,
+      "neither": 0
+    },
+    "two": {
+      "n": 32,
+      "late": 32,
+      "transformer": 32,
+      "both": 32,
+      "neither": 0
+    },
+    "swap": {
+      "n": 32,
+      "late": 32,
+      "transformer": 32,
+      "both": 32,
+      "neither": 0
+    },
+    "new-short": {
+      "n": 32,
+      "late": 32,
+      "transformer": 32,
+      "both": 32,
+      "neither": 0
+    },
+    "new-prose": {
+      "n": 32,
+      "late": 32,
+      "transformer": 32,
+      "both": 32,
+      "neither": 0
+    },
+    "new-reverse": {
+      "n": 32,
+      "late": 13,
+      "transformer": 22,
+      "both": 12,
+      "neither": 9
+    },
+    "new": {
+      "n": 96,
+      "late": 77,
+      "transformer": 86,
+      "both": 76,
+      "neither": 9
+    },
+    "all3": {
+      "n": 32,
+      "late": 13,
+      "transformer": 22,
+      "both": 12,
+      "neither": 9
+    },
+    "joint": {
+      "n": 32,
+      "late": 32,
+      "transformer": 32,
+      "both": 32,
+      "neither": 0
+    },
+    "all4": {
+      "n": 32,
+      "late": 13,
+      "transformer": 22,
+      "both": 12,
+      "neither": 9
+    },
+    "A": {
+      "n": 32,
+      "late": 15,
+      "transformer": 16,
+      "both": 11,
+      "neither": 12
+    },
+    "B": {
+      "n": 32,
+      "late": 3,
+      "transformer": 3,
+      "both": 3,
+      "neither": 29
+    },
+    "C": {
+      "n": 32,
+      "late": 0,
+      "transformer": 2,
+      "both": 0,
+      "neither": 30
+    },
+    "controlled": {
+      "n": 204,
+      "late": 202,
+      "transformer": 203,
+      "both": 202,
+      "neither": 1
+    },
+    "mbpp": {
+      "n": 126,
+      "late": 19,
+      "transformer": 22,
+      "both": 10,
+      "neither": 95
+    },
+    "reworded": {
+      "n": 204,
+      "late": 156,
+      "transformer": 154,
+      "both": 147,
+      "neither": 41
+    },
+    "h1-block_tail": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "h1-modular_histogram": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "h1-bounded_backref": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "h1-alternating_blocks": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "h1-field_truncation": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "h1-decimal_stride": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "h2-two_runs": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "h2-rank_cut": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "h2-list_splice": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "h2-cartesian": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "h2-catalog": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "h2-grid_query": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "h2-edge_marker": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "h2-intervals": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "h1": {
+      "n": 48,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 48
+    },
+    "h2": {
+      "n": 64,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 64
+    },
+    "reg": {
+      "n": 96,
+      "late": 18,
+      "transformer": 21,
+      "both": 14,
+      "neither": 71
+    },
+    "traffic": {
+      "n": 128,
+      "late": 128,
+      "transformer": 128,
+      "both": 128,
+      "neither": 0
+    }
+  },
+  "h2_delta": {
+    "observed": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "resamples": 16777216,
+    "unit": "family"
+  },
+  "h1_delta": {
+    "observed": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "resamples": 46656,
+    "unit": "family"
+  },
+  "probes": {
+    "cpuon": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 32,
+        "transformer": 28,
+        "both": 28,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-short": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-prose": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-reverse": {
+        "n": 32,
+        "late": 13,
+        "transformer": 22,
+        "both": 12,
+        "neither": 9
+      },
+      "new": {
+        "n": 96,
+        "late": 77,
+        "transformer": 86,
+        "both": 76,
+        "neither": 9
+      },
+      "all3": {
+        "n": 32,
+        "late": 13,
+        "transformer": 22,
+        "both": 12,
+        "neither": 9
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "all4": {
+        "n": 32,
+        "late": 13,
+        "transformer": 22,
+        "both": 12,
+        "neither": 9
+      }
+    },
+    "off": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 32,
+        "transformer": 28,
+        "both": 28,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-short": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-prose": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "new-reverse": {
+        "n": 32,
+        "late": 13,
+        "transformer": 22,
+        "both": 12,
+        "neither": 9
+      },
+      "new": {
+        "n": 96,
+        "late": 77,
+        "transformer": 86,
+        "both": 76,
+        "neither": 9
+      },
+      "all3": {
+        "n": 32,
+        "late": 13,
+        "transformer": 22,
+        "both": 12,
+        "neither": 9
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "all4": {
+        "n": 32,
+        "late": 13,
+        "transformer": 22,
+        "both": 12,
+        "neither": 9
+      }
+    },
+    "prior": {
+      "new-short": {
+        "n": 32,
+        "late": 6,
+        "transformer": 5,
+        "both": 3,
+        "neither": 24
+      },
+      "new-prose": {
+        "n": 32,
+        "late": 0,
+        "transformer": 0,
+        "both": 0,
+        "neither": 32
+      },
+      "new-reverse": {
+        "n": 32,
+        "late": 3,
+        "transformer": 8,
+        "both": 2,
+        "neither": 23
+      },
+      "new": {
+        "n": 96,
+        "late": 9,
+        "transformer": 13,
+        "both": 5,
+        "neither": 79
+      },
+      "all3": {
+        "n": 32,
+        "late": 0,
+        "transformer": 0,
+        "both": 0,
+        "neither": 32
+      }
+    }
+  },
+  "plan_effect": {
+    "dev32": {
+      "n": 256,
+      "cpu_matches_v100": true,
+      "changed_tokens": 0,
+      "changed_pass": 0
+    },
+    "new33": {
+      "n": 96,
+      "cpu_matches_v100": true,
+      "changed_tokens": 11,
+      "changed_pass": 0
+    }
+  },
+  "exploratory": {
+    "prior": {
+      "extra-condition": {
+        "n": 32,
+        "late": 7,
+        "transformer": 3,
+        "both": 1,
+        "neither": 23
+      },
+      "extra-result": {
+        "n": 32,
+        "late": 7,
+        "transformer": 3,
+        "both": 2,
+        "neither": 24
+      },
+      "extra-synonym": {
+        "n": 32,
+        "late": 0,
+        "transformer": 0,
+        "both": 0,
+        "neither": 32
+      },
+      "extra-exclude": {
+        "n": 32,
+        "late": 0,
+        "transformer": 0,
+        "both": 0,
+        "neither": 32
+      }
+    },
+    "long": {
+      "extra-condition": {
+        "n": 32,
+        "late": 30,
+        "transformer": 20,
+        "both": 18,
+        "neither": 0
+      },
+      "extra-result": {
+        "n": 32,
+        "late": 29,
+        "transformer": 25,
+        "both": 24,
+        "neither": 2
+      },
+      "extra-synonym": {
+        "n": 32,
+        "late": 0,
+        "transformer": 0,
+        "both": 0,
+        "neither": 32
+      },
+      "extra-exclude": {
+        "n": 32,
+        "late": 0,
+        "transformer": 0,
+        "both": 0,
+        "neither": 32
+      }
+    }
+  },
+  "raw": {
+    "iid": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "transformer": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "both_transformer": 32
+    },
+    "rename": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "transformer": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "both_transformer": 32
+    },
+    "rewrite": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "transformer": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "both_transformer": 32
+    },
+    "composition": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "transformer": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "both_transformer": 32
+    },
+    "family": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "transformer": {
+        "ok": 28,
+        "passed": 464,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 28,
+          "wrong": 4
+        }
+      },
+      "both_transformer": 28
+    },
+    "fresh": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "transformer": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "both_transformer": 32
+    },
+    "two": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "passed": 384,
+        "cases": 384,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "transformer": {
+        "ok": 32,
+        "passed": 384,
+        "cases": 384,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "both_transformer": 32
+    },
+    "swap": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "passed": 384,
+        "cases": 384,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "transformer": {
+        "ok": 32,
+        "passed": 384,
+        "cases": 384,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "both_transformer": 32
+    },
+    "new-short": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "transformer": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "both_transformer": 32
+    },
+    "new-prose": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "transformer": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "both_transformer": 32
+    },
+    "new-reverse": {
+      "n": 32,
+      "late": {
+        "ok": 13,
+        "passed": 266,
+        "cases": 512,
+        "parsed": 29,
+        "reads_all": 29,
+        "eos": 32,
+        "reasons": {
+          "wrong": 13,
+          "pass": 13,
+          "AttributeError": 1,
+          "syntax": 3,
+          "TypeError": 1,
+          "NameError": 1
+        }
+      },
+      "transformer": {
+        "ok": 22,
+        "passed": 352,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "wrong": 10,
+          "pass": 22
+        }
+      },
+      "both_transformer": 12
+    },
+    "A": {
+      "n": 32,
+      "late": {
+        "ok": 15,
+        "passed": 633,
+        "cases": 1024,
+        "parsed": 31,
+        "reads_all": 31,
+        "eos": 32,
+        "reasons": {
+          "pass": 15,
+          "wrong": 16,
+          "syntax": 1
+        }
+      },
+      "transformer": {
+        "ok": 16,
+        "passed": 628,
+        "cases": 1024,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 16,
+          "wrong": 16
+        }
+      },
+      "both_transformer": 11
+    },
+    "B": {
+      "n": 32,
+      "late": {
+        "ok": 3,
+        "passed": 291,
+        "cases": 1024,
+        "parsed": 31,
+        "reads_all": 31,
+        "eos": 32,
+        "reasons": {
+          "wrong": 28,
+          "pass": 3,
+          "syntax": 1
+        }
+      },
+      "transformer": {
+        "ok": 3,
+        "passed": 269,
+        "cases": 1024,
+        "parsed": 28,
+        "reads_all": 28,
+        "eos": 32,
+        "reasons": {
+          "wrong": 25,
+          "pass": 3,
+          "syntax": 4
+        }
+      },
+      "both_transformer": 3
+    },
+    "C": {
+      "n": 32,
+      "late": {
+        "ok": 0,
+        "passed": 177,
+        "cases": 1024,
+        "parsed": 27,
+        "reads_all": 27,
+        "eos": 32,
+        "reasons": {
+          "wrong": 18,
+          "IndexError": 3,
+          "syntax": 5,
+          "AttributeError": 1,
+          "ValueError": 2,
+          "TypeError": 3
+        }
+      },
+      "transformer": {
+        "ok": 2,
+        "passed": 169,
+        "cases": 1024,
+        "parsed": 25,
+        "reads_all": 25,
+        "eos": 32,
+        "reasons": {
+          "restricted": 1,
+          "syntax": 7,
+          "wrong": 13,
+          "ValueError": 1,
+          "TypeError": 5,
+          "IndexError": 1,
+          "NameError": 2,
+          "pass": 2
+        }
+      },
+      "both_transformer": 0
+    },
+    "controlled": {
+      "n": 204,
+      "late": {
+        "ok": 202,
+        "passed": 1806,
+        "cases": 1812,
+        "parsed": 204,
+        "reads_all": 204,
+        "eos": 204,
+        "reasons": {
+          "pass": 202,
+          "wrong": 2
+        }
+      },
+      "transformer": {
+        "ok": 203,
+        "passed": 1809,
+        "cases": 1812,
+        "parsed": 204,
+        "reads_all": 204,
+        "eos": 204,
+        "reasons": {
+          "pass": 203,
+          "wrong": 1
+        }
+      },
+      "both_transformer": 202
+    },
+    "mbpp": {
+      "n": 126,
+      "late": {
+        "ok": 19,
+        "passed": 75,
+        "cases": 378,
+        "parsed": 116,
+        "reads_all": 109,
+        "eos": 125,
+        "reasons": {
+          "TypeError": 20,
+          "syntax": 10,
+          "pass": 19,
+          "ValueError": 4,
+          "wrong": 55,
+          "NameError": 4,
+          "AttributeError": 6,
+          "IndexError": 7,
+          "KeyError": 1
+        }
+      },
+      "transformer": {
+        "ok": 22,
+        "passed": 81,
+        "cases": 378,
+        "parsed": 115,
+        "reads_all": 106,
+        "eos": 126,
+        "reasons": {
+          "AttributeError": 7,
+          "wrong": 56,
+          "pass": 22,
+          "ValueError": 3,
+          "TypeError": 19,
+          "syntax": 11,
+          "NameError": 4,
+          "IndexError": 3,
+          "restricted": 1
+        }
+      },
+      "both_transformer": 10
+    },
+    "reworded": {
+      "n": 204,
+      "late": {
+        "ok": 156,
+        "passed": 1401,
+        "cases": 1812,
+        "parsed": 202,
+        "reads_all": 202,
+        "eos": 204,
+        "reasons": {
+          "pass": 156,
+          "wrong": 44,
+          "TypeError": 2,
+          "syntax": 2
+        }
+      },
+      "transformer": {
+        "ok": 154,
+        "passed": 1383,
+        "cases": 1812,
+        "parsed": 202,
+        "reads_all": 202,
+        "eos": 204,
+        "reasons": {
+          "pass": 154,
+          "wrong": 45,
+          "syntax": 2,
+          "TypeError": 3
+        }
+      },
+      "both_transformer": 147
+    },
+    "h1-block_tail": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 7,
+        "cases": 256,
+        "parsed": 6,
+        "reads_all": 6,
+        "eos": 7,
+        "reasons": {
+          "wrong": 4,
+          "syntax": 2,
+          "AttributeError": 1,
+          "TypeError": 1
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 9,
+        "cases": 256,
+        "parsed": 5,
+        "reads_all": 5,
+        "eos": 7,
+        "reasons": {
+          "wrong": 4,
+          "syntax": 3,
+          "TypeError": 1
+        }
+      },
+      "both_transformer": 0
+    },
+    "h1-modular_histogram": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 0,
+        "cases": 256,
+        "parsed": 8,
+        "reads_all": 8,
+        "eos": 8,
+        "reasons": {
+          "wrong": 8
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 0,
+        "cases": 256,
+        "parsed": 5,
+        "reads_all": 5,
+        "eos": 8,
+        "reasons": {
+          "wrong": 4,
+          "TypeError": 1,
+          "syntax": 3
+        }
+      },
+      "both_transformer": 0
+    },
+    "h1-bounded_backref": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 21,
+        "cases": 256,
+        "parsed": 7,
+        "reads_all": 7,
+        "eos": 8,
+        "reasons": {
+          "wrong": 7,
+          "syntax": 1
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 25,
+        "cases": 256,
+        "parsed": 7,
+        "reads_all": 7,
+        "eos": 8,
+        "reasons": {
+          "wrong": 7,
+          "syntax": 1
+        }
+      },
+      "both_transformer": 0
+    },
+    "h1-alternating_blocks": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 0,
+        "cases": 256,
+        "parsed": 6,
+        "reads_all": 6,
+        "eos": 7,
+        "reasons": {
+          "UnboundLocalError": 1,
+          "AttributeError": 3,
+          "syntax": 2,
+          "wrong": 2
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 11,
+        "cases": 256,
+        "parsed": 5,
+        "reads_all": 5,
+        "eos": 7,
+        "reasons": {
+          "wrong": 5,
+          "syntax": 3
+        }
+      },
+      "both_transformer": 0
+    },
+    "h1-field_truncation": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 16,
+        "cases": 256,
+        "parsed": 6,
+        "reads_all": 6,
+        "eos": 8,
+        "reasons": {
+          "wrong": 6,
+          "syntax": 2
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 28,
+        "cases": 256,
+        "parsed": 8,
+        "reads_all": 8,
+        "eos": 8,
+        "reasons": {
+          "wrong": 8
+        }
+      },
+      "both_transformer": 0
+    },
+    "h1-decimal_stride": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 17,
+        "cases": 256,
+        "parsed": 8,
+        "reads_all": 8,
+        "eos": 8,
+        "reasons": {
+          "wrong": 6,
+          "TypeError": 2
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 17,
+        "cases": 256,
+        "parsed": 8,
+        "reads_all": 8,
+        "eos": 8,
+        "reasons": {
+          "wrong": 5,
+          "TypeError": 3
+        }
+      },
+      "both_transformer": 0
+    },
+    "h2-two_runs": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 0,
+        "cases": 256,
+        "parsed": 6,
+        "reads_all": 0,
+        "eos": 8,
+        "reasons": {
+          "TypeError": 5,
+          "syntax": 2,
+          "NameError": 1
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 4,
+        "cases": 256,
+        "parsed": 6,
+        "reads_all": 2,
+        "eos": 8,
+        "reasons": {
+          "TypeError": 3,
+          "NameError": 1,
+          "syntax": 2,
+          "wrong": 1,
+          "AttributeError": 1
+        }
+      },
+      "both_transformer": 0
+    },
+    "h2-rank_cut": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 0,
+        "cases": 256,
+        "parsed": 7,
+        "reads_all": 6,
+        "eos": 8,
+        "reasons": {
+          "AttributeError": 2,
+          "wrong": 3,
+          "TypeError": 2,
+          "syntax": 1
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 16,
+        "cases": 256,
+        "parsed": 6,
+        "reads_all": 6,
+        "eos": 8,
+        "reasons": {
+          "syntax": 2,
+          "wrong": 5,
+          "TypeError": 1
+        }
+      },
+      "both_transformer": 0
+    },
+    "h2-list_splice": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 2,
+        "cases": 256,
+        "parsed": 5,
+        "reads_all": 1,
+        "eos": 8,
+        "reasons": {
+          "syntax": 3,
+          "TypeError": 2,
+          "NameError": 1,
+          "IndexError": 1,
+          "wrong": 1
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 3,
+        "cases": 256,
+        "parsed": 6,
+        "reads_all": 0,
+        "eos": 8,
+        "reasons": {
+          "wrong": 1,
+          "TypeError": 3,
+          "syntax": 2,
+          "IndexError": 1,
+          "NameError": 1
+        }
+      },
+      "both_transformer": 0
+    },
+    "h2-cartesian": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 14,
+        "cases": 256,
+        "parsed": 6,
+        "reads_all": 5,
+        "eos": 8,
+        "reasons": {
+          "syntax": 2,
+          "NameError": 2,
+          "TypeError": 3,
+          "wrong": 1
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 19,
+        "cases": 256,
+        "parsed": 7,
+        "reads_all": 4,
+        "eos": 7,
+        "reasons": {
+          "NameError": 2,
+          "wrong": 2,
+          "TypeError": 3,
+          "syntax": 1
+        }
+      },
+      "both_transformer": 0
+    },
+    "h2-catalog": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 0,
+        "cases": 256,
+        "parsed": 7,
+        "reads_all": 5,
+        "eos": 7,
+        "reasons": {
+          "syntax": 1,
+          "AttributeError": 1,
+          "NameError": 2,
+          "TypeError": 1,
+          "wrong": 2,
+          "KeyError": 1
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 9,
+        "cases": 256,
+        "parsed": 6,
+        "reads_all": 4,
+        "eos": 6,
+        "reasons": {
+          "wrong": 3,
+          "syntax": 2,
+          "KeyError": 1,
+          "AttributeError": 2
+        }
+      },
+      "both_transformer": 0
+    },
+    "h2-grid_query": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 3,
+        "cases": 256,
+        "parsed": 6,
+        "reads_all": 3,
+        "eos": 8,
+        "reasons": {
+          "wrong": 3,
+          "NameError": 1,
+          "TypeError": 2,
+          "syntax": 2
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 4,
+        "cases": 256,
+        "parsed": 4,
+        "reads_all": 2,
+        "eos": 6,
+        "reasons": {
+          "IndexError": 1,
+          "syntax": 4,
+          "wrong": 3
+        }
+      },
+      "both_transformer": 0
+    },
+    "h2-edge_marker": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 18,
+        "cases": 256,
+        "parsed": 7,
+        "reads_all": 6,
+        "eos": 8,
+        "reasons": {
+          "TypeError": 1,
+          "syntax": 1,
+          "IndexError": 2,
+          "AttributeError": 1,
+          "wrong": 2,
+          "ValueError": 1
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 34,
+        "cases": 256,
+        "parsed": 7,
+        "reads_all": 6,
+        "eos": 8,
+        "reasons": {
+          "TypeError": 2,
+          "syntax": 1,
+          "wrong": 3,
+          "IndexError": 2
+        }
+      },
+      "both_transformer": 0
+    },
+    "h2-intervals": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "passed": 24,
+        "cases": 256,
+        "parsed": 5,
+        "reads_all": 1,
+        "eos": 8,
+        "reasons": {
+          "wrong": 2,
+          "syntax": 3,
+          "TypeError": 2,
+          "NameError": 1
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 1,
+        "cases": 256,
+        "parsed": 6,
+        "reads_all": 2,
+        "eos": 8,
+        "reasons": {
+          "UnboundLocalError": 1,
+          "syntax": 2,
+          "wrong": 3,
+          "TypeError": 2
+        }
+      },
+      "both_transformer": 0
+    }
+  },
+  "training": {
+    "steps": 26548,
+    "seen": 100000169,
+    "supervised": 47979128,
+    "pair_seconds": 759.6565814120295,
+    "pair_progress_tokens_s": 131638.65284247565,
+    "process_peak_MiB": 797.20556640625,
+    "buckets": 19,
+    "fallback": 0,
+    "sha256": {
+      "late.pt": "f607639a15313f209addfbfdc9f5adcaa19dabd508374958785cd5a2d517fdd1",
+      "pair.pt": "e9ad223305a8c847e18e6732260d9e0c914fd2731ea2165cb8b228f3edd591b0",
+      "snapshot-100000169.pt": "c1efc7d2bb97cda21b47154f7cd3740fcb83acd24b9ae34cf5367e561d8dfc31",
+      "snapshot-10002246.pt": "e458b909e2d206433bec25eb9d0144b1553b69196ef7b5f69e898432d7a23bbf",
+      "snapshot-20003197.pt": "39ecee6807bb4843a2132d1655512cbf8ef2e577b869bc11fbc6376f8ff27882",
+      "snapshot-30001917.pt": "8fa7c33a52eda9a0b9c518b3a8a85a447e615b4f37f03a4966445d244e18271a",
+      "snapshot-40000032.pt": "86305f6f4288db6a3d553963e7d34d29480511c537e0b05a0a5f971a960797e9",
+      "snapshot-50002639.pt": "3402d846d99ba5b9876c6e082c64e4af9abf1c6f0b53f2b4ae8fa3413ecab6ba",
+      "snapshot-60001737.pt": "f856c12c667abb5193d9336b4703570d4017449b70c0b03a96da1b324fcd7f02",
+      "snapshot-70000583.pt": "64d72c9060681e8b0f782f449b4dbe9a2dd30e3d341f1f58a816ce13a877da62",
+      "snapshot-80003443.pt": "4aea3458f0e2a1c5f1d546157e707432c9e3a55f3facb126a7e59e3904b303ac",
+      "snapshot-90002502.pt": "900461b95cdb6ee8f968a844c6bc6dc5d3ef26df5426ecf3f06c138baf86a2b8",
+      "transformer.pt": "ee647b2c4d9cf9ba297c2bab29d0d44c8d323c0955d514cabd81347a1ffd3dff"
+    }
+  },
+  "telemetry": {
+    "C": {
+      "n": 249,
+      "maximum": 48.0,
+      "median": 48.0,
+      "mean": 47.562248995983936
+    },
+    "W": {
+      "n": 249,
+      "maximum": 206.6,
+      "median": 183.13,
+      "mean": 179.05975903614458
+    },
+    "MiB": {
+      "n": 249,
+      "maximum": 1869.0,
+      "median": 1869.0,
+      "mean": 1867.0722891566265
+    },
+    "busy": {
+      "n": 249,
+      "maximum": 93.0,
+      "median": 92.0,
+      "mean": 89.32128514056225
+    },
+    "MHz": {
+      "n": 249,
+      "maximum": 1530.0,
+      "median": 1530.0,
+      "mean": 1530.0
+    },
+    "ecc_uncorrectable": {
+      "n": 249,
+      "maximum": 0.0,
+      "median": 0.0,
+      "mean": 0.0
+    },
+    "wall_seconds": 789.0
+  },
+  "speed": {
+    "1": {
+      "late": {
+        "tps": 170.10103363620203,
+        "tps_all": [
+          172.8,
+          175.1,
+          166.0,
+          168.4,
+          153.1,
+          171.8
+        ],
+        "ms_per_step": 5.879431218753931,
+        "cache_KiB": 335.0,
+        "request_s": 9.271337435194436,
+        "ttft": 9.349506500257121,
+        "p50": 107.79075350092171,
+        "p95": 123.8649679999071,
+        "avg_tokens": 17.666666666666668,
+        "eos": 6,
+        "total": 6,
+        "p99": 123.8649679999071,
+        "extra_MiB": 0.6943359375
+      },
+      "transformer": {
+        "tps": 143.1271358475504,
+        "tps_all": [
+          144.8,
+          143.7,
+          142.5,
+          144.5,
+          140.9,
+          141.6
+        ],
+        "ms_per_step": 6.986924395827525,
+        "cache_KiB": 925.0,
+        "request_s": 7.599213764689289,
+        "ttft": 7.382528000562161,
+        "p50": 131.54653950005013,
+        "p95": 153.0080310003541,
+        "avg_tokens": 17.666666666666668,
+        "eos": 6,
+        "total": 6,
+        "p99": 153.0080310003541,
+        "extra_MiB": 1.1005859375
+      }
+    },
+    "8": {
+      "late": {
+        "tps": 1342.84932014295,
+        "tps_all": [
+          1359.2,
+          1343.8,
+          1341.9,
+          1330.6,
+          1345.3,
+          1341.6
+        ],
+        "ms_per_step": 5.957484260420642,
+        "cache_KiB": 335.0,
+        "request_s": 59.47016527889133,
+        "ttft": 9.828010999626713,
+        "p50": 119.65979600063292,
+        "p95": 174.5359649994498,
+        "avg_tokens": 18.645833333333332,
+        "eos": 48,
+        "total": 48,
+        "p99": 176.28509200039844,
+        "extra_MiB": 5.54345703125
+      },
+      "transformer": {
+        "tps": 1107.6852105282294,
+        "tps_all": [
+          1093.4,
+          1118.1,
+          1106.4,
+          1114.2,
+          1108.7,
+          1106.7
+        ],
+        "ms_per_step": 7.222274531253939,
+        "cache_KiB": 925.0,
+        "request_s": 50.15901900538756,
+        "ttft": 7.9923884995878325,
+        "p50": 141.26642149949475,
+        "p95": 209.4805799988535,
+        "avg_tokens": 18.645833333333332,
+        "eos": 48,
+        "total": 48,
+        "p99": 210.73157899991202,
+        "extra_MiB": 8.7861328125
+      }
+    },
+    "32": {
+      "late": {
+        "tps": 5386.6107312298645,
+        "tps_all": [
+          5242.0,
+          5272.1,
+          5382.8,
+          5390.4,
+          5432.5,
+          5409.8
+        ],
+        "ms_per_step": 5.940658677066798,
+        "cache_KiB": 335.0,
+        "request_s": 171.92015173757085,
+        "ttft": 9.871004001070105,
+        "p50": 121.74828150091344,
+        "p95": 141.5552390008088,
+        "avg_tokens": 18.53125,
+        "eos": 192,
+        "total": 192,
+        "p99": 190.59234599990305,
+        "extra_MiB": 22.8740234375
+      },
+      "transformer": {
+        "tps": 4429.7212687555,
+        "tps_all": [
+          4323.2,
+          4441.3,
+          4430.9,
+          4455.6,
+          4428.5,
+          4422.0
+        ],
+        "ms_per_step": 7.223931333347386,
+        "cache_KiB": 925.0,
+        "request_s": 147.16117851348145,
+        "ttft": 8.158681999702821,
+        "p50": 141.83385300111695,
+        "p95": 159.75704199991014,
+        "avg_tokens": 18.53125,
+        "eos": 192,
+        "total": 192,
+        "p99": 228.6969910001062,
+        "extra_MiB": 36.080078125
+      }
+    },
+    "128": {
+      "late": {
+        "tps": 21123.88066439436,
+        "tps_all": [
+          21801.7,
+          21232.5,
+          21152.1,
+          20297.9,
+          21095.7,
+          20505.3
+        ],
+        "ms_per_step": 6.059503447924422,
+        "cache_KiB": 335.0,
+        "request_s": 623.0256828020345,
+        "ttft": 13.592105500720209,
+        "p50": 130.7381759988857,
+        "p95": 153.83849199861288,
+        "avg_tokens": 18.6015625,
+        "eos": 768,
+        "total": 768,
+        "p99": 202.13311500083364,
+        "extra_MiB": 89.96337890625
+      },
+      "transformer": {
+        "tps": 17399.214341254396,
+        "tps_all": [
+          17878.8,
+          17693.9,
+          17391.1,
+          17356.4,
+          17199.9,
+          17407.3
+        ],
+        "ms_per_step": 7.356655593734255,
+        "cache_KiB": 925.0,
+        "request_s": 530.6588039340643,
+        "ttft": 11.86027350013319,
+        "p50": 150.77064050001354,
+        "p95": 179.9896020002052,
+        "avg_tokens": 18.6015625,
+        "eos": 768,
+        "total": 768,
+        "p99": 237.96805200072413,
+        "extra_MiB": 142.4697265625
+      }
+    }
+  },
+  "lengths": {
+    "128": {
+      "late": {
+        "prefill_ms": 9.16412000060518,
+        "tps": 170.11798899579514,
+        "cache_bytes_per_session": 343040.0,
+        "extra_MiB": 3.20263671875
+      },
+      "transformer": {
+        "prefill_ms": 7.524768000621407,
+        "tps": 138.46327614186015,
+        "cache_bytes_per_session": 2252800.0,
+        "extra_MiB": 3.9697265625
+      }
+    },
+    "512": {
+      "late": {
+        "prefill_ms": 10.865115999877162,
+        "tps": 170.33870106965617,
+        "cache_bytes_per_session": 343040.0,
+        "extra_MiB": 17.17724609375
+      },
+      "transformer": {
+        "prefill_ms": 7.601075000820856,
+        "tps": 140.1523049606477,
+        "cache_bytes_per_session": 7168000.0,
+        "extra_MiB": 15.87890625
+      }
+    },
+    "1024": {
+      "late": {
+        "prefill_ms": 10.502238500521344,
+        "tps": 171.30168630233067,
+        "cache_bytes_per_session": 343040.0,
+        "extra_MiB": 57.9521484375
+      },
+      "transformer": {
+        "prefill_ms": 7.326002500121831,
+        "tps": 140.17153047486198,
+        "cache_bytes_per_session": 13721600.0,
+        "extra_MiB": 33.9921875
+      }
+    },
+    "2000": {
+      "late": {
+        "prefill_ms": 11.941523001041787,
+        "tps": 170.58697480434552,
+        "cache_bytes_per_session": 343040.0,
+        "extra_MiB": 201.771484375
+      },
+      "transformer": {
+        "prefill_ms": 7.788910001181648,
+        "tps": 139.05523466096912,
+        "cache_bytes_per_session": 26214400.0,
+        "extra_MiB": 62.9453125
+      }
+    }
+  },
+  "traffic": {
+    "late": {
+      "ok": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "correct_per_s": 721.2095253298685
+    },
+    "transformer": {
+      "ok": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "correct_per_s": 613.3645001760985
+    }
+  }
+}

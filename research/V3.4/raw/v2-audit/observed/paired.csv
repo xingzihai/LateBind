@@ -1,0 +1,2527 @@
+﻿id,task,topic,signature,reference,late_code,late_ok,late_reason,late_passed,transformer_code,transformer_ok,transformer_reason,transformer_passed,n_tests
+A01,Return a list of squares for elements of nums that are greater than 10.,list,def solve(nums):,    return [x * x for x in nums if x > 10],"def solve(nums):
+    return [x * x for x in nums if x > 10]",True,pass,32,"def solve(nums):
+    return [x * x for x in nums if x > 10]",True,pass,32,32
+A02,Return the sum of squares for elements of nums that are greater than 10.,sum,def solve(nums):,    return sum(x * x for x in nums if x > 10),"def solve(nums):
+    return sum(x * x for x in nums if x > 10)",True,pass,32,"def solve(nums):
+    return sum(x * x for x in nums if x > 10)",True,pass,32,32
+A03,Return a list of values plus 3 for elements of data that are less than 11.,list,def solve(data):,    return [x + 3 for x in data if x < 11],"def solve(data):
+    return [x + 3 for x in data if x < 3]",False,wrong,10,"def solve(data):
+    return [x + 3 for x in data if x < 3]",False,wrong,10,32
+A04,Return the sum of values plus 3 for elements of data that are less than 11.,sum,def solve(data):,    return sum(x + 3 for x in data if x < 11),"def solve(data):
+    return sum(x + 3 for x in data if x < 3)",False,wrong,10,"def solve(data):
+    return sum(x + 3 for x in data if x < 3)",False,wrong,10,32
+A05,Return a list of values times 5 for elements of values that are divisible by 12.,list,def solve(values):,    return [x * 5 for x in values if x % 12 == 0],"def solve(values):
+    return [x * 5 for x in values if x % 5 == 0]",False,wrong,10,"def solve(values):
+    return [x * 5 for x in values if x % 5 == 0]",False,wrong,10,32
+A06,Return the sum of values times 5 for elements of values that are divisible by 12.,sum,def solve(values):,    return sum(x * 5 for x in values if x % 12 == 0),"def solve(values):
+    return sum(x * 5 for x in values if x % 6 == 0)",False,wrong,16,"def solve(values):
+    return sum(x * 5 for x in values if x % 5 == 0)",False,wrong,10,32
+A07,Return a list of cubes for elements of items that are greater than 14.,list,def solve(items):,    return [x * x * x for x in items if x > 14],"def solve(items):
+    return [x ** 3 for x in items if x > 2]",False,wrong,9,"def solve(items):
+    return [x ** 3 for x in items if x > 3]",False,wrong,10,32
+A08,Return the sum of cubes for elements of items that are greater than 14.,sum,def solve(items):,    return sum(x * x * x for x in items if x > 14),"def solve(items):
+    return sum(x ** 3 for x in items if x > 2)",False,wrong,10,"def solve(items):
+    return sum(x ** 3 for x in items if x > 3)",False,wrong,10,32
+A09,Return a list of squares for elements of nums that are greater than 11.,list,def solve(nums):,    return [x * x for x in nums if x > 11],"def solve(nums):
+    return [x * x for x in nums if x > 0]",False,wrong,8,"def solve(nums):
+    return [x * x for x in nums if x > 2]",False,wrong,14,32
+A10,Return the sum of squares for elements of nums that are greater than 11.,sum,def solve(nums):,    return sum(x * x for x in nums if x > 11),"def solve(nums):
+    return sum(x * x for x in nums if x > 6)",False,wrong,13,"def solve(nums):
+    return sum(x * x for x in nums if x > 6)",False,wrong,13,32
+A11,Return a list of values plus 3 for elements of data that are less than 10.,list,def solve(data):,    return [x + 3 for x in data if x < 10],"def solve(data):
+    return [x + 3 for x in data if x < 10]",True,pass,32,"def solve(data):
+    return [x + 3 for x in data if x < 10]",True,pass,32,32
+A12,Return the sum of values plus 3 for elements of data that are less than 10.,sum,def solve(data):,    return sum(x + 3 for x in data if x < 10),"def solve(data):
+    return sum(x + 3 for x in data if x < 0)",False,wrong,3,"def solve(data):
+    return sum(x + 3 for x in data if x < 10)",True,pass,32,32
+A13,Return a list of values times 5 for elements of values that are divisible by 15.,list,def solve(values):,    return [x * 5 for x in values if x % 15 == 0],"def solve(values):
+    return [x * 5 for x in values if x % 5 == 0]",False,wrong,10,"def solve(values):
+    return [x * 5 for x in values if x % 5 == 0]",False,wrong,10,32
+A14,Return the sum of values times 5 for elements of values that are divisible by 15.,sum,def solve(values):,    return sum(x * 5 for x in values if x % 15 == 0),"def solve(values):
+    return sum(x * 5 for x in values if x % 5 == 0)",False,wrong,14,"def solve(values):
+    return sum(x * 5 for x in values if x % 5 == 0)",False,wrong,14,32
+A15,Return a list of cubes for elements of items that are greater than 12.,list,def solve(items):,    return [x * x * x for x in items if x > 12],"def solve(items):
+    return [x ** 3 for x in items if x > 4]",False,wrong,11,"def solve(items):
+    return [x ** 3 for x in items if x > 7]",False,wrong,14,32
+A16,Return the sum of cubes for elements of items that are greater than 12.,sum,def solve(items):,    return sum(x * x * x for x in items if x > 12),"def solve(items):
+    return sum(x ** 3 for x in items if x > 2)",False,wrong,10,"def solve(items):
+    return sum(x ** 3 for x in items if x > 10)",False,wrong,17,32
+A17,Slice data with start 11 and step 2.,slice,def solve(data):,    return data[11::2],"def solve(data):
+    return data[6::2]",False,wrong,12,"def solve(data):
+    return data[2::2]",False,wrong,6,32
+A18,Slice data with start -11 and step 4.,slice,def solve(data):,    return data[-11::4],"def solve(data):
+    return data[-1::4]",False,wrong,6,"def solve(data):
+    return data[-1::4]",False,wrong,6,32
+A19,Slice data with start 12 and step 5.,slice,def solve(data):,    return data[12::5],"def solve(data):
+    return data[4::5]",False,wrong,9,"def solve(data):
+    return data[-7::5]",False,wrong,2,32
+A20,Slice data with start -12 and step 3.,slice,def solve(data):,    return data[-12::3],"def solve(data):
+    return data[-2::3]",False,wrong,6,"def solve(data):
+    return data[-2::3]",False,wrong,6,32
+A21,Slice data with start 2 and step 11.,slice,def solve(data):,    return data[2::11],"def solve(data):
+    return data[2::2]",False,wrong,9,"def solve(data):
+    return data[2::6]",False,wrong,13,32
+A22,Slice data with start 5 and step 12.,slice,def solve(data):,    return data[5::12],"def solve(data):
+    return data[5::8]",False,wrong,15,"def solve(data):
+    return data[5::7]",False,wrong,14,32
+A23,Slice data with start -8 and step 11.,slice,def solve(data):,    return data[-8::11],"def solve(data):
+    return data[-8::2]",False,wrong,6,"def solve(data):
+    return data[-8::6]",False,wrong,13,32
+A24,Slice data with start -9 and step 12.,slice,def solve(data):,    return data[-9::12],"def solve(data):
+    return data[-9::7]",False,wrong,12,"def solve(data):
+    return data[-9::2]",False,wrong,6,32
+A25,Multiply n by 13 then add 3.,arithmetic,def solve(n):,    return n * 13 + 3,"def solve(n):
+    return n * 3 + 3",False,wrong,1,"def solve(n):
+    return n * 3 + 3",False,wrong,1,32
+A26,Multiply n by 14 then subtract 5.,arithmetic,def solve(n):,    return n * 14 - 5,"def solve(n):
+    return n * 5 - 5",False,wrong,1,"def solve(n):
+    return n * 5 - 5",False,wrong,1,32
+A27,Multiply n by 15 then add 8.,arithmetic,def solve(n):,    return n * 15 + 8,"def solve(n):
+    return n * 8 + 8",False,wrong,1,"def solve(n):
+    return n * 8 + 8",False,wrong,1,32
+A28,Multiply n by 16 then subtract 2.,arithmetic,def solve(n):,    return n * 16 - 2,"def solve(n):
+    return n * 2 - 2",False,wrong,1,"def solve(n):
+    return n * 10 - 2",False,wrong,1,32
+A29,Multiply n by 5 then add 13.,arithmetic,def solve(n):,    return n * 5 + 13,"def solve(n):
+    return n * 5 + 5",False,wrong,0,"def solve(n):
+    return n * 5 + 5",False,wrong,0,32
+A30,Multiply n by 8 then subtract 14.,arithmetic,def solve(n):,    return n * 8 - 14,"def solve(n):
+    return n * 8 - 8",False,wrong,0,"def solve(n):
+    return n * 8 - 8",False,wrong,0,32
+A31,Multiply n by 3 then add 15.,arithmetic,def solve(n):,    return n * 3 + 15,"def solve(n):
+    return n * 3 + 3",False,wrong,0,"def solve(n):
+    return n * 3 + 3",False,wrong,0,32
+A32,Multiply n by 9 then subtract 16.,arithmetic,def solve(n):,    return n * 9 - 16,"def solve(n):
+    return n * 9 - 9",False,wrong,0,"def solve(n):
+    return n * 9 - 9",False,wrong,0,32
+B01,Return a list of squares for elements of nums that are positive and even.,filter,def solve(nums):,    return [x * x for x in nums if x > 0 and x % 2 == 0],"def solve(nums):
+    return [x * x for x in nums if x > 0]",False,wrong,6,"def solve(nums):
+    return [x * x for x in nums if x > 0]",False,wrong,6,32
+B02,Return the sum of values plus 4 for elements of nums that are positive and even.,filter,def solve(nums):,    return sum(x + 4 for x in nums if x > 0 and x % 2 == 0),"def solve(nums):
+    return sum(x + 4 for x in nums if x > 0)",False,wrong,6,"def solve(nums):
+    return sum(x + 4 for x in nums if x > 0)",False,wrong,6,32
+B03,Return a list of squares for elements of nums that are negative and odd.,filter,def solve(nums):,    return [x * x for x in nums if x < 0 and x % 2 != 0],"def solve(nums):
+    return [x * x for x in nums if x % 2 != 0]",False,wrong,7,"def solve(nums):
+    return [x * x for x in nums if x % 2 != 0]",False,wrong,7,32
+B04,Return the sum of values plus 4 for elements of nums that are negative and odd.,filter,def solve(nums):,    return sum(x + 4 for x in nums if x < 0 and x % 2 != 0),"def solve(nums):
+    return sum(x + 4 for x in nums if x % 2 != 0)",False,wrong,6,"def solve(nums):
+    return sum(x + 4 for x in nums if x % 2 != 0)",False,wrong,6,32
+B05,Return a list of squares for elements of nums that are greater than 3 and less than 9.,filter,def solve(nums):,    return [x * x for x in nums if x > 3 and x < 9],"def solve(nums):
+    return [x * x for x in nums if x < 9]",False,wrong,1,"def solve(nums):
+    return [x * x for x in nums if x > 9]",False,wrong,8,32
+B06,Return the sum of values plus 4 for elements of nums that are greater than 3 and less than 9.,filter,def solve(nums):,    return sum(x + 4 for x in nums if x > 3 and x < 9),"def solve(nums):
+    return sum(x + 4 for x in nums if x < 9)",False,wrong,1,"def solve(nums):
+    return sum(x + 4 for x in nums if x > 9)",False,wrong,8,32
+B07,Return a list of squares for elements of nums that are nonzero and divisible by 3.,filter,def solve(nums):,    return [x * x for x in nums if x != 0 and x % 3 == 0],"def solve(nums):
+    return [x * x for x in nums if x % 3 == 0]",False,wrong,22,"def solve(nums):
+    return [x * x for x in nums if x % 3 == 0]",False,wrong,22,32
+B08,Return the sum of values plus 4 for elements of nums that are nonzero and divisible by 3.,filter,def solve(nums):,    return sum(x + 4 for x in nums if x != 0 and x % 3 == 0),"def solve(nums):
+    return sum(x + 4 for x in nums if x % 3 == 0)",False,wrong,15,"def solve(nums):
+    return sum(x + 4 for x in nums if x % 3 == 0)",False,wrong,15,32
+B09,Apply strip then lower then swapcase to text.,methods,def solve(text):,    return text.strip().lower().swapcase(),"def solve(text):
+    return text.lower().swapcase()",False,wrong,26,"def solve(text):
+    return text.lower().swapcase()",False,wrong,26,32
+B10,Apply rstrip then upper then title to text.,methods,def solve(text):,    return text.rstrip().upper().title(),"def solve(text):
+    return text.upper().title()",False,wrong,27,"def solve(text):
+    return text.upper().title()",False,wrong,27,32
+B11,Apply lstrip then swapcase then capitalize to text.,methods,def solve(text):,    return text.lstrip().swapcase().capitalize(),"def solve(text):
+    return text.swapcase().capitalize()",False,wrong,28,"def solve(text):
+    return text.swapcase().capitalize()",False,wrong,28,32
+B12,Apply title then swapcase then rstrip to text.,methods,def solve(text):,    return text.title().swapcase().rstrip(),"def solve(text):
+    return text.swapcase().rstrip()",False,wrong,3,"def solve(text):
+    return text.swapcase().rstrip()",False,wrong,3,32
+B13,Apply upper then strip then capitalize to text.,methods,def solve(text):,    return text.upper().strip().capitalize(),"def solve(text):
+    return text.strip().capitalize()",True,pass,32,"def solve(text):
+    return text.strip().capitalize()",True,pass,32,32
+B14,Apply swapcase then strip then title to text.,methods,def solve(text):,    return text.swapcase().strip().title(),"def solve(text):
+    return text.strip().title()",True,pass,32,"def solve(text):
+    return text.strip().title()",True,pass,32,32
+B15,Apply lower then lstrip then title to text.,methods,def solve(text):,    return text.lower().lstrip().title(),"def solve(text):
+    return text.lstrip().title()",True,pass,32,"def solve(text):
+    return text.lstrip().title()",True,pass,32,32
+B16,Apply title then lstrip then swapcase to text.,methods,def solve(text):,    return text.title().lstrip().swapcase(),"def solve(text):
+    return text.lstrip().swapcase()",False,wrong,5,"def solve(text):
+    return text.lstrip().swapcase()",False,wrong,5,32
+B17,Slice data with start 1 and step 3. Return the sum of that slice.,slice+sum,def solve(data):,    return sum(data[1::3]),"def solve(data):
+    return sum(-x for x in data if x >= 0)",False,wrong,5,"def solve(data):
+    return sum(x for x in data if x >= 0)",False,wrong,4,32
+B18,Slice data with start 1 and step 3. Return a list of squares of that slice.,slice+map,def solve(data):,    return [x * x for x in data[1::3]],"def solve(data):
+    return [x * (x ** 2 for x in data if x % 3 == 0)]",False,NameError,0,"def solve(data):
+    return [x * x for x in data if x % 3 == 0]",False,wrong,4,32
+B19,Slice data with start 2 and step 5. Return the sum of that slice.,slice+sum,def solve(data):,    return sum(data[2::5]),"def solve(data):
+    return sum((x for x in data if x and x >= 0))",False,wrong,4,"def solve(data):
+    return sum(x for x in data if x >= 5)",False,wrong,8,32
+B20,Slice data with start 2 and step 5. Return a list of squares of that slice.,slice+map,def solve(data):,    return [x * x for x in data[2::5]],"def solve(data):
+    return [x * x for x in data if x < 0]",False,wrong,6,"def solve(data):
+    return [x * x for x in data if x:
+        return []",False,syntax,0,32
+B21,Slice data with start 3 and step 4. Return the sum of that slice.,slice+sum,def solve(data):,    return sum(data[3::4]),"def solve(data):
+    return sum(-x for x in data if x >= 0)",False,wrong,4,"def solve(data):
+    return sum(x for x in data if x >= 4)",False,wrong,7,32
+B22,Slice data with start 3 and step 4. Return a list of squares of that slice.,slice+map,def solve(data):,    return [x * x for x in data[3::4]],"def solve(data):
+    return data[4::4]",False,wrong,8,"def solve(data):
+    return [x * x for x in data if x:
+        return []",False,syntax,0,32
+B23,Slice data with start 4 and step 2. Return the sum of that slice.,slice+sum,def solve(data):,    return sum(data[4::2]),"def solve(data):
+    return sum(x for x in data if x != 0)",False,wrong,4,"def solve(data):
+    return sum(x for x in data if x >= 0)",False,wrong,4,32
+B24,Slice data with start 4 and step 2. Return a list of squares of that slice.,slice+map,def solve(data):,    return [x * x for x in data[4::2]],"def solve(data):
+    return data[x * x for x in data if x < 0]",False,syntax,0,"def solve(data):
+    return [x * x for x in data if x:
+        return []",False,syntax,0,32
+B25,Multiply n by 2 then add 5 then take the absolute value and subtract 7.,arithmetic,def solve(n):,    return abs(n * 2 + 5) - 7,"def solve(n):
+    return n * 7 - 7",False,wrong,1,"def solve(n):
+    return n * 5 - 7",False,wrong,0,32
+B26,Multiply n by 3 then add 4 then take the absolute value and subtract 2.,arithmetic,def solve(n):,    return abs(n * 3 + 4) - 2,"def solve(n):
+    return n * 4 - 2",False,wrong,0,"def solve(n):
+    return n * 4 + 2",False,wrong,1,32
+B27,Multiply n by 4 then add 2 then take the absolute value and subtract 1.,arithmetic,def solve(n):,    return abs(n * 4 + 2) - 1,"def solve(n):
+    return n * 1 - 1",False,wrong,0,"def solve(n):
+    return n * 2 - 1",False,wrong,0,32
+B28,Multiply n by 5 then add 8 then take the absolute value and subtract 3.,arithmetic,def solve(n):,    return abs(n * 5 + 8) - 3,"def solve(n):
+    return n * 8 - 3",False,wrong,0,"def solve(n):
+    return n * 8 - 3",False,wrong,0,32
+B29,Multiply n by 6 then add 1 then take the absolute value and subtract 9.,arithmetic,def solve(n):,    return abs(n * 6 + 1) - 9,"def solve(n):
+    return n * 1 - 9",False,wrong,0,"def solve(n):
+    return n * 1 - 9",False,wrong,0,32
+B30,Multiply n by 7 then add 3 then take the absolute value and subtract 6.,arithmetic,def solve(n):,    return abs(n * 7 + 3) - 6,"def solve(n):
+    return n * 7 - 6",False,wrong,0,"def solve(n):
+    return n * 3 - 6",False,wrong,0,32
+B31,Multiply n by 8 then add 6 then take the absolute value and subtract 4.,arithmetic,def solve(n):,    return abs(n * 8 + 6) - 4,"def solve(n):
+    return n * 6 - 4",False,wrong,0,"def solve(n):
+    total = 0
+    for x in range(n):
+        if i == 0:
+            total += abs(x)
+    return total",False,NameError,0,32
+B32,Multiply n by 9 then add 7 then take the absolute value and subtract 8.,arithmetic,def solve(n):,    return abs(n * 9 + 7) - 8,"def solve(n):
+    return n * 7 - 8",False,wrong,0,"def solve(n):
+    return n * 7 - 8",False,wrong,0,32
+C01,Return all entries of nums equal to their zero-based index.,list utility,def solve(nums):,"    return [x for i,x in enumerate(nums) if i == x]","def solve(nums):
+    return [(-1) for i in range(1, len(nums))]",False,wrong,3,"def solve(nums):
+    return []",False,wrong,22,32
+C02,Count the strict drops between consecutive values of nums.,list utility,def solve(nums):,"    return sum(1 for a,b in zip(nums,nums[1:]) if a > b)","def solve(nums):
+    if not nums:
+        return 0
+    digit_count = min(nums)
+    count_count = 0
+    for num in nums:
+        if num < 0:
+            zero_count += 1
+            digit_count += 1
+    return quer_count",False,UnboundLocalError,1,"def solve(nums):
+    if len(nums) < 2:
+        return nums
+    left, right = (0, len(nums) - 1)
+    while left < right:
+        mid = (left + right) // 2
+        if nums[mid] > nums[right]:
+            left = mid + 1
+        else:
+            right = mid
+    return nums[left]",False,wrong,2,32
+C03,"Return the sum of nums after discarding exactly one maximum, or zero if empty.",list utility,def solve(nums):,    return sum(nums) - max(nums) if nums else 0,"def solve(nums):
+    if not nums or len(nums) < 2:
+        return False
+    nums.sort()
+    return nums[-1] + nums[0]",False,wrong,2,"def solve(nums):
+    if not nums:
+        return 0
+    min_val = min(nums)
+    max_val = max(nums)
+    return max_val - min_val",False,wrong,6,32
+C04,Return the last two elements of nums in reverse order as a list.,list utility,def solve(nums):,    return nums[-2:][::-1],"def solve(nums):
+    return [x for x in nums if x >= 0]",False,wrong,5,"def solve(nums):
+    return nums[-2::2]",False,wrong,4,32
+C05,Return the number of distinct negative values in nums.,list utility,def solve(nums):,    return len({x for x in nums if x < 0}),"def solve(nums):
+    return len(nums) == 1",False,wrong,0,"def solve(nums):
+    return len(nums)",False,wrong,2,32
+C06,Return a list of widths of all consecutive pairs in nums. A width is the absolute difference.,list utility,def solve(nums):,"    return [abs(a-b) for a,b in zip(nums,nums[1:])]","def solve(nums):
+    return [abs(x) for x in nums if x > 0]",False,wrong,3,"def solve(nums):
+    return [abs(num) for num in nums]",False,wrong,1,32
+C07,Count values that occur exactly twice in the integer list nums. Count each such value once.,list utility,def solve(nums):,    return sum(1 for x in set(nums) if nums.count(x) == 2),"def solve(nums):
+    return sum(nums) / len(nums) if len(nums) < 2:
+        return None
+    return {item",False,syntax,0,"def solve(nums):
+    sorted_nums = {}
+    for num in nums:
+        complement = target - num
+        if complement in sorted_nums:
+            return sorted_nums[num]
+        else:
+            sorted_nums.add(num)
+    return None",False,NameError,0,32
+C08,Return the smallest strictly positive element of nums or -1 if there is none.,list utility,def solve(nums):,"    return min([v for v in nums if v > 0], default=-1)","def solve(nums):
+    return min(nums) == 1",False,ValueError,0,"def solve(nums):
+    return all((x > 0 for x in nums)",False,syntax,0,32
+C09,"Return a list of running totals for nums, starting at its first element.",list utility,def solve(nums):,    return [sum(nums[:i+1]) for i in range(len(nums))],"def solve(nums):
+    smllist_of_list = []
+    for i in range(len(nums) - 1):
+        smlist_of_list.append(nums[i] + 1]) in smlist_of_list.items()]:
+        return smlist_of_list.append((indicater_of_list[-1] + [",False,syntax,0,"def solve(nums):
+    return []",False,wrong,1,32
+C10,Return the sorted distinct absolute values from nums as a list.,list utility,def solve(nums):,    return sorted({abs(n) for n in nums}),"def solve(nums):
+    return sorted(nums) == sorted(nums)",False,wrong,0,"def solve(nums):
+    procest_map = {}
+    for num in nums:
+        if num in procest_map:
+            if num in procest_map[num] [num]
+        else:
+            procest_map[num] = 1
+    return ', '.join(procest_map[num])",False,syntax,0,32
+C11,Return a list containing the odd elements of nums in reverse input order.,list utility,def solve(nums):,    return [n for n in nums[::-1] if n % 2],"def solve(nums):
+    return [num for num in nums if num % 2 != 0]",False,wrong,9,"def solve(nums):
+    return [num for num in nums if num % 2 != 0]",False,wrong,9,32
+C12,"Return True if nums contains two adjacent zeros, otherwise False.",list utility,def solve(nums):,"    return any(a == b == 0 for a,b in zip(nums,nums[1:]))","def solve(nums):
+    if len(nums) != 2:
+        return False
+    has_sing = False
+    for i in range(1, len(nums)):
+        if nums[i] != nums[i - 1]:
+            return False
+        if not 1 <= len(nums) <= 3:
+            return False
+        if True
+        if nums[i] <= nums[i - 1]:
+            return False
+        if nums[-1] not in [nums[i], 3]:
+            return False
+    return True",False,syntax,0,"def solve(nums):
+    if len(nums) != len(set(nums)):
+        return False
+    if not nums[0] == nums[1]:
+        return False
+    return True",False,IndexError,26,32
+C13,"Remove spaces and tabs from s, then return the remaining text in reverse order.",string utility,def solve(s):,"    return s.replace(' ', '').replace('\t', '')[::-1]","def solve(s):
+    return s.split().split()",False,AttributeError,0,"def solve(s):
+    return s.replace() if s[::-1]",False,syntax,0,32
+C14,"Return the part of s before its first dash, or all of s if it has no dash.",string utility,def solve(s):,"    return s.split('-',1)[0]","def solve(s):
+    for i in range(len(s) - 2):
+        if s[i] != s[i + 1]:
+            return False
+    return True",False,wrong,0,"def solve(s):
+    if len(s) != len(s):
+        return s
+    return s[-1] + s[1:-1]",False,IndexError,2,32
+C15,"Return the first and last characters joined, or s itself when its length is below two.",string utility,def solve(s):,    return s[0] + s[-1] if len(s) > 1 else s,"def solve(s):
+    previous_prefixildings = sycted_prefixes = 12568161
+    revious_prefixe = revious_idings
+    return revious_idings",False,NameError,0,"def solve(s):
+    return s[-1:-2]",False,wrong,1,32
+C16,"Count pairs of equal neighboring characters in s, including overlapping pairs.",string utility,def solve(s):,"    return sum(a == b for a,b in zip(s,s[1:]))","def solve(s):
+    unique_char_pair = {}
+    for char in s:
+        unique_char_pair = char.lower()
+        if unique_char_pair not in unique_char_pairs:
+            unique_char_pair = (unique_char_pair,",False,syntax,0,"def solve(s):
+    return s.count(s)
+    s = s.replace('0', '-')
+    return s",False,wrong,9,32
+C17,Return the number of characters in s that are neither digits nor letters.,string utility,def solve(s):,    return sum(1 for c in s if not c.isalnum()),"def solve(s):
+    return and.strip()",False,syntax,0,"def solve(s):
+    return max(s, s.items())",False,AttributeError,0,32
+C18,Normalize whitespace in s to single spaces between words and convert the result to lowercase.,string utility,def solve(s):,    return ' '.join(s.split()).lower(),"def solve(s):
+    result = []
+    word = ''
+    inside_word = False
+    for char in s:
+        if char == ' ':
+            if inside_word and (not inside_word):
+                inside_word = True
+                inside_word = True
+        else:
+            inside_word = True
+            word_word = False
+    ",False,wrong,0,"def solve(s):
+    return s.strip()",False,wrong,7,32
+C19,Return every digit of s as a single string in reverse order.,string utility,def solve(s):,    return ''.join(c for c in s[::-1] if c.isdigit()),"def solve(s):
+    return ' '.join(reversed(s.split()))",False,wrong,3,"def solve(s):
+    return s[::-1]",False,wrong,1,32
+C20,Return the zero-based indexes of uppercase characters in s as a list.,string utility,def solve(s):,"    return [i for i,c in enumerate(s) if c.isupper()]","def solve(s):
+    return [s for s in s if s.upper() == '']",False,wrong,8,"def solve(s):
+    return [0 if s[1] == s[-1] for i in range(len(s) - 1, -1, -1)]",False,syntax,0,32
+C21,"Return True when removing spaces makes s equal to its reverse, otherwise False.",string utility,def solve(s):,"    return s.replace(' ','') == s.replace(' ','')[::-1]","def solve(s):
+    return s.strip()",False,wrong,0,"def solve(s):
+    return s.replace(' ', '')",False,wrong,0,32
+C22,Return the sum of the odd decimal digits found in s. Non-digits contribute zero.,string utility,def solve(s):,    return sum(int(c) for c in s if c.isdigit() and int(c) % 2 == 1),"def solve(s):
+    return sum((int(digit) for digit in s if char.isdigit()))",False,NameError,1,"def solve(s):
+    for i in range(len(s)):
+        if i % 2 != 0:
+            return i
+    return -1",False,wrong,2,32
+C23,"Clamp the integer n to the interval from -4 through 9, inclusive.",integer utility,def solve(n):,"    return min(9, max(-4,n))","def solve(n):
+    transformed_number = [n - 1]
+    for num in range(n):
+        current_number = int(num ** 0.5) + 1
+    for i in range(n - 1, -1, -1):
+        if str(current_number) == 2:
+            return i",False,wrong,0,"def solve(n):
+    if n < 0:
+        return -1
+    n = len(n)
+    decasing_num = n * (n + 1) // 2
+    last_dum = sum(decasing_num - decasing_num)
+    return last_dum",False,TypeError,1,32
+C24,Return the smallest multiple of 7 that is greater than or equal to n.,integer utility,def solve(n):,    return -((-n)//7)*7,"def solve(n):
+    return n * (n + 1) % 7 == 0]",False,syntax,0,"def solve(n):
+    return n + 1 if n[i:i + 1]",False,syntax,0,32
+C25,Return the tens digit of the absolute value of n.,integer utility,def solve(n):,    return abs(n) // 10 % 10,"def solve(n):
+    return n * (abs(n) for n in range(n))",False,TypeError,0,"def solve(n):
+    return n * 5 + 1",False,wrong,0,32
+C26,Return the distance from n to the nearest multiple of 10.,integer utility,def solve(n):,"    return min(n % 10, (-n) % 10)","def solve(n):
+    return n * (n - 1)",False,wrong,2,"def solve(n):
+    if n == 0:
+        return 0
+    n = abs(n)
+    k = 0
+    while n > 2:
+        total = n % 10
+        n = n // 10
+    return total",False,UnboundLocalError,6,32
+C27,Return True if n is divisible by exactly one of 3 and 5.,integer utility,def solve(n):,    return (n % 3 == 0) != (n % 5 == 0),"def solve(n):
+    return n % 3 == 0",False,wrong,27,"def solve(n):
+    return n * 3 + 5",False,wrong,0,32
+C28,Return the product of the first and last decimal digits of the absolute value of n.,integer utility,def solve(n):,    return int(str(abs(n))[0]) * (abs(n) % 10),"def solve(n):
+    n = abs(n)
+    product = 1
+    for i in range(n):
+        if x[i] > n:
+            count += 1
+    return count",False,NameError,0,"def solve(n):
+    if n == 0:
+        return n
+    else:
+        return sum(abs(n))",False,TypeError,1,32
+C29,Return the sum of the squares of the decimal digits of the absolute value of n.,integer utility,def solve(n):,    return sum(int(d) * int(d) for d in str(abs(n))),"def solve(n):
+    return sum(abs(x) for x in a if x > 0))",False,syntax,0,"def solve(n):
+    return sum(abs(x) for x in range(n))",False,wrong,1,32
+C30,Return the number of minutes left in the hour at minute n modulo 60. Return zero on the hour.,integer utility,def solve(n):,    return (-n) % 60,"def solve(n):
+    if n == 0:
+        return 0
+    prev_vount = 0
+    keys_sorted = 0
+    for i in range(1, len(n)):
+        if i % 3 == 0:
+            prev_vount += 1
+        prev_vount += 1
+    return keys_sorted",False,TypeError,1,"def solve(n):
+    max_elements = 0
+    winner_count = 0
+    for char in range(ner_count, 1):
+        while target <= max_elements[char]:
+            if target < max_element:
+                max_element = False
+                winner_count += 1
+        else:
+            max_e",False,NameError,0,32
+C31,Return the number of different nonzero decimal digits in the absolute value of n.,integer utility,def solve(n):,    return len(set(str(abs(n))) - set(str(0))),"def solve(n):
+    return n if n == 0 for n in range(n))",False,syntax,0,"def solve(n):
+    return n if n != 0 else 0",False,wrong,2,32
+C32,"Return n increased by 3 when negative, otherwise return n decreased by 3.",integer utility,def solve(n):,    return n + 3 if n < 0 else n - 3,"def solve(n):
+    return n * 3 + 3",False,wrong,0,"def solve(n):
+    return n // 3 if n == 0 else n",False,wrong,0,32
+D001,"Keep elements of xs that are nonzero, then give a list of negated values.",list,def solve(xs):,    return [-x for x in xs if x != 0],"def solve(xs):
+    return [x for x in xs if x != 0]",False,wrong,3,"def solve(xs):
+    return [x for x in xs if x != 0]",False,wrong,3,41
+E001,Return a list of negatives for elements of seq that are nonzero.,list,def solve(seq):,    return [-x for x in seq if x != 0],"def solve(seq):
+    return [-x for x in seq if x != 0]",True,pass,41,"def solve(seq):
+    return [-x for x in seq if x != 0]",True,pass,41,41
+D002,"Keep elements of a that are divisible by 8, then give a list of values plus 5.",list,def solve(a):,    return [x + 5 for x in a if x % 8 == 0],"def solve(a):
+    return [x + 5 for x in a if x % 8 == 0]",True,pass,41,"def solve(a):
+    return [x + 8 for x in a if x % 8 == 0]",False,wrong,24,41
+E002,Return a list of values plus 5 for elements of seq that are divisible by 8.,list,def solve(seq):,    return [x + 5 for x in seq if x % 8 == 0],"def solve(seq):
+    return [x + 5 for x in seq if x % 8 == 0]",True,pass,41,"def solve(seq):
+    return [x + 5 for x in seq if x % 8 == 0]",True,pass,41,41
+D003,"Keep elements of items that are greater than 6, then give a list of cubes.",list,def solve(items):,    return [x ** 3 for x in items if x > 6],"def solve(items):
+    return [x ** 3 for x in items if x > 6]",True,pass,41,"def solve(items):
+    return [x ** 3 for x in items if x > 6]",True,pass,41,41
+E003,Return a list of cubes for elements of seq that are greater than 6.,list,def solve(seq):,    return [x ** 3 for x in seq if x > 6],"def solve(seq):
+    return [x ** 3 for x in seq if x > 6]",True,pass,41,"def solve(seq):
+    return [x ** 3 for x in 3]",False,TypeError,0,41
+D004,"Keep elements of data that are less than 8, then give a list of values times 7.",list,def solve(data):,    return [x * 7 for x in data if x < 8],"def solve(data):
+    return [x * 8 for x in data if x < 8]",False,wrong,6,"def solve(data):
+    return [x * 8 for x in data if x < 8]",False,wrong,6,41
+E004,Return a list of values times 7 for elements of seq that are less than 8.,list,def solve(seq):,    return [x * 7 for x in seq if x < 8],"def solve(seq):
+    return [x * 7 for x in seq if x < 8]",True,pass,41,"def solve(seq):
+    return [x * 7 for x in seq if x < 8]",True,pass,41,41
+D005,"Keep elements of data that are divisible by 6, then give a list of values times 4.",list,def solve(data):,    return [x * 4 for x in data if x % 6 == 0],"def solve(data):
+    return [x * 6 for x in data if x % 6 == 0]",False,wrong,27,"def solve(data):
+    return [x * 6 for x in data if x % 6 == 0]",False,wrong,27,41
+E005,Return a list of values times 4 for elements of seq that are divisible by 6.,list,def solve(seq):,    return [x * 4 for x in seq if x % 6 == 0],"def solve(seq):
+    return [x * 4 for x in seq if x % 6 == 0]",True,pass,41,"def solve(seq):
+    return [x * 4 for x in seq if x % 6 == 0]",True,pass,41,41
+D006,"Keep elements of a that are nonzero, then give a list of values times 1.",list,def solve(a):,    return [x * 1 for x in a if x != 0],"def solve(a):
+    return [x * 1 for x in a if x != 0]",True,pass,41,"def solve(a):
+    return [x * 1 for x in a if x != 0]",True,pass,41,41
+E006,Return a list of values times 1 for elements of seq that are nonzero.,list,def solve(seq):,    return [x * 1 for x in seq if x != 0],"def solve(seq):
+    return [x * 1 for x in seq if x != 0]",True,pass,41,"def solve(seq):
+    return [x * 1 for x in seq if x != 0]",True,pass,41,41
+D007,"Keep elements of nums that are greater than 9, then give a list of values times 3.",list,def solve(nums):,    return [x * 3 for x in nums if x > 9],"def solve(nums):
+    return [x * 3 for x in nums if x > 9]",True,pass,41,"def solve(nums):
+    return [x * 9 for x in nums if x > 9]",False,wrong,28,41
+E007,Return a list of values times 3 for elements of seq that are greater than 9.,list,def solve(seq):,    return [x * 3 for x in seq if x > 9],"def solve(seq):
+    return [x * 3 for x in seq if x > 9]",True,pass,41,"def solve(seq):
+    return [x * 3 for x in seq if x > 9]",True,pass,41,41
+D008,"Keep elements of a that are divisible by 4, then give a list of negated values.",list,def solve(a):,    return [-x for x in a if x % 4 == 0],"def solve(a):
+    return [x * 4 for x in a if x % 4 == 0]",False,wrong,24,"def solve(a):
+    return [x for x in a if x % 4 == 0]",False,wrong,24,41
+E008,Return a list of negatives for elements of seq that are divisible by 4.,list,def solve(seq):,    return [-x for x in seq if x % 4 == 0],"def solve(seq):
+    return [-x for x in seq if x % 4 == 0]",True,pass,41,"def solve(seq):
+    return [-x for x in seq if x % 4 == 0]",True,pass,41,41
+D009,"Keep elements of data that are greater than 6, then give a list of values plus 7.",list,def solve(data):,    return [x + 7 for x in data if x > 6],"def solve(data):
+    return [x + 7 for x in data if x > 6]",True,pass,41,"def solve(data):
+    return [x + 6 for x in data if x > 7]",False,wrong,23,41
+E009,Return a list of values plus 7 for elements of seq that are greater than 6.,list,def solve(seq):,    return [x + 7 for x in seq if x > 6],"def solve(seq):
+    return [x + 7 for x in seq if x > 6]",True,pass,41,"def solve(seq):
+    return [x + 7 for x in seq if x > 6]",True,pass,41,41
+D010,"Keep elements of items that are greater than 6, then give a list of values plus 6.",list,def solve(items):,    return [x + 6 for x in items if x > 6],"def solve(items):
+    return [x + 6 for x in items if x > 6]",True,pass,41,"def solve(items):
+    return [x + 6 for x in items if x > 6]",True,pass,41,41
+E010,Return a list of values plus 6 for elements of seq that are greater than 6.,list,def solve(seq):,    return [x + 6 for x in seq if x > 6],"def solve(seq):
+    return [x + 6 for x in seq if x > 6]",True,pass,41,"def solve(seq):
+    return [x + 6 for x in seq if x > 6]",True,pass,41,41
+D011,"Keep elements of values that are greater than 8, then give a list of values plus 5.",list,def solve(values):,    return [x + 5 for x in values if x > 8],"def solve(values):
+    return [x + 5 for x in values if x > 8]",True,pass,41,"def solve(values):
+    return [x + 8 for x in values if x > 8]",False,wrong,26,41
+E011,Return a list of values plus 5 for elements of seq that are greater than 8.,list,def solve(seq):,    return [x + 5 for x in seq if x > 8],"def solve(seq):
+    return [x + 5 for x in seq if x > 8]",True,pass,41,"def solve(seq):
+    return [x + 5 for x in seq if x > 8]",True,pass,41,41
+D012,"Keep elements of nums that are odd, then give a list of values plus 3.",list,def solve(nums):,    return [x + 3 for x in nums if x % 2 != 0],"def solve(nums):
+    return [x + 3 for x in nums if x % 2 != 0]",True,pass,41,"def solve(nums):
+    return [x + 3 for x in nums if x % 2 != 0]",True,pass,41,41
+E012,Return a list of values plus 3 for elements of seq that are odd.,list,def solve(seq):,    return [x + 3 for x in seq if x % 2 != 0],"def solve(seq):
+    return [x + 3 for x in seq if x % 2 != 0]",True,pass,41,"def solve(seq):
+    return [x + 3 for x in seq if x % 2 != 0]",True,pass,41,41
+D013,"Keep elements of xs that are divisible by 7, then give a list of values plus 7.",list,def solve(xs):,    return [x + 7 for x in xs if x % 7 == 0],"def solve(xs):
+    return [x + 7 for x in xs if x % 7 == 0]",True,pass,41,"def solve(xs):
+    return [x + 7 for x in xs if x % 7 == 0]",True,pass,41,41
+E013,Return a list of values plus 7 for elements of seq that are divisible by 7.,list,def solve(seq):,    return [x + 7 for x in seq if x % 7 == 0],"def solve(seq):
+    return [x + 7 for x inen if x % 7 == 0]",False,syntax,0,"def solve(seq):
+    return [x + 7 for x inle]",False,syntax,0,41
+D014,"Keep elements of a that are less than 3, then give a list of values times 4.",list,def solve(a):,    return [x * 4 for x in a if x < 3],"def solve(a):
+    return [x * 3 for x in a if x < 3]",False,wrong,11,"def solve(a):
+    return [x * 3 for x in a if x < 3]",False,wrong,11,41
+E014,Return a list of values times 4 for elements of seq that are less than 3.,list,def solve(seq):,    return [x * 4 for x in seq if x < 3],"def solve(seq):
+    return [x * 4 for x in seq if x < 3]",True,pass,41,"def solve(seq):
+    return [x * 4 for x in seq if x < 3]",True,pass,41,41
+D015,"Keep elements of data that are even, then give a list of values.",list,def solve(data):,    return [x for x in data if x % 2 == 0],"def solve(data):
+    return [item for item in data if item not in data]",False,wrong,13,"def solve(data):
+    return [x for x in data if x % 2 == 0]",True,pass,41,41
+E015,Return a list of values for elements of seq that are even.,list,def solve(seq):,    return [x for x in seq if x % 2 == 0],"def solve(seq):
+    return [x for x in seq if x % 2 == 0]",True,pass,41,"def solve(seq):
+    return [x for x in seq if x % 2 == 0]",True,pass,41,41
+D016,"Keep elements of nums that are negative, then give a list of values times 7.",list,def solve(nums):,    return [x * 7 for x in nums if x < 0],"def solve(nums):
+    return [x * 7 for x in nums if x < 0]",True,pass,41,"def solve(nums):
+    return [x * 7 for x in nums if x < 0]",True,pass,41,41
+E016,Return a list of values times 7 for elements of seq that are negative.,list,def solve(seq):,    return [x * 7 for x in seq if x < 0],"def solve(seq):
+    return [x * 7 for x in seq if x < 0]",True,pass,41,"def solve(seq):
+    return [x * 7 for x in seq if x < 0]",True,pass,41,41
+D017,"Keep elements of xs that are nonzero, then give a list of values.",list,def solve(xs):,    return [x for x in xs if x != 0],"def solve(xs):
+    return [x for x in xs if x != 0]",True,pass,41,"def solve(xs):
+    return [x for x in xs if x != 0]",True,pass,41,41
+E017,Return a list of values for elements of seq that are nonzero.,list,def solve(seq):,    return [x for x in seq if x != 0],"def solve(seq):
+    return [x for x in seq if x != 0]",True,pass,41,"def solve(seq):
+    return [x for x in seq if x != 0]",True,pass,41,41
+D018,"Keep elements of items that are greater than 7, then give a list of negated values.",list,def solve(items):,    return [-x for x in items if x > 7],"def solve(items):
+    return [x for x in items if x > 7]",False,wrong,25,"def solve(items):
+    return [x for x in items if x > 7]",False,wrong,25,41
+E018,Return a list of negatives for elements of seq that are greater than 7.,list,def solve(seq):,    return [-x for x in seq if x > 7],"def solve(seq):
+    return [-x for x in seq if x > 7]",True,pass,41,"def solve(seq):
+    return [-x for x in seq if x > 7]",True,pass,41,41
+D019,"Keep elements of xs that are odd, then give a list of negated values.",list,def solve(xs):,    return [-x for x in xs if x % 2 != 0],"def solve(xs):
+    return [x * 8 for x in xs if x % 2 != 0]",False,wrong,13,"def solve(xs):
+    return [x for x in xs if x % 2 != 0]",False,wrong,13,41
+E019,Return a list of negatives for elements of seq that are odd.,list,def solve(seq):,    return [-x for x in seq if x % 2 != 0],"def solve(seq):
+    return [-x for x in seq if x % 2 != 0]",True,pass,41,"def solve(seq):
+    return [-x for x in seq if x % 2 != 0]",True,pass,41,41
+D020,"Keep elements of xs that are less than 6, then give a list of cubes.",list,def solve(xs):,    return [x ** 3 for x in xs if x < 6],"def solve(xs):
+    return [x ** 3 for x in xs if x < 6]",True,pass,41,"def solve(xs):
+    return [x ** 3 for x in xs if x < 6]",True,pass,41,41
+E020,Return a list of cubes for elements of seq that are less than 6.,list,def solve(seq):,    return [x ** 3 for x in seq if x < 6],"def solve(seq):
+    return [x ** 3 for x in seq if x < 6]",True,pass,41,"def solve(seq):
+    return [x ** 3 for x in seq if x < 6]",True,pass,41,41
+D021,"Keep elements of a that are greater than 2, then give a list of values plus 6.",list,def solve(a):,    return [x + 6 for x in a if x > 2],"def solve(a):
+    return [x + 6 for x in a if x > 2]",True,pass,41,"def solve(a):
+    return [x + 2 for x in a if x > 2]",False,wrong,17,41
+E021,Return a list of values plus 6 for elements of seq that are greater than 2.,list,def solve(seq):,    return [x + 6 for x in seq if x > 2],"def solve(seq):
+    return [x + 6 for x in seq if x > 2]",True,pass,41,"def solve(seq):
+    return [x + 6 for x in seq if x > 2]",True,pass,41,41
+D022,"Keep elements of items that are less than 6, then give a list of values times 5.",list,def solve(items):,    return [x * 5 for x in items if x < 6],"def solve(items):
+    return [x * 6 for x in items if x < 6]",False,wrong,8,"def solve(items):
+    return [x * 6 for x in items if x < 6]",False,wrong,8,41
+E022,Return a list of values times 5 for elements of seq that are less than 6.,list,def solve(seq):,    return [x * 5 for x in seq if x < 6],"def solve(seq):
+    return [x * 5 for x in seq if x < 6]",True,pass,41,"def solve(seq):
+    return [x * 5 for x in seq if x < 6]",True,pass,41,41
+D023,"Keep elements of a that are less than 4, then give a list of values times 2.",list,def solve(a):,    return [x * 2 for x in a if x < 4],"def solve(a):
+    return [x * 4 for x in a if x < 4]",False,wrong,10,"def solve(a):
+    return [x * 4 for x in a if x < 4]",False,wrong,10,41
+E023,Return a list of values times 2 for elements of seq that are less than 4.,list,def solve(seq):,    return [x * 2 for x in seq if x < 4],"def solve(seq):
+    return [x * 2 for x in seq if x < 4]",True,pass,41,"def solve(seq):
+    return [x * 2 for x in seq if x < 4]",True,pass,41,41
+D024,"Keep elements of values that are nonnegative, then give a list of values times 1.",list,def solve(values):,    return [x * 1 for x in values if x >= 0],"def solve(values):
+    return [x * 1 for x in values if x >= 0]",True,pass,41,"def solve(values):
+    return [x * 1 for x in values if x >= 0]",True,pass,41,41
+E024,Return a list of values times 1 for elements of seq that are nonnegative.,list,def solve(seq):,    return [x * 1 for x in seq if x >= 0],"def solve(seq):
+    return [x * 1 for x in seq if x >= 0]",True,pass,41,"def solve(seq):
+    return [x * 1 for x in seq if x >= 0]",True,pass,41,41
+D025,"Keep elements of a that are less than 9, then give a list of squares.",list,def solve(a):,    return [x * x for x in a if x < 9],"def solve(a):
+    return [x * x for x in a if x < 9]",True,pass,41,"def solve(a):
+    return [x * x for x in a if x < 9]",True,pass,41,41
+E025,Return a list of squares for elements of seq that are less than 9.,list,def solve(seq):,    return [x * x for x in seq if x < 9],"def solve(seq):
+    return [x * x for x in seq if x < 9]",True,pass,41,"def solve(seq):
+    return [x * x for x in seq if x < 9]",True,pass,41,41
+D026,"Keep elements of xs that are greater than 8, then give a list of cubes.",list,def solve(xs):,    return [x ** 3 for x in xs if x > 8],"def solve(xs):
+    return [x ** 3 for x in xs if x > 8]",True,pass,41,"def solve(xs):
+    return [x ** 3 for x in xs if x > 8]",True,pass,41,41
+E026,Return a list of cubes for elements of seq that are greater than 8.,list,def solve(seq):,    return [x ** 3 for x in seq if x > 8],"def solve(seq):
+    return [x ** 3 for x in seq if x > 8]",True,pass,41,"def solve(seq):
+    return [x ** 3 for x in 3]",False,TypeError,0,41
+D027,"Keep elements of data that are divisible by 5, then give a list of values times 7.",list,def solve(data):,    return [x * 7 for x in data if x % 5 == 0],"def solve(data):
+    return [x * 7 for x in data if x % 5 == 0]",True,pass,41,"def solve(data):
+    return [x * 5 for x in data if x % 5 == 0]",False,wrong,23,41
+E027,Return a list of values times 7 for elements of seq that are divisible by 5.,list,def solve(seq):,    return [x * 7 for x in seq if x % 5 == 0],"def solve(seq):
+    return [x * 7 for x in seq if x % 5 == 0]",True,pass,41,"def solve(seq):
+    return [x * 7 for x in seq if x % 5 == 0]",True,pass,41,41
+D028,"Keep elements of a that are greater than 2, then give a list of values plus 2.",list,def solve(a):,    return [x + 2 for x in a if x > 2],"def solve(a):
+    return [x + 2 for x in a if x > 2]",True,pass,41,"def solve(a):
+    return [x + 2 for x in a if x > 2]",True,pass,41,41
+E028,Return a list of values plus 2 for elements of seq that are greater than 2.,list,def solve(seq):,    return [x + 2 for x in seq if x > 2],"def solve(seq):
+    return [x + 2 for x in seq if x > 2]",True,pass,41,"def solve(seq):
+    return [x + 2 for x in seq if x > 2]",True,pass,41,41
+D029,"Keep elements of items that are divisible by 4, then give a list of values.",list,def solve(items):,    return [x for x in items if x % 4 == 0],"def solve(items):
+    return [item for item in items if item not in (0, None)]",False,wrong,5,"def solve(items):
+    return [x for x in items if x % 4 == 0]",True,pass,41,41
+E029,Return a list of values for elements of seq that are divisible by 4.,list,def solve(seq):,    return [x for x in seq if x % 4 == 0],"def solve(seq):
+    return [x for x in seq if x % 4 == 0]",True,pass,41,"def solve(seq):
+    return [x for x in seq if x % 4 == 0]",True,pass,41,41
+D030,"Keep elements of items that are less than 6, then give a list of values times 8.",list,def solve(items):,    return [x * 8 for x in items if x < 6],"def solve(items):
+    return [x * 6 for x in items if x < 6]",False,wrong,8,"def solve(items):
+    return [x * 6 for x in items if x < 8]",False,wrong,6,41
+E030,Return a list of values times 8 for elements of seq that are less than 6.,list,def solve(seq):,    return [x * 8 for x in seq if x < 6],"def solve(seq):
+    return [x * 8 for x in seq if x < 6]",True,pass,41,"def solve(seq):
+    return [x * 8 for x in seq if x < 6]",True,pass,41,41
+D031,"Keep elements of items that are even, then give a list of values times 7.",list,def solve(items):,    return [x * 7 for x in items if x % 2 == 0],"def solve(items):
+    return [x * 7 for x in items if x % 2 == 0]",True,pass,41,"def solve(items):
+    return [x * 7 for x in items if x % 2 == 0]",True,pass,41,41
+E031,Return a list of values times 7 for elements of seq that are even.,list,def solve(seq):,    return [x * 7 for x in seq if x % 2 == 0],"def solve(seq):
+    return [x * 7 for x in seq if x % 2 == 0]",True,pass,41,"def solve(seq):
+    return [x * 7 for x in seq if x % 2 == 0]",True,pass,41,41
+D032,"Keep elements of nums that are less than 6, then give a list of values plus 8.",list,def solve(nums):,    return [x + 8 for x in nums if x < 6],"def solve(nums):
+    return [x + 8 for x in nums if x < 6]",True,pass,41,"def solve(nums):
+    return [x + 6 for x in nums if x < 8]",False,wrong,4,41
+E032,Return a list of values plus 8 for elements of seq that are less than 6.,list,def solve(seq):,    return [x + 8 for x in seq if x < 6],"def solve(seq):
+    return [x + 8 for x in seq if x < 6]",True,pass,41,"def solve(seq):
+    return [x + 8 for x in seq if x < 6]",True,pass,41,41
+D033,"Keep elements of values that are divisible by 4, then give a list of values plus 7.",list,def solve(values):,    return [x + 7 for x in values if x % 4 == 0],"def solve(values):
+    return [x + 7 for x in values if x % 4 == 0]",True,pass,41,"def solve(values):
+    return [x + 4 for x in values if x % 7 == 0]",False,wrong,18,41
+E033,Return a list of values plus 7 for elements of seq that are divisible by 4.,list,def solve(seq):,    return [x + 7 for x in seq if x % 4 == 0],"def solve(seq):
+    return [x + 7 for x in seq if x % 4 == 0]",True,pass,41,"def solve(seq):
+    return [x + 7 for x in seq if x % 4 == 0]",True,pass,41,41
+D034,"Keep elements of values that are positive, then give a list of squares.",list,def solve(values):,    return [x * x for x in values if x > 0],"def solve(values):
+    return [x * x for x in values if x > 0]",True,pass,41,"def solve(values):
+    return [x * x for x in values if x > 0]",True,pass,41,41
+E034,Return a list of squares for elements of seq that are positive.,list,def solve(seq):,    return [x * x for x in seq if x > 0],"def solve(seq):
+    return [x * x for x in seq if x > 0]",True,pass,41,"def solve(seq):
+    return [x * x for x in seq if x > 0]",True,pass,41,41
+D035,"Keep elements of data that are greater than 6, then give a list of values times 1.",list,def solve(data):,    return [x * 1 for x in data if x > 6],"def solve(data):
+    return [x * 6 for x in data if x > 6]",False,wrong,23,"def solve(data):
+    return [x * 6 for x in data if x > 6]",False,wrong,23,41
+E035,Return a list of values times 1 for elements of seq that are greater than 6.,list,def solve(seq):,    return [x * 1 for x in seq if x > 6],"def solve(seq):
+    return [x * 1 for x in seq if x > 6]",True,pass,41,"def solve(seq):
+    return [x * 1 for x in seq if x > 6]",True,pass,41,41
+D036,"Keep elements of data that are divisible by 2, then give a list of negated values.",list,def solve(data):,    return [-x for x in data if x % 2 == 0],"def solve(data):
+    return [x * 2 for x in data if x >= 0]",False,wrong,9,"def solve(data):
+    return [x for x in data if x % 2 == 0]",False,wrong,15,41
+E036,Return a list of negatives for elements of seq that are divisible by 2.,list,def solve(seq):,    return [-x for x in seq if x % 2 == 0],"def solve(seq):
+    return [-x for x in seq if x % 2 == 0]",True,pass,41,"def solve(seq):
+    return [-x for x in seq if x % 2 == 0]",True,pass,41,41
+D037,"Keep elements of data that are less than 9, then give a list of values times 2.",list,def solve(data):,    return [x * 2 for x in data if x < 9],"def solve(data):
+    return [x * 2 for x in data if x < 9]",True,pass,41,"def solve(data):
+    return [x * 9 for x in data if x < 9]",False,wrong,5,41
+E037,Return a list of values times 2 for elements of seq that are less than 9.,list,def solve(seq):,    return [x * 2 for x in seq if x < 9],"def solve(seq):
+    return [x * 2 for x in seq if x < 9]",True,pass,41,"def solve(seq):
+    return [x * 2 for x in seq if x < 9]",True,pass,41,41
+D038,"Keep elements of items that are positive, then give a list of values times 4.",list,def solve(items):,    return [x * 4 for x in items if x > 0],"def solve(items):
+    return [x * 4 for x in items if x > 0]",True,pass,41,"def solve(items):
+    return [x * 4 for x in items if x > 0]",True,pass,41,41
+E038,Return a list of values times 4 for elements of seq that are positive.,list,def solve(seq):,    return [x * 4 for x in seq if x > 0],"def solve(seq):
+    return [x * 4 for x in seq if x > 0]",True,pass,41,"def solve(seq):
+    return [x * 4 for x in seq if x > 0]",True,pass,41,41
+D039,"Keep elements of values that are divisible by 6, then give a list of values times 6.",list,def solve(values):,    return [x * 6 for x in values if x % 6 == 0],"def solve(values):
+    return [x * 6 for x in values if x % 6 == 0]",True,pass,41,"def solve(values):
+    return [x * 6 for x in values if x % 6 == 0]",True,pass,41,41
+E039,Return a list of values times 6 for elements of seq that are divisible by 6.,list,def solve(seq):,    return [x * 6 for x in seq if x % 6 == 0],"def solve(seq):
+    return [x * 6 for x in seq if x % 6 == 0]",True,pass,41,"def solve(seq):
+    return [x * 6 for x in seq if x % 6 == 0]",True,pass,41,41
+D040,"Keep elements of xs that are greater than 5, then give a list of values times 6.",list,def solve(xs):,    return [x * 6 for x in xs if x > 5],"def solve(xs):
+    return [x * 5 for x in xs if x > 5]",False,wrong,22,"def solve(xs):
+    return [x * 5 for x in xs if x > 5]",False,wrong,22,41
+E040,Return a list of values times 6 for elements of seq that are greater than 5.,list,def solve(seq):,    return [x * 6 for x in seq if x > 5],"def solve(seq):
+    return [x * 6 for x in seq if x > 5]",True,pass,41,"def solve(seq):
+    return [x * 6 for x in seq if x > 5]",True,pass,41,41
+D041,"Keep elements of a that are less than 7, then give the sum of squares.",sum,def solve(a):,    return sum(x * x for x in a if x < 7),"def solve(a):
+    return sum(x * x for x in a if x < 7)",True,pass,41,"def solve(a):
+    return sum(x * x for x in a if x < 7)",True,pass,41,41
+E041,Return the sum of squares for elements of seq that are less than 7.,sum,def solve(seq):,    return sum(x * x for x in seq if x < 7),"def solve(seq):
+    return sum(x * x for x in seq if x < 7)",True,pass,41,"def solve(seq):
+    return sum(key for x in seq if x < 7)",False,NameError,5,41
+D042,"Keep elements of a that are less than 8, then give the sum of values times 8.",sum,def solve(a):,    return sum(x * 8 for x in a if x < 8),"def solve(a):
+    return sum(x * 8 for x in a if x < 8)",True,pass,41,"def solve(a):
+    return sum(x * 8 for x in a if x < 8)",True,pass,41,41
+E042,Return the sum of values times 8 for elements of seq that are less than 8.,sum,def solve(seq):,    return sum(x * 8 for x in seq if x < 8),"def solve(seq):
+    return sum(x * 8 for x in seq if x < 8)",True,pass,41,"def solve(seq):
+    return sum(key for x in seq if x < 8)",False,NameError,4,41
+D043,"Keep elements of xs that are negative, then give the sum of values times 2.",sum,def solve(xs):,    return sum(x * 2 for x in xs if x < 0),"def solve(xs):
+    return sum(x * 2 for x in xs if x < 0)",True,pass,41,"def solve(xs):
+    return sum(x * 2 for x in xs if x < 0)",True,pass,41,41
+E043,Return the sum of values times 2 for elements of seq that are negative.,sum,def solve(seq):,    return sum(x * 2 for x in seq if x < 0),"def solve(seq):
+    return sum(x * 2 for x in seq if x < 0)",True,pass,41,"def solve(seq):
+    return sum(key for x in seq if x < 0)",False,NameError,15,41
+D044,"Keep elements of nums that are less than 4, then give the sum of values times 2.",sum,def solve(nums):,    return sum(x * 2 for x in nums if x < 4),"def solve(nums):
+    return sum(x * 4 for x in nums if x < 4)",False,wrong,11,"def solve(nums):
+    return sum(x * 4 for x in nums if x < 4)",False,wrong,11,41
+E044,Return the sum of values times 2 for elements of seq that are less than 4.,sum,def solve(seq):,    return sum(x * 2 for x in seq if x < 4),"def solve(seq):
+    return sum(x * 2 for x in seq if x < 4)",True,pass,41,"def solve(seq):
+    return sum( - 4 for x in seq if x < 4)",False,wrong,9,41
+D045,"Keep elements of nums that are odd, then give the sum of values plus 8.",sum,def solve(nums):,    return sum(x + 8 for x in nums if x % 2 != 0),"def solve(nums):
+    return sum(x + 8 for x in nums if x % 2 != 0)",True,pass,41,"def solve(nums):
+    return sum(x + 8 for x in nums if x % 2 != 0)",True,pass,41,41
+E045,Return the sum of values plus 8 for elements of seq that are odd.,sum,def solve(seq):,    return sum(x + 8 for x in seq if x % 2 != 0),"def solve(seq):
+    return sum(x + 8 for x in seq if x % 2 != 0)",True,pass,41,"def solve(seq):
+    return sum(key for x in seq if x % 2 != 0)",False,NameError,13,41
+D046,"Keep elements of xs that are greater than 8, then give the sum of values plus 5.",sum,def solve(xs):,    return sum(x + 5 for x in xs if x > 8),"def solve(xs):
+    return sum(x + 5 for x in xs if x > 8)",True,pass,41,"def solve(xs):
+    return sum(x + 8 for x in xs if x > 8)",False,wrong,26,41
+E046,Return the sum of values plus 5 for elements of seq that are greater than 8.,sum,def solve(seq):,    return sum(x + 5 for x in seq if x > 8),"def solve(seq):
+    return sum(x + 5 for x in seq if x > 8)",True,pass,41,"def solve(seq):
+    return sum(key for x in seq if x > 8)",False,NameError,26,41
+D047,"Keep elements of nums that are greater than 5, then give the sum of values plus 7.",sum,def solve(nums):,    return sum(x + 7 for x in nums if x > 5),"def solve(nums):
+    return sum(x + 7 for x in nums if x > 5)",True,pass,41,"def solve(nums):
+    return sum(x + 7 for x in nums if x > 5)",True,pass,41,41
+E047,Return the sum of values plus 7 for elements of seq that are greater than 5.,sum,def solve(seq):,    return sum(x + 7 for x in seq if x > 5),"def solve(seq):
+    return sum(x + 7 for x in seq if x > 5)",True,pass,41,"def solve(seq):
+    return sum( - 5 for x in seq if x > 5)",False,wrong,22,41
+D048,"Keep elements of xs that are greater than 5, then give the sum of values plus 3.",sum,def solve(xs):,    return sum(x + 3 for x in xs if x > 5),"def solve(xs):
+    return sum(x + 3 for x in xs if x > 5)",True,pass,41,"def solve(xs):
+    return sum(x + 3 for x in xs if x > 5)",True,pass,41,41
+E048,Return the sum of values plus 3 for elements of seq that are greater than 5.,sum,def solve(seq):,    return sum(x + 3 for x in seq if x > 5),"def solve(seq):
+    return sum(x + 3 for x in seq if x > 5)",True,pass,41,"def solve(seq):
+    return sum( - 5 for x in seq if x > 5)",False,wrong,22,41
+D049,"Keep elements of items that are positive, then give the sum of values times 7.",sum,def solve(items):,    return sum(x * 7 for x in items if x > 0),"def solve(items):
+    return sum(x * 7 for x in items if x > 0)",True,pass,41,"def solve(items):
+    return sum(x * 7 for x in items if x > 0)",True,pass,41,41
+E049,Return the sum of values times 7 for elements of seq that are positive.,sum,def solve(seq):,    return sum(x * 7 for x in seq if x > 0),"def solve(seq):
+    return sum(x * 7 for x in seq if x > 0)",True,pass,41,"def solve(seq):
+    return sum(key for x in seq if x > 0)",False,NameError,14,41
+D050,"Keep elements of nums that are greater than 6, then give the sum of values times 2.",sum,def solve(nums):,    return sum(x * 2 for x in nums if x > 6),"def solve(nums):
+    return sum(x * 2 for x in nums if x > 6)",True,pass,41,"def solve(nums):
+    return sum(x * 6 for x in nums if x > 6)",False,wrong,23,41
+E050,Return the sum of values times 2 for elements of seq that are greater than 6.,sum,def solve(seq):,    return sum(x * 2 for x in seq if x > 6),"def solve(seq):
+    return sum(x * 2 for x in seq if x > 6)",True,pass,41,"def solve(seq):
+    return sum(key for x in seq if x > 6)",False,NameError,23,41
+D051,"Keep elements of items that are nonpositive, then give the sum of negated values.",sum,def solve(items):,    return sum(-x for x in items if x <= 0),"def solve(items):
+    return sum((x.capitalize() for x in items if x <= 0))",False,AttributeError,13,"def solve(items):
+    return sum(x for x in items if x <= 0)",False,wrong,15,41
+E051,Return the sum of negatives for elements of seq that are nonpositive.,sum,def solve(seq):,    return sum(-x for x in seq if x <= 0),"def solve(seq):
+    return sum(-x for x in seq if x <= 0)",True,pass,41,"def solve(seq):
+    return sum(-x for x in seq if x <= 0)",True,pass,41,41
+D052,"Keep elements of a that are divisible by 2, then give the sum of values plus 4.",sum,def solve(a):,    return sum(x + 4 for x in a if x % 2 == 0),"def solve(a):
+    return sum(x + 4 for x in a if x % 2 == 0)",True,pass,41,"def solve(a):
+    return sum(x + 2 for x in a if x % 4 == 0)",False,wrong,13,41
+E052,Return the sum of values plus 4 for elements of seq that are divisible by 2.,sum,def solve(seq):,    return sum(x + 4 for x in seq if x % 2 == 0),"def solve(seq):
+    return sum(x + 4 for x in seq if x % 2 == 0)",True,pass,41,"def solve(seq):
+    return sum(-x + 4 for x in seq if x % 2 == 0)",False,wrong,17,41
+D053,"Keep elements of xs that are divisible by 9, then give the sum of cubes.",sum,def solve(xs):,    return sum(x ** 3 for x in xs if x % 9 == 0),"def solve(xs):
+    return sum(x ** 3 for x in xs if x % 9 == 0)",True,pass,41,"def solve(xs):
+    return sum(x ** 3 for x in xs if x % 9 == 0)",True,pass,41,41
+E053,Return the sum of cubes for elements of seq that are divisible by 9.,sum,def solve(seq):,    return sum(x ** 3 for x in seq if x % 9 == 0),"def solve(seq):
+    return sum(x ** 3 for x in seq if x % 9 == 0)",True,pass,41,"def solve(seq):
+    return sum(-x ** 3 for x in seq if x % 9 == 0)",False,wrong,29,41
+D054,"Keep elements of a that are divisible by 4, then give the sum of values plus 4.",sum,def solve(a):,    return sum(x + 4 for x in a if x % 4 == 0),"def solve(a):
+    return sum(x + 4 for x in a if x % 4 == 0)",True,pass,41,"def solve(a):
+    return sum(x + 4 for x in a if x % 4 == 0)",True,pass,41,41
+E054,Return the sum of values plus 4 for elements of seq that are divisible by 4.,sum,def solve(seq):,    return sum(x + 4 for x in seq if x % 4 == 0),"def solve(seq):
+    return sum(x + 4 for x in seq if x % 4 == 0)",True,pass,41,"def solve(seq):
+    return sum(-x + 4 for x in seq if x % 4 == 0)",False,wrong,25,41
+D055,"Keep elements of a that are less than 8, then give the sum of values plus 8.",sum,def solve(a):,    return sum(x + 8 for x in a if x < 8),"def solve(a):
+    return sum(x + 8 for x in a if x < 8)",True,pass,41,"def solve(a):
+    return sum(x + 8 for x in a if x < 8)",True,pass,41,41
+E055,Return the sum of values plus 8 for elements of seq that are less than 8.,sum,def solve(seq):,    return sum(x + 8 for x in seq if x < 8),"def solve(seq):
+    return sum(x + 8 for x in seq if x < 8)",True,pass,41,"def solve(seq):
+    return sum( - 8 for x in seq if x < 8)",False,wrong,4,41
+D056,"Keep elements of a that are divisible by 8, then give the sum of values times 6.",sum,def solve(a):,    return sum(x * 6 for x in a if x % 8 == 0),"def solve(a):
+    return sum(x * 8 for x in a if x % 8 == 0)",False,wrong,30,"def solve(a):
+    return sum(x * 8 for x in a if x % 8 == 0)",False,wrong,30,41
+E056,Return the sum of values times 6 for elements of seq that are divisible by 8.,sum,def solve(seq):,    return sum(x * 6 for x in seq if x % 8 == 0),"def solve(seq):
+    return sum(x * 6 for x in seq if x % 8 == 0)",True,pass,41,"def solve(seq):
+    return sum(-x * 6 for x in seq if x % 8 == 0)",False,wrong,30,41
+D057,"Keep elements of data that are nonzero, then give the sum of absolute values.",sum,def solve(data):,    return sum(abs(x) for x in data if x != 0),"def solve(data):
+    return sum(abs(x) for x in data if x != 0)",True,pass,41,"def solve(data):
+    return sum(abs(x) for x in data if x != 0)",True,pass,41,41
+E057,Return the sum of absolute values for elements of seq that are nonzero.,sum,def solve(seq):,    return sum(abs(x) for x in seq if x != 0),"def solve(seq):
+    return sum(abs(x) for x in seq if x != 0)",True,pass,41,"def solve(seq):
+    return sum(-x for x in seq if x != 0)",False,wrong,14,41
+D058,"Keep elements of a that are less than 2, then give the sum of values plus 3.",sum,def solve(a):,    return sum(x + 3 for x in a if x < 2),"def solve(a):
+    return sum(x + 3 for x in a if x < 2)",True,pass,41,"def solve(a):
+    return sum(x + 2 for x in a if x < 3)",False,wrong,9,41
+E058,Return the sum of values plus 3 for elements of seq that are less than 2.,sum,def solve(seq):,    return sum(x + 3 for x in seq if x < 2),"def solve(seq):
+    return sum(x + 3 for x in seq if x < 2)",True,pass,41,"def solve(seq):
+    return sum( - 2 for x in seq if x < 2)",False,wrong,12,41
+D059,"Keep elements of xs that are less than 4, then give the sum of values.",sum,def solve(xs):,    return sum(x for x in xs if x < 4),"def solve(xs):
+    return sum(x.count(x) for x in xs if x < 4)",False,AttributeError,8,"def solve(xs):
+    return sum(x for x in xs if x < 4)",True,pass,41,41
+E059,Return the sum of values for elements of seq that are less than 4.,sum,def solve(seq):,    return sum(x for x in seq if x < 4),"def solve(seq):
+    return sum(x for x in seq if x < 4)",True,pass,41,"def solve(seq):
+    return sum(key for x in seq if x < 4)",False,NameError,8,41
+D060,"Keep elements of xs that are divisible by 2, then give the sum of values plus 1.",sum,def solve(xs):,    return sum(x + 1 for x in xs if x % 2 == 0),"def solve(xs):
+    return sum(x + 1 for x in xs if x % 2 == 0)",True,pass,41,"def solve(xs):
+    return sum(x + 1 for x in xs if x % 2 == 0)",True,pass,41,41
+E060,Return the sum of values plus 1 for elements of seq that are divisible by 2.,sum,def solve(seq):,    return sum(x + 1 for x in seq if x % 2 == 0),"def solve(seq):
+    return sum(x + 1 for x in seq if x % 2 == 0)",True,pass,41,"def solve(seq):
+    return sum(-x + 1 for x in seq if x % 2 == 0)",False,wrong,17,41
+D061,"Keep elements of items that are less than 3, then give the sum of negated values.",sum,def solve(items):,    return sum(-x for x in items if x < 3),"def solve(items):
+    return sum((x.capitalize() for x in items if x < 3))",False,AttributeError,9,"def solve(items):
+    return sum(x for x in items if x < 3)",False,wrong,11,41
+E061,Return the sum of negatives for elements of seq that are less than 3.,sum,def solve(seq):,    return sum(-x for x in seq if x < 3),"def solve(seq):
+    return sum(-x for x in seq if x < 3)",True,pass,41,"def solve(seq):
+    return sum(-x for x in seq if x < 3)",True,pass,41,41
+D062,"Keep elements of xs that are greater than 5, then give the sum of values plus 5.",sum,def solve(xs):,    return sum(x + 5 for x in xs if x > 5),"def solve(xs):
+    return sum(x + 5 for x in xs if x > 5)",True,pass,41,"def solve(xs):
+    return sum(x + 5 for x in xs if x > 5)",True,pass,41,41
+E062,Return the sum of values plus 5 for elements of seq that are greater than 5.,sum,def solve(seq):,    return sum(x + 5 for x in seq if x > 5),"def solve(seq):
+    return sum(x + 5 for x in seq if x > 5)",True,pass,41,"def solve(seq):
+    return sum(key for x in seq if x > 5 else 5",False,syntax,0,41
+D063,"Keep elements of a that are divisible by 7, then give the sum of values plus 5.",sum,def solve(a):,    return sum(x + 5 for x in a if x % 7 == 0),"def solve(a):
+    return sum(x + 5 for x in a if x % 7 == 0)",True,pass,41,"def solve(a):
+    return sum(x + 7 for x in a if x % 7 == 0)",False,wrong,23,41
+E063,Return the sum of values plus 5 for elements of seq that are divisible by 7.,sum,def solve(seq):,    return sum(x + 5 for x in seq if x % 7 == 0),"def solve(seq):
+    return sum(x + 5 for x in seq if x % 7 == 0)",True,pass,41,"def solve(seq):
+    return sum( - 7 for x in seq if x % 7 == 0)",False,wrong,23,41
+D064,"Keep elements of xs that are greater than 6, then give the sum of values times 6.",sum,def solve(xs):,    return sum(x * 6 for x in xs if x > 6),"def solve(xs):
+    return sum(x * 6 for x in xs if x > 6)",True,pass,41,"def solve(xs):
+    return sum(x * 6 for x in xs if x > 6)",True,pass,41,41
+E064,Return the sum of values times 6 for elements of seq that are greater than 6.,sum,def solve(seq):,    return sum(x * 6 for x in seq if x > 6),"def solve(seq):
+    return sum(x * 6 for x in seq if x > 6)",True,pass,41,"def solve(seq):
+    return sum(key for x in seq if x > 6)",False,NameError,23,41
+D065,"Keep elements of data that are less than 5, then give the sum of values times 1.",sum,def solve(data):,    return sum(x * 1 for x in data if x < 5),"def solve(data):
+    return sum(x * 5 for x in data if x < 5)",False,wrong,10,"def solve(data):
+    return sum(x * 5 for x in data if x < 5)",False,wrong,10,41
+E065,Return the sum of values times 1 for elements of seq that are less than 5.,sum,def solve(seq):,    return sum(x * 1 for x in seq if x < 5),"def solve(seq):
+    return sum(x * 1 for x in seq if x < 5)",True,pass,41,"def solve(seq):
+    return sum(-x * 1 for x in seq if x < 5)",False,wrong,10,41
+D066,"Keep elements of nums that are even, then give the sum of values plus 7.",sum,def solve(nums):,    return sum(x + 7 for x in nums if x % 2 == 0),"def solve(nums):
+    return sum(x + 7 for x in nums if x % 2 == 0)",True,pass,41,"def solve(nums):
+    return sum(x + 7 for x in nums if x % 2 == 0)",True,pass,41,41
+E066,Return the sum of values plus 7 for elements of seq that are even.,sum,def solve(seq):,    return sum(x + 7 for x in seq if x % 2 == 0),"def solve(seq):
+    return sum(x + 7 for x in seq if x % 2 == 0)",True,pass,41,"def solve(seq):
+    return sum(key for x in seq if x % 2 == 0)",False,NameError,13,41
+D067,"Keep elements of data that are divisible by 5, then give the sum of values times 7.",sum,def solve(data):,    return sum(x * 7 for x in data if x % 5 == 0),"def solve(data):
+    return sum(x * 5 for x in data if x % 5 == 0)",False,wrong,26,"def solve(data):
+    return sum(x * 5 for x in data if x % 5 == 0)",False,wrong,26,41
+E067,Return the sum of values times 7 for elements of seq that are divisible by 5.,sum,def solve(seq):,    return sum(x * 7 for x in seq if x % 5 == 0),"def solve(seq):
+    return sum(x * 7 for x in seq if x % 5 == 0)",True,pass,41,"def solve(seq):
+    return sum(-x * 7 for x in seq if x % 5 == 0)",False,wrong,26,41
+D068,"Keep elements of items that are divisible by 7, then give the sum of values plus 3.",sum,def solve(items):,    return sum(x + 3 for x in items if x % 7 == 0),"def solve(items):
+    return sum(x + 7 for x in items if x % 7 == 0)",False,wrong,23,"def solve(items):
+    return sum(x + 3 for x in items if x % 3 == 0)",False,wrong,18,41
+E068,Return the sum of values plus 3 for elements of seq that are divisible by 7.,sum,def solve(seq):,    return sum(x + 3 for x in seq if x % 7 == 0),"def solve(seq):
+    return sum(x + 3 for x in seq if x % 7 == 0)",True,pass,41,"def solve(seq):
+    return sum(-x + 3 for x in seq if x % 7 == 0)",False,wrong,29,41
+D069,"Keep elements of data that are less than 3, then give the sum of values plus 3.",sum,def solve(data):,    return sum(x + 3 for x in data if x < 3),"def solve(data):
+    return sum(x + 3 for x in data if x < 3)",True,pass,41,"def solve(data):
+    return sum(x + 3 for x in data if x < 3)",True,pass,41,41
+E069,Return the sum of values plus 3 for elements of seq that are less than 3.,sum,def solve(seq):,    return sum(x + 3 for x in seq if x < 3),"def solve(seq):
+    return sum(x + 3 for x in seq if x < 3)",True,pass,41,"def solve(seq):
+    return sum( - 3 for x in seq if x < 3)",False,wrong,10,41
+D070,"Keep elements of items that are even, then give the sum of values plus 5.",sum,def solve(items):,    return sum(x + 5 for x in items if x % 2 == 0),"def solve(items):
+    return sum(x + 5 for x in items if x % 2 == 0)",True,pass,41,"def solve(items):
+    return sum(x + 5 for x in items if x % 2 == 0)",True,pass,41,41
+E070,Return the sum of values plus 5 for elements of seq that are even.,sum,def solve(seq):,    return sum(x + 5 for x in seq if x % 2 == 0),"def solve(seq):
+    return sum(x + 5 for x in seq if x % 2 == 0)",True,pass,41,"def solve(seq):
+    return sum(key for x in seq if x % 2 == 0)",False,NameError,13,41
+D071,"Keep elements of items that are nonzero, then give the sum of values times 8.",sum,def solve(items):,    return sum(x * 8 for x in items if x != 0),"def solve(items):
+    return sum(x * 8 for x in items if x != 0)",True,pass,41,"def solve(items):
+    return sum(x * 8 for x in items if x != 0)",True,pass,41,41
+E071,Return the sum of values times 8 for elements of seq that are nonzero.,sum,def solve(seq):,    return sum(x * 8 for x in seq if x != 0),"def solve(seq):
+    return sum(x * 8 for x in seq if x != 0)",True,pass,41,"def solve(seq):
+    return sum(key for x in seq if x != 0)",False,NameError,3,41
+D072,"Keep elements of xs that are divisible by 3, then give the sum of values plus 1.",sum,def solve(xs):,    return sum(x + 1 for x in xs if x % 3 == 0),"def solve(xs):
+    return sum(x + 1 for x in xs if x % 3 == 0)",True,pass,41,"def solve(xs):
+    return sum(x + 1 for x in xs if x % 3 == 0)",True,pass,41,41
+E072,Return the sum of values plus 1 for elements of seq that are divisible by 3.,sum,def solve(seq):,    return sum(x + 1 for x in seq if x % 3 == 0),"def solve(seq):
+    return sum(x + 1 for x in seq if x % 3 == 0)",True,pass,41,"def solve(seq):
+    return sum(-x + 1 for x in seq if x % 3 == 0)",False,wrong,22,41
+D073,"Keep elements of items that are divisible by 4, then give the sum of values times 7.",sum,def solve(items):,    return sum(x * 7 for x in items if x % 4 == 0),"def solve(items):
+    return sum(x * 7 for x in items if x % 4 == 0)",True,pass,41,"def solve(items):
+    return sum(x * 4 for x in items if x % 7 == 0)",False,wrong,22,41
+E073,Return the sum of values times 7 for elements of seq that are divisible by 4.,sum,def solve(seq):,    return sum(x * 7 for x in seq if x % 4 == 0),"def solve(seq):
+    return sum(x * 7 for x in seq if x % 4 == 0)",True,pass,41,"def solve(seq):
+    return sum(-x * 7 for x in seq if x % 4 == 0)",False,wrong,25,41
+D074,"Keep elements of xs that are less than 8, then give the sum of values times 1.",sum,def solve(xs):,    return sum(x * 1 for x in xs if x < 8),"def solve(xs):
+    return sum(x * 8 for x in xs if x < 8)",False,wrong,7,"def solve(xs):
+    return sum(x * 8 for x in xs if x < 8)",False,wrong,7,41
+E074,Return the sum of values times 1 for elements of seq that are less than 8.,sum,def solve(seq):,    return sum(x * 1 for x in seq if x < 8),"def solve(seq):
+    return sum(x * 1 for x in seq if x < 8)",True,pass,41,"def solve(seq):
+    return sum(-x * 1 for x in seq if x < 8)",False,wrong,7,41
+D075,"Keep elements of values that are divisible by 4, then give the sum of values.",sum,def solve(values):,    return sum(x for x in values if x % 4 == 0),"def solve(values):
+    return sum(x.count(ex))",False,NameError,0,"def solve(values):
+    return sum(x for x in values if x % 4 == 0)",True,pass,41,41
+E075,Return the sum of values for elements of seq that are divisible by 4.,sum,def solve(seq):,    return sum(x for x in seq if x % 4 == 0),"def solve(seq):
+    return sum(x for x in seq if x % 4 == 0)",True,pass,41,"def solve(seq):
+    return sum(key for x in seq if x % 4 == 0)",False,NameError,20,41
+D076,"Keep elements of nums that are less than 2, then give the sum of values plus 4.",sum,def solve(nums):,    return sum(x + 4 for x in nums if x < 2),"def solve(nums):
+    return sum(x + 4 for x in nums if x < 2)",True,pass,41,"def solve(nums):
+    return sum(x + 2 for x in nums if x < 4)",False,wrong,8,41
+E076,Return the sum of values plus 4 for elements of seq that are less than 2.,sum,def solve(seq):,    return sum(x + 4 for x in seq if x < 2),"def solve(seq):
+    return sum(x + 4 for x in seq if x < 2)",True,pass,41,"def solve(seq):
+    return sum( - 2 for x in seq if x < 2)",False,wrong,12,41
+D077,"Keep elements of nums that are less than 5, then give the sum of values plus 5.",sum,def solve(nums):,    return sum(x + 5 for x in nums if x < 5),"def solve(nums):
+    return sum(x + 5 for x in nums if x < 5)",True,pass,41,"def solve(nums):
+    return sum(x + 5 for x in nums if x < 5)",True,pass,41,41
+E077,Return the sum of values plus 5 for elements of seq that are less than 5.,sum,def solve(seq):,    return sum(x + 5 for x in seq if x < 5),"def solve(seq):
+    return sum(x + 5 for x in seq if x < 5)",True,pass,41,"def solve(seq):
+    return sum( - 5 for x in seq if x < 5)",False,wrong,8,41
+D078,"Keep elements of a that are less than 5, then give the sum of values plus 8.",sum,def solve(a):,    return sum(x + 8 for x in a if x < 5),"def solve(a):
+    return sum(x + 5 for x in a if x < 5)",False,wrong,7,"def solve(a):
+    return sum(x + 8 for x in a if x < 8)",False,wrong,29,41
+E078,Return the sum of values plus 8 for elements of seq that are less than 5.,sum,def solve(seq):,    return sum(x + 8 for x in seq if x < 5),"def solve(seq):
+    return sum(x + 8 for x in seq if x < 5)",True,pass,41,"def solve(seq):
+    return sum( - 5 for x in seq if x < 5)",False,wrong,8,41
+D079,"Keep elements of nums that are greater than 4, then give the sum of squares.",sum,def solve(nums):,    return sum(x * x for x in nums if x > 4),"def solve(nums):
+    return sum(x * x for x in nums if x > 4)",True,pass,41,"def solve(nums):
+    return sum(x * x for x in nums if x > 4)",True,pass,41,41
+E079,Return the sum of squares for elements of seq that are greater than 4.,sum,def solve(seq):,    return sum(x * x for x in seq if x > 4),"def solve(seq):
+    return sum(x * x for x in seq if x > 4)",True,pass,41,"def solve(seq):
+    return sum(key for x in seq if x > 4)",False,NameError,20,41
+D080,"Keep elements of xs that are greater than 3, then give the sum of squares.",sum,def solve(xs):,    return sum(x * x for x in xs if x > 3),"def solve(xs):
+    return sum(x * x for x in xs if x > 3)",True,pass,41,"def solve(xs):
+    return sum(x * x for x in xs if x > 3)",True,pass,41,41
+E080,Return the sum of squares for elements of seq that are greater than 3.,sum,def solve(seq):,    return sum(x * x for x in seq if x > 3),"def solve(seq):
+    return sum(x * x for x in seq if x > 3)",True,pass,41,"def solve(seq):
+    return sum(key for x in seq if x > 3)",False,NameError,19,41
+D081,"Keep elements of items that are less than 5, then use a loop to find the sum of values plus 6.",loop,def solve(items):,"    total = 0
+    for x in items:
+        if x < 5:
+            total += x + 6
+    return total","def solve(items):
+    total = 0
+    for x in items:
+        if x < 5:
+            total += x + 6
+    return total",True,pass,41,"def solve(items):
+    total = 0
+    for x in items:
+        if x < 5:
+            total += x + 6
+    return total",True,pass,41,41
+E081,Use a loop to sum values plus 6 for elements of seq that are less than 5.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x < 5:
+            total += x + 6
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x < 5:
+            total += x + 6
+    return total",True,pass,41,"def solve(seq):
+    total = [x + 6 for x in seq if x < 5]
+    return sum(x + 6)",False,NameError,0,41
+D082,"Keep elements of values that are less than 8, then use a loop to find the sum of values times 3.",loop,def solve(values):,"    total = 0
+    for x in values:
+        if x < 8:
+            total += x * 3
+    return total","def solve(values):
+    total = 0
+    for x in values:
+        if x < 8:
+            total += x * 3
+    return total",True,pass,41,"def solve(values):
+    total = 0
+    for x in values:
+        if x < 8:
+            total += x * 3
+    return total",True,pass,41,41
+E082,Use a loop to sum values times 3 for elements of seq that are less than 8.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x < 8:
+            total += x * 3
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x < 8:
+            total += x * 3
+    return total",True,pass,41,"def solve(seq):
+    total = [x * 3 for x in seq if x < 8]
+    return sum(x * 3)",False,NameError,0,41
+D083,"Keep elements of data that are greater than 3, then use a loop to find the sum of values times 8.",loop,def solve(data):,"    total = 0
+    for x in data:
+        if x > 3:
+            total += x * 8
+    return total","def solve(data):
+    total = 0
+    for x in data:
+        if x > 3:
+            total += x * 8
+    return total",True,pass,41,"def solve(data):
+    total = 0
+    for x in data:
+        if x > 3:
+            total += x * 8
+    return total",True,pass,41,41
+E083,Use a loop to sum values times 8 for elements of seq that are greater than 3.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x > 3:
+            total += x * 8
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 3:
+            total += x * 8
+    return total",True,pass,41,"def solve(seq):
+    total = [x * 8 for x in seq if x > 3]
+    return total",False,wrong,0,41
+D084,"Keep elements of data that are greater than 8, then use a loop to find the sum of values plus 4.",loop,def solve(data):,"    total = 0
+    for x in data:
+        if x > 8:
+            total += x + 4
+    return total","def solve(data):
+    total = 0
+    for x in data:
+        if x > 8:
+            total += x + 4
+    return total",True,pass,41,"def solve(data):
+    total = 0
+    for x in data:
+        if x > 8:
+            total += x + 4
+    return total",True,pass,41,41
+E084,Use a loop to sum values plus 4 for elements of seq that are greater than 8.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x > 8:
+            total += x + 4
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 8:
+            total += x + 4
+    return total",True,pass,41,"def solve(seq):
+    total = [x + 4 for x in top if x > 8]
+    return sum(x)",False,NameError,0,41
+D085,"Keep elements of xs that are divisible by 6, then use a loop to find the sum of values plus 2.",loop,def solve(xs):,"    total = 0
+    for x in xs:
+        if x % 6 == 0:
+            total += x + 2
+    return total","def solve(xs):
+    total = 0
+    for x in xs:
+        if x % 6 == 0:
+            total += x + 2
+    return total",True,pass,41,"def solve(xs):
+    total = 0
+    for x in xs:
+        if x % 6 == 0:
+            total += x + 2
+    return total",True,pass,41,41
+E085,Use a loop to sum values plus 2 for elements of seq that are divisible by 6.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x % 6 == 0:
+            total += x + 2
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x % 6 == 0:
+            total += x + 2
+    return total",True,pass,41,"def solve(seq):
+    total = [x + 2 for x in seq if x % 6 == 0]
+    return total",False,wrong,0,41
+D086,"Keep elements of items that are greater than 9, then use a loop to find the sum of values plus 2.",loop,def solve(items):,"    total = 0
+    for x in items:
+        if x > 9:
+            total += x + 2
+    return total","def solve(items):
+    total = 0
+    for x in items:
+        if x > 9:
+            total += x + 2
+    return total",True,pass,41,"def solve(items):
+    total = 0
+    for x in items:
+        if x > 9:
+            total += x + 2
+    return total",True,pass,41,41
+E086,Use a loop to sum values plus 2 for elements of seq that are greater than 9.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x > 9:
+            total += x + 2
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 9:
+            total += x + 2
+    return total",True,pass,41,"def solve(seq):
+    total = [x + 2 for x in seq if x > 9]
+    return total",False,wrong,0,41
+D087,"Keep elements of xs that are even, then use a loop to find the sum of negated values.",loop,def solve(xs):,"    total = 0
+    for x in xs:
+        if x % 2 == 0:
+            total += -x
+    return total","def solve(xs):
+    total = 0
+    for x in xs:
+        if x % 2 == 0:
+            total += x
+    return total",False,wrong,17,"def solve(xs):
+    total = 0
+    for x in xs:
+        if x % 2 == 0:
+            total += x
+    return total",False,wrong,17,41
+E087,Use a loop to sum negatives for elements of seq that are even.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x % 2 == 0:
+            total += -x
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x % 2 == 0:
+            total += -x
+    return total",True,pass,41,"def solve(seq):
+    total = 0
+    for x in seq:
+        if x % 2 == 0:
+            total += -x
+    return total",True,pass,41,41
+D088,"Keep elements of a that are greater than 3, then use a loop to find the sum of values plus 7.",loop,def solve(a):,"    total = 0
+    for x in a:
+        if x > 3:
+            total += x + 7
+    return total","def solve(a):
+    total = 0
+    for x in a:
+        if x > 3:
+            total += x + 7
+    return total",True,pass,41,"def solve(a):
+    total = 0
+    for x in a:
+        if x > 3:
+            total += x + 7
+    return total",True,pass,41,41
+E088,Use a loop to sum values plus 7 for elements of seq that are greater than 3.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x > 3:
+            total += x + 7
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 3:
+            total += x + 7
+    return total",True,pass,41,"def solve(seq):
+    total = [x + 7 for x in seq if x > 3]
+    return total",False,wrong,0,41
+D089,"Keep elements of values that are divisible by 7, then use a loop to find the sum of values times 4.",loop,def solve(values):,"    total = 0
+    for x in values:
+        if x % 7 == 0:
+            total += x * 4
+    return total","def solve(values):
+    total = 0
+    for x in values:
+        if x % 7 == 0:
+            total += x * 4
+    return total",True,pass,41,"def solve(values):
+    total = 0
+    for x in values:
+        if x % 7 == 0:
+            total += x * 4
+    return total",True,pass,41,41
+E089,Use a loop to sum values times 4 for elements of seq that are divisible by 7.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x % 7 == 0:
+            total += x * 4
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x % 7 == 0:
+            total += x * 4
+    return total",True,pass,41,"def solve(seq):
+    total = [x * 4 for x inlower_tritdx if x * 4 > 4
+    return sum(x * 4 for x in her_tritdx)",False,syntax,0,41
+D090,"Keep elements of items that are greater than 3, then use a loop to find the sum of values times 1.",loop,def solve(items):,"    total = 0
+    for x in items:
+        if x > 3:
+            total += x * 1
+    return total","def solve(items):
+    total = 0
+    for x in items:
+        if x > 3:
+            total += x * 1
+    return total",True,pass,41,"def solve(items):
+    total = 0
+    for x in items:
+        if x > 3:
+            total += x * 1
+    return total",True,pass,41,41
+E090,Use a loop to sum values times 1 for elements of seq that are greater than 3.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x > 3:
+            total += x * 1
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 3:
+            total += x * 1
+    return total",True,pass,41,"def solve(seq):
+    total = [x * 1 for x in seq if x > 3]
+    return total",False,wrong,0,41
+D091,"Keep elements of nums that are nonpositive, then use a loop to find the sum of values plus 7.",loop,def solve(nums):,"    total = 0
+    for x in nums:
+        if x <= 0:
+            total += x + 7
+    return total","def solve(nums):
+    total = 0
+    for x in nums:
+        if x <= 0:
+            total += x + 7
+    return total",True,pass,41,"def solve(nums):
+    total = 0
+    for x in nums:
+        if x <= 0:
+            total += x + 7
+    return total",True,pass,41,41
+E091,Use a loop to sum values plus 7 for elements of seq that are nonpositive.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x <= 0:
+            total += x + 7
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x <= 0:
+            total += x + 7
+    return total",True,pass,41,"def solve(seq):
+    total = 0
+    for x in seq:
+        if x <= 0:
+            total += x + 7
+    return total",True,pass,41,41
+D092,"Keep elements of a that are less than 9, then use a loop to find the sum of values times 8.",loop,def solve(a):,"    total = 0
+    for x in a:
+        if x < 9:
+            total += x * 8
+    return total","def solve(a):
+    total = 0
+    for x in a:
+        if x < 9:
+            total += x * 8
+    return total",True,pass,41,"def solve(a):
+    total = 0
+    for x in a:
+        if x < 9:
+            total += x * 8
+    return total",True,pass,41,41
+E092,Use a loop to sum values times 8 for elements of seq that are less than 9.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x < 9:
+            total += x * 8
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x < 9:
+            total += x * 8
+    return total",True,pass,41,"def solve(seq):
+    total = [x * 8 for x in seq if x < 9]
+    return sum(x * 8)",False,NameError,0,41
+D093,"Keep elements of nums that are nonpositive, then use a loop to find the sum of values plus 4.",loop,def solve(nums):,"    total = 0
+    for x in nums:
+        if x <= 0:
+            total += x + 4
+    return total","def solve(nums):
+    total = 0
+    for x in nums:
+        if x <= 0:
+            total += x + 4
+    return total",True,pass,41,"def solve(nums):
+    total = 0
+    for x in nums:
+        if x <= 0:
+            total += x + 4
+    return total",True,pass,41,41
+E093,Use a loop to sum values plus 4 for elements of seq that are nonpositive.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x <= 0:
+            total += x + 4
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x <= 0:
+            total += x + 4
+    return total",True,pass,41,"def solve(seq):
+    total = 0
+    for x in seq:
+        if x <= 0:
+            total += x + 4
+    return total",True,pass,41,41
+D094,"Keep elements of values that are nonpositive, then use a loop to find the sum of values plus 3.",loop,def solve(values):,"    total = 0
+    for x in values:
+        if x <= 0:
+            total += x + 3
+    return total","def solve(values):
+    total = 0
+    for x in values:
+        if x <= 0:
+            total += x + 3
+    return total",True,pass,41,"def solve(values):
+    total = 0
+    for x in values:
+        if x <= 0:
+            total += x + 3
+    return total",True,pass,41,41
+E094,Use a loop to sum values plus 3 for elements of seq that are nonpositive.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x <= 0:
+            total += x + 3
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x <= 0:
+            total += x + 3
+    return total",True,pass,41,"def solve(seq):
+    total = [x + 3 for x incount_found = 0
+    for x in seq:
+        if x <= 0:
+            total += x + 3
+    return total",False,syntax,0,41
+D095,"Keep elements of nums that are positive, then use a loop to find the sum of values times 4.",loop,def solve(nums):,"    total = 0
+    for x in nums:
+        if x > 0:
+            total += x * 4
+    return total","def solve(nums):
+    total = 0
+    for x in nums:
+        if x > 0:
+            total += x * 4
+    return total",True,pass,41,"def solve(nums):
+    total = 0
+    for x in nums:
+        if x > 0:
+            total += x * 4
+    return total",True,pass,41,41
+E095,Use a loop to sum values times 4 for elements of seq that are positive.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x > 0:
+            total += x * 4
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 0:
+            total += x * 4
+    return total",True,pass,41,"def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 0:
+            total += x * 4
+    return total",True,pass,41,41
+D096,"Keep elements of xs that are greater than 3, then use a loop to find the sum of values times 3.",loop,def solve(xs):,"    total = 0
+    for x in xs:
+        if x > 3:
+            total += x * 3
+    return total","def solve(xs):
+    total = 0
+    for x in xs:
+        if x > 3:
+            total += x * 3
+    return total",True,pass,41,"def solve(xs):
+    total = 0
+    for x in xs:
+        if x > 3:
+            total += x * 3
+    return total",True,pass,41,41
+E096,Use a loop to sum values times 3 for elements of seq that are greater than 3.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x > 3:
+            total += x * 3
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 3:
+            total += x * 3
+    return total",True,pass,41,"def solve(seq):
+    total = [x * 3 for x in seq if x > 3]
+    return total",False,wrong,0,41
+D097,"Keep elements of a that are less than 9, then use a loop to find the sum of absolute values.",loop,def solve(a):,"    total = 0
+    for x in a:
+        if x < 9:
+            total += abs(x)
+    return total","def solve(a):
+    total = 0
+    for x in a:
+        if x < 9:
+            total += abs(x)
+    return total",True,pass,41,"def solve(a):
+    total = 0
+    for x in a:
+        if x < 9:
+            total += abs(x)
+    return total",True,pass,41,41
+E097,Use a loop to sum absolute values for elements of seq that are less than 9.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x < 9:
+            total += abs(x)
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x < 9:
+            total += abs(x)
+    return total",True,pass,41,"def solve(seq):
+    total = 0
+    for x in seq:
+        if x < 9:
+            total += abs(x)
+    return total",True,pass,41,41
+D098,"Keep elements of xs that are nonpositive, then use a loop to find the sum of negated values.",loop,def solve(xs):,"    total = 0
+    for x in xs:
+        if x <= 0:
+            total += -x
+    return total","def solve(xs):
+    total = 0
+    for x in xs:
+        if x <= 0:
+            total += x ** 3
+    return total",False,wrong,15,"def solve(xs):
+    total = 0
+    for x in xs:
+        if x <= 0:
+            total += x
+    return total",False,wrong,15,41
+E098,Use a loop to sum negatives for elements of seq that are nonpositive.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x <= 0:
+            total += -x
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x <= 0:
+            total += -x
+    return total",True,pass,41,"def solve(seq):
+    total = 0
+    for x in seq:
+        if x <= 0:
+            total += -x
+    return total",True,pass,41,41
+D099,"Keep elements of items that are divisible by 2, then use a loop to find the sum of values times 7.",loop,def solve(items):,"    total = 0
+    for x in items:
+        if x % 2 == 0:
+            total += x * 7
+    return total","def solve(items):
+    total = 0
+    for x in items:
+        if x % 2 == 0:
+            total += x * 7
+    return total",True,pass,41,"def solve(items):
+    total = 0
+    for x in items:
+        if x % 2 == 0:
+            total += x * 7
+    return total",True,pass,41,41
+E099,Use a loop to sum values times 7 for elements of seq that are divisible by 2.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x % 2 == 0:
+            total += x * 7
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x % 2 == 0:
+            total += x * 7
+    return total",True,pass,41,"def solve(seq):
+    total = [x * 7 for x inl]
+    return total",False,syntax,0,41
+D100,"Keep elements of data that are less than 4, then use a loop to find the sum of values times 3.",loop,def solve(data):,"    total = 0
+    for x in data:
+        if x < 4:
+            total += x * 3
+    return total","def solve(data):
+    total = 0
+    for x in data:
+        if x < 4:
+            total += x * 3
+    return total",True,pass,41,"def solve(data):
+    total = 0
+    for x in data:
+        if x < 4:
+            total += x * 3
+    return total",True,pass,41,41
+E100,Use a loop to sum values times 3 for elements of seq that are less than 4.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x < 4:
+            total += x * 3
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x < 4:
+            total += x * 3
+    return total",True,pass,41,"def solve(seq):
+    total = [x * 3 for x in seq if x < 4]
+    return sum(x * 3)",False,NameError,0,41
+D101,"Keep elements of a that are divisible by 6, then use a loop to find the sum of values plus 3.",loop,def solve(a):,"    total = 0
+    for x in a:
+        if x % 6 == 0:
+            total += x + 3
+    return total","def solve(a):
+    total = 0
+    for x in a:
+        if x % 6 == 0:
+            total += x + 3
+    return total",True,pass,41,"def solve(a):
+    total = 0
+    for x in a:
+        if x % 6 == 0:
+            total += x + 3
+    return total",True,pass,41,41
+E101,Use a loop to sum values plus 3 for elements of seq that are divisible by 6.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x % 6 == 0:
+            total += x + 3
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x % 6 == 0:
+            total += x + 3
+    return total",True,pass,41,"def solve(seq):
+    total = [x + 3 for x inlas",False,syntax,0,41
+D102,"Keep elements of a that are greater than 6, then use a loop to find the sum of negated values.",loop,def solve(a):,"    total = 0
+    for x in a:
+        if x > 6:
+            total += -x
+    return total","def solve(a):
+    total = 0
+    for x in a:
+        if x > 6:
+            total += x
+    return total",False,wrong,23,"def solve(a):
+    total = 0
+    for x in a:
+        if x >= 0:
+            total += x
+    return total",False,wrong,14,41
+E102,Use a loop to sum negatives for elements of seq that are greater than 6.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x > 6:
+            total += -x
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 6:
+            total += -x
+    return total",True,pass,41,"def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 6:
+            total += -x
+    return total",True,pass,41,41
+D103,"Keep elements of data that are positive, then use a loop to find the sum of cubes.",loop,def solve(data):,"    total = 0
+    for x in data:
+        if x > 0:
+            total += x ** 3
+    return total","def solve(data):
+    total = 0
+    for x in data:
+        if x > 0:
+            total += x ** 3
+    return total",True,pass,41,"def solve(data):
+    total = 0
+    for x in data:
+        if x > 0:
+            total += x ** 3
+    return total",True,pass,41,41
+E103,Use a loop to sum cubes for elements of seq that are positive.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x > 0:
+            total += x ** 3
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 0:
+            total += x ** 3
+    return total",True,pass,41,"def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 0:
+            total += x ** 3
+    return total",True,pass,41,41
+D104,"Keep elements of data that are greater than 2, then use a loop to find the sum of values plus 3.",loop,def solve(data):,"    total = 0
+    for x in data:
+        if x > 2:
+            total += x + 3
+    return total","def solve(data):
+    total = 0
+    for x in data:
+        if x > 2:
+            total += x + 3
+    return total",True,pass,41,"def solve(data):
+    total = 0
+    for x in data:
+        if x > 2:
+            total += x + 3
+    return total",True,pass,41,41
+E104,Use a loop to sum values plus 3 for elements of seq that are greater than 2.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x > 2:
+            total += x + 3
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 2:
+            total += x + 3
+    return total",True,pass,41,"def solve(seq):
+    total = [x + 3 for x incount_factions]
+    return sum((x) for x in seq)",False,syntax,0,41
+D105,"Keep elements of data that are greater than 6, then use a loop to find the sum of values times 4.",loop,def solve(data):,"    total = 0
+    for x in data:
+        if x > 6:
+            total += x * 4
+    return total","def solve(data):
+    total = 0
+    for x in data:
+        if x > 6:
+            total += x * 4
+    return total",True,pass,41,"def solve(data):
+    total = 0
+    for x in data:
+        if x > 6:
+            total += x * 4
+    return total",True,pass,41,41
+E105,Use a loop to sum values times 4 for elements of seq that are greater than 6.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x > 6:
+            total += x * 4
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 6:
+            total += x * 4
+    return total",True,pass,41,"def solve(seq):
+    total = [x * 4 for x in seq if x > 6]
+    return total",False,wrong,0,41
+D106,"Keep elements of xs that are greater than 8, then use a loop to find the sum of values times 6.",loop,def solve(xs):,"    total = 0
+    for x in xs:
+        if x > 8:
+            total += x * 6
+    return total","def solve(xs):
+    total = 0
+    for x in xs:
+        if x > 8:
+            total += x * 6
+    return total",True,pass,41,"def solve(xs):
+    total = 0
+    for x in xs:
+        if x > 8:
+            total += x * 6
+    return total",True,pass,41,41
+E106,Use a loop to sum values times 6 for elements of seq that are greater than 8.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x > 8:
+            total += x * 6
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 8:
+            total += x * 6
+    return total",True,pass,41,"def solve(seq):
+    total = [x * 6 for x in seq if x > 8]
+    return total",False,wrong,0,41
+D107,"Keep elements of items that are even, then use a loop to find the sum of values plus 8.",loop,def solve(items):,"    total = 0
+    for x in items:
+        if x % 2 == 0:
+            total += x + 8
+    return total","def solve(items):
+    total = 0
+    for x in items:
+        if x % 2 == 0:
+            total += x + 8
+    return total",True,pass,41,"def solve(items):
+    total = 0
+    for x in items:
+        if x % 2 == 0:
+            total += x + 8
+    return total",True,pass,41,41
+E107,Use a loop to sum values plus 8 for elements of seq that are even.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x % 2 == 0:
+            total += x + 8
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x % 2 == 0:
+            total += x + 8
+    return total",True,pass,41,"def solve(seq):
+    total = 0
+    for x in seq:
+        if x % 2 == 0:
+            total += x + 8
+    return total",True,pass,41,41
+D108,"Keep elements of nums that are divisible by 9, then use a loop to find the sum of absolute values.",loop,def solve(nums):,"    total = 0
+    for x in nums:
+        if x % 9 == 0:
+            total += abs(x)
+    return total","def solve(nums):
+    total = 0
+    for x in nums:
+        if x % 9 == 0:
+            total += abs(x)
+    return total",True,pass,41,"def solve(nums):
+    total = 0
+    for x in nums:
+        if x % 9 == 0:
+            total += abs(x)
+    return total",True,pass,41,41
+E108,Use a loop to sum absolute values for elements of seq that are divisible by 9.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x % 9 == 0:
+            total += abs(x)
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x % 9 == 0:
+            total += abs(x)
+    return total",True,pass,41,"def solve(seq):
+    total = 0
+    for x in seq:
+        if x % 9 == 0:
+            total += abs(x)
+    return total",True,pass,41,41
+D109,"Keep elements of a that are greater than 4, then use a loop to find the sum of values times 6.",loop,def solve(a):,"    total = 0
+    for x in a:
+        if x > 4:
+            total += x * 6
+    return total","def solve(a):
+    total = 0
+    for x in a:
+        if x > 4:
+            total += x * 6
+    return total",True,pass,41,"def solve(a):
+    total = 0
+    for x in a:
+        if x > 4:
+            total += x * 6
+    return total",True,pass,41,41
+E109,Use a loop to sum values times 6 for elements of seq that are greater than 4.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x > 4:
+            total += x * 6
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 4:
+            total += x * 6
+    return total",True,pass,41,"def solve(seq):
+    total = [x * 6 for x in seq if x > 4]
+    return total",False,wrong,0,41
+D110,"Keep elements of nums that are divisible by 4, then use a loop to find the sum of values times 8.",loop,def solve(nums):,"    total = 0
+    for x in nums:
+        if x % 4 == 0:
+            total += x * 8
+    return total","def solve(nums):
+    total = 0
+    for x in nums:
+        if x % 4 == 0:
+            total += x * 8
+    return total",True,pass,41,"def solve(nums):
+    total = 0
+    for x in nums:
+        if x % 4 == 0:
+            total += x * 8
+    return total",True,pass,41,41
+E110,Use a loop to sum values times 8 for elements of seq that are divisible by 4.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x % 4 == 0:
+            total += x * 8
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x % 4 == 0:
+            total += x * 8
+    return total",True,pass,41,"def solve(seq):
+    total = [x * 8 for x inl]
+    return total",False,syntax,0,41
+D111,"Keep elements of data that are divisible by 2, then use a loop to find the sum of values plus 8.",loop,def solve(data):,"    total = 0
+    for x in data:
+        if x % 2 == 0:
+            total += x + 8
+    return total","def solve(data):
+    total = 0
+    for x in data:
+        if x % 2 == 0:
+            total += x + 8
+    return total",True,pass,41,"def solve(data):
+    total = 0
+    for x in data:
+        if x % 2 == 0:
+            total += x + 8
+    return total",True,pass,41,41
+E111,Use a loop to sum values plus 8 for elements of seq that are divisible by 2.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x % 2 == 0:
+            total += x + 8
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x % 2 == 0:
+            total += x + 8
+    return total",True,pass,41,"def solve(seq):
+    total = [x + 8 for x in seq if x % 2 == 0]
+    return total",False,wrong,0,41
+D112,"Keep elements of a that are greater than 5, then use a loop to find the sum of values times 8.",loop,def solve(a):,"    total = 0
+    for x in a:
+        if x > 5:
+            total += x * 8
+    return total","def solve(a):
+    total = 0
+    for x in a:
+        if x > 5:
+            total += x * 8
+    return total",True,pass,41,"def solve(a):
+    total = 0
+    for x in a:
+        if x > 5:
+            total += x * 8
+    return total",True,pass,41,41
+E112,Use a loop to sum values times 8 for elements of seq that are greater than 5.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x > 5:
+            total += x * 8
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 5:
+            total += x * 8
+    return total",True,pass,41,"def solve(seq):
+    total = [x * 8 for x in seq if x > 5]
+    return total",False,wrong,0,41
+D113,"Keep elements of items that are less than 5, then use a loop to find the sum of values.",loop,def solve(items):,"    total = 0
+    for x in items:
+        if x < 5:
+            total += x
+    return total","def solve(items):
+    total = 0
+    for x in items:
+        if x < 5:
+            total += x
+    return total",True,pass,41,"def solve(items):
+    total = 0
+    for x in items:
+        if x < 5:
+            total += x * 5
+    return total",False,wrong,10,41
+E113,Use a loop to sum values for elements of seq that are less than 5.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x < 5:
+            total += x
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x < 5:
+            total += x
+    return total",True,pass,41,"def solve(seq):
+    total = [x for x in seq if x < 5]
+    return total",False,wrong,0,41
+D114,"Keep elements of nums that are greater than 5, then use a loop to find the sum of values plus 4.",loop,def solve(nums):,"    total = 0
+    for x in nums:
+        if x > 5:
+            total += x + 4
+    return total","def solve(nums):
+    total = 0
+    for x in nums:
+        if x > 5:
+            total += x + 4
+    return total",True,pass,41,"def solve(nums):
+    total = 0
+    for x in nums:
+        if x > 5:
+            total += x + 4
+    return total",True,pass,41,41
+E114,Use a loop to sum values plus 4 for elements of seq that are greater than 5.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x > 5:
+            total += x + 4
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 5:
+            total += x + 4
+    return total",True,pass,41,"def solve(seq):
+    total = [x + 4 for x in seq if x > 5]
+    return total",False,wrong,0,41
+D115,"Keep elements of a that are less than 7, then use a loop to find the sum of values plus 2.",loop,def solve(a):,"    total = 0
+    for x in a:
+        if x < 7:
+            total += x + 2
+    return total","def solve(a):
+    total = 0
+    for x in a:
+        if x < 7:
+            total += x + 2
+    return total",True,pass,41,"def solve(a):
+    total = 0
+    for x in a:
+        if x < 7:
+            total += x + 2
+    return total",True,pass,41,41
+E115,Use a loop to sum values plus 2 for elements of seq that are less than 7.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x < 7:
+            total += x + 2
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x < 7:
+            total += x + 2
+    return total",True,pass,41,"def solve(seq):
+    total = [x + 2 for x incount_paring = 0
+    for x in seq:
+        if x < 2:
+            total += x
+    return total",False,syntax,0,41
+D116,"Keep elements of nums that are divisible by 7, then use a loop to find the sum of values times 5.",loop,def solve(nums):,"    total = 0
+    for x in nums:
+        if x % 7 == 0:
+            total += x * 5
+    return total","def solve(nums):
+    total = 0
+    for x in nums:
+        if x % 7 == 0:
+            total += x * 5
+    return total",True,pass,41,"def solve(nums):
+    total = 0
+    for x in nums:
+        if x % 7 == 0:
+            total += x * 5
+    return total",True,pass,41,41
+E116,Use a loop to sum values times 5 for elements of seq that are divisible by 7.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x % 7 == 0:
+            total += x * 5
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x % 7 == 0:
+            total += x * 5
+    return total",True,pass,41,"def solve(seq):
+    total = [x * 5 for x inl]
+    return total",False,syntax,0,41
+D117,"Keep elements of items that are divisible by 5, then use a loop to find the sum of values plus 1.",loop,def solve(items):,"    total = 0
+    for x in items:
+        if x % 5 == 0:
+            total += x + 1
+    return total","def solve(items):
+    total = 0
+    for x in items:
+        if x % 5 == 0:
+            total += x + 1
+    return total",True,pass,41,"def solve(items):
+    total = 0
+    for x in items:
+        if x % 5 == 0:
+            total += x + 1
+    return total",True,pass,41,41
+E117,Use a loop to sum values plus 1 for elements of seq that are divisible by 5.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x % 5 == 0:
+            total += x + 1
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x % 5 == 0:
+            total += x + 1
+    return total",True,pass,41,"def solve(seq):
+    total = [x + 1 for x in seq if x % 5 == 0]
+    return total",False,wrong,0,41
+D118,"Keep elements of data that are less than 5, then use a loop to find the sum of values plus 7.",loop,def solve(data):,"    total = 0
+    for x in data:
+        if x < 5:
+            total += x + 7
+    return total","def solve(data):
+    total = 0
+    for x in data:
+        if x < 5:
+            total += x + 7
+    return total",True,pass,41,"def solve(data):
+    total = 0
+    for x in data:
+        if x < 5:
+            total += x + 7
+    return total",True,pass,41,41
+E118,Use a loop to sum values plus 7 for elements of seq that are less than 5.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x < 5:
+            total += x + 7
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x < 5:
+            total += x + 7
+    return total",True,pass,41,"def solve(seq):
+    total = [x + 7 for x in seq if x < 5]",False,wrong,0,41
+D119,"Keep elements of items that are greater than 7, then use a loop to find the sum of values times 4.",loop,def solve(items):,"    total = 0
+    for x in items:
+        if x > 7:
+            total += x * 4
+    return total","def solve(items):
+    total = 0
+    for x in items:
+        if x > 7:
+            total += x * 4
+    return total",True,pass,41,"def solve(items):
+    total = 0
+    for x in items:
+        if x > 7:
+            total += x * 4
+    return total",True,pass,41,41
+E119,Use a loop to sum values times 4 for elements of seq that are greater than 7.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x > 7:
+            total += x * 4
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x > 7:
+            total += x * 4
+    return total",True,pass,41,"def solve(seq):
+    total = [x * 4 for x in seq if x > 7]
+    return total",False,wrong,0,41
+D120,"Keep elements of data that are less than 6, then use a loop to find the sum of values plus 2.",loop,def solve(data):,"    total = 0
+    for x in data:
+        if x < 6:
+            total += x + 2
+    return total","def solve(data):
+    total = 0
+    for x in data:
+        if x < 6:
+            total += x + 2
+    return total",True,pass,41,"def solve(data):
+    total = 0
+    for x in data:
+        if x < 6:
+            total += x + 2
+    return total",True,pass,41,41
+E120,Use a loop to sum values plus 2 for elements of seq that are less than 6.,loop,def solve(seq):,"    total = 0
+    for x in seq:
+        if x < 6:
+            total += x + 2
+    return total","def solve(seq):
+    total = 0
+    for x in seq:
+        if x < 6:
+            total += x + 2
+    return total",True,pass,41,"def solve(seq):
+    total = [x + 2 for x incount_factive = 0
+    for x in seq:
+        if x < 2:
+            total += x
+    return total",False,syntax,0,41
+D121,Is it true that any elements of nums are divisible by 2?,predicate,def solve(nums):,    return any(x % 2 == 0 for x in nums),"def solve(nums):
+    return any(x % 2 == 0 for x in nums)",True,pass,41,"def solve(nums):
+    return any(x % 2 == 0 for x in nums)",True,pass,41,41
+E121,Check if any elements of seq are divisible by 2.,predicate,def solve(seq):,    return any(x % 2 == 0 for x in seq),"def solve(seq):
+    return any(x % 2 == 0 for x in seq)",True,pass,41,"def solve(seq):
+    return any(x % 2 == 0 for x in seq)",True,pass,41,41
+D122,Is it true that all elements of a are greater than 6?,predicate,def solve(a):,    return all(x > 6 for x in a),"def solve(a):
+    return all(x > 6 for x in a)",True,pass,41,"def solve(a):
+    return all(x > 6 for x in a)",True,pass,41,41
+E122,Check if all elements of seq are greater than 6.,predicate,def solve(seq):,    return all(x > 6 for x in seq),"def solve(seq):
+    return all(x > 6 for x in seq)",True,pass,41,"def solve(seq):
+    return all(x > 6 for x in seq)",True,pass,41,41
+D123,How many entries of a are less than 2?,predicate,def solve(a):,    return sum(1 for x in a if x < 2),"def solve(a):
+    return sum(1 for x in a if x < 2)",True,pass,41,"def solve(a):
+    return sum((1 for x in a if x < 2))",True,pass,41,41
+E123,Count elements of seq that are less than 2.,predicate,def solve(seq):,    return sum(1 for x in seq if x < 2),"def solve(seq):
+    return sum(1 for x in seq if x < 2)",True,pass,41,"def solve(seq):
+    return sum(1 for x in seq if x < 2)",True,pass,41,41
+D124,Is it true that any elements of items are less than 9?,predicate,def solve(items):,    return any(x < 9 for x in items),"def solve(items):
+    return any(x < 9 for x in items)",True,pass,41,"def solve(items):
+    return any(x < 9 for x in items)",True,pass,41,41
+E124,Check if any elements of seq are less than 9.,predicate,def solve(seq):,    return any(x < 9 for x in seq),"def solve(seq):
+    return any(x < 9 for x in seq)",True,pass,41,"def solve(seq):
+    return any(x < 9 for x in seq)",True,pass,41,41
+D125,Is it true that all elements of a are greater than 4?,predicate,def solve(a):,    return all(x > 4 for x in a),"def solve(a):
+    return all(x > 4 for x in a)",True,pass,41,"def solve(a):
+    return all(x > 4 for x in a)",True,pass,41,41
+E125,Check if all elements of seq are greater than 4.,predicate,def solve(seq):,    return all(x > 4 for x in seq),"def solve(seq):
+    return all(x > 4 for x in seq)",True,pass,41,"def solve(seq):
+    return all(x > 4 for x in, y in tot if x > 4)",False,syntax,0,41
+D126,Is it true that any elements of items are less than 5?,predicate,def solve(items):,    return any(x < 5 for x in items),"def solve(items):
+    return any(x < 5 for x in items)",True,pass,41,"def solve(items):
+    return any(x < 5 for x in items)",True,pass,41,41
+E126,Check if any elements of seq are less than 5.,predicate,def solve(seq):,    return any(x < 5 for x in seq),"def solve(seq):
+    return any(x < 5 for x in seq)",True,pass,41,"def solve(seq):
+    return any(x < 5 for x in seq)",True,pass,41,41
+D127,Is it true that all elements of xs are odd?,predicate,def solve(xs):,    return all(x % 2 != 0 for x in xs),"def solve(xs):
+    return all(x % 2 == 0 for x in xs)",False,wrong,17,"def solve(xs):
+    return all(x % 2 != 0 for x in xs)",True,pass,41,41
+E127,Check if all elements of seq are odd.,predicate,def solve(seq):,    return all(x % 2 != 0 for x in seq),"def solve(seq):
+    return all(x % 2 != 0 for x in seq))",False,syntax,0,"def solve(seq):
+    return all(x % 2 != 0 for x in seq)",True,pass,41,41
+D128,Is it true that any elements of a are odd?,predicate,def solve(a):,    return any(x % 2 != 0 for x in a),"def solve(a):
+    return any(x % 2 == 0 for x in a)",False,wrong,17,"def solve(a):
+    return any(x % 2 != 0 for x in a)",True,pass,41,41
+E128,Check if any elements of seq are odd.,predicate,def solve(seq):,    return any(x % 2 != 0 for x in seq),"def solve(seq):
+    return any(x % 2 != 0 for x in seq))",False,syntax,0,"def solve(seq):
+    return any(x % 2 != 0 for x in seq)",True,pass,41,41
+D129,How many entries of data are divisible by 8?,predicate,def solve(data):,    return sum(1 for x in data if x % 8 == 0),"def solve(data):
+    return sum(1 for x in data if x % 8 == 0)",True,pass,41,"def solve(data):
+    return sum((1 for x in data if x % 8 == 0)",False,syntax,0,41
+E129,Count elements of seq that are divisible by 8.,predicate,def solve(seq):,    return sum(1 for x in seq if x % 8 == 0),"def solve(seq):
+    return sum(1 for x in seq if x % 8 == 0)",True,pass,41,"def solve(seq):
+    return sum(1 for x in seq if x % 8 == 0)",True,pass,41,41
+D130,Is it true that all elements of data are less than 8?,predicate,def solve(data):,    return all(x < 8 for x in data),"def solve(data):
+    return all(x < 8 for x in data)",True,pass,41,"def solve(data):
+    return all(x < 8 for x in data)",True,pass,41,41
+E130,Check if all elements of seq are less than 8.,predicate,def solve(seq):,    return all(x < 8 for x in seq),"def solve(seq):
+    return all(x < 8 for x in seq)",True,pass,41,"def solve(seq):
+    return all(x < 8 for x in seq)",True,pass,41,41
+D131,How many entries of nums are greater than 3?,predicate,def solve(nums):,    return sum(1 for x in nums if x > 3),"def solve(nums):
+    return sum(1 for x in nums if x > 3)",True,pass,41,"def solve(nums):
+    return sum(set(nums) for x in nums if x > 3)",False,TypeError,19,41
+E131,Count elements of seq that are greater than 3.,predicate,def solve(seq):,    return sum(1 for x in seq if x > 3),"def solve(seq):
+    return sum(1 for x in seq if x > 3)",True,pass,41,"def solve(seq):
+    return sum(1 for x in seq if x > 3)",True,pass,41,41
+D132,How many entries of data are divisible by 3?,predicate,def solve(data):,    return sum(1 for x in data if x % 3 == 0),"def solve(data):
+    return sum(1 for x in data if x % 3 == 0)",True,pass,41,"def solve(data):
+    return sum((1 for x in data if x % 3 == 0)",False,syntax,0,41
+E132,Count elements of seq that are divisible by 3.,predicate,def solve(seq):,    return sum(1 for x in seq if x % 3 == 0),"def solve(seq):
+    return sum(1 for x in seq if x % 3 == 0)",True,pass,41,"def solve(seq):
+    return sum(1 for x in seq if x % 3 == 0)",True,pass,41,41
+D133,Is it true that all elements of nums are divisible by 3?,predicate,def solve(nums):,    return all(x % 3 == 0 for x in nums),"def solve(nums):
+    return all(x % 3 == 0 for x in nums)",True,pass,41,"def solve(nums):
+    return all(x % 3 == 0 for x in nums)",True,pass,41,41
+E133,Check if all elements of seq are divisible by 3.,predicate,def solve(seq):,    return all(x % 3 == 0 for x in seq),"def solve(seq):
+    return all(x % 3 == 0 for x in seq)",True,pass,41,"def solve(seq):
+    return all(x % 3 == 0 for x in seq)",True,pass,41,41
+D134,Is it true that all elements of items are greater than 7?,predicate,def solve(items):,    return all(x > 7 for x in items),"def solve(items):
+    return all(x > 7 for x in items)",True,pass,41,"def solve(items):
+    return all(x > 7 for x in items)",True,pass,41,41
+E134,Check if all elements of seq are greater than 7.,predicate,def solve(seq):,    return all(x > 7 for x in seq),"def solve(seq):
+    return all(x > 7 for x in seq)",True,pass,41,"def solve(seq):
+    return all(x > 7 for x in seq)",True,pass,41,41
+D135,Is it true that any elements of nums are nonpositive?,predicate,def solve(nums):,    return any(x <= 0 for x in nums),"def solve(nums):
+    return any(x <= 0 for x in nums)",True,pass,41,"def solve(nums):
+    return any(x <= 0 for x in nums)",True,pass,41,41
+E135,Check if any elements of seq are nonpositive.,predicate,def solve(seq):,    return any(x <= 0 for x in seq),"def solve(seq):
+    return any(x <= 0 for x in seq)",True,pass,41,"def solve(seq):
+    return any(x <= 0 for x in seq)",True,pass,41,41
+D136,Is it true that all elements of nums are divisible by 5?,predicate,def solve(nums):,    return all(x % 5 == 0 for x in nums),"def solve(nums):
+    return all(x % 5 == 0 for x in nums)",True,pass,41,"def solve(nums):
+    return all(x % 5 == 0 for x in nums)",True,pass,41,41
+E136,Check if all elements of seq are divisible by 5.,predicate,def solve(seq):,    return all(x % 5 == 0 for x in seq),"def solve(seq):
+    return all(x % 5 == 0 for x in seq)",True,pass,41,"def solve(seq):
+    return all(x % 5 == 0 for x in seq)",True,pass,41,41
+D137,How many entries of data are greater than 8?,predicate,def solve(data):,    return sum(1 for x in data if x > 8),"def solve(data):
+    return sum(1 for x in data if x > 8)",True,pass,41,"def solve(data):
+    return sum((1 for x in data if x > 8)",False,syntax,0,41
+E137,Count elements of seq that are greater than 8.,predicate,def solve(seq):,    return sum(1 for x in seq if x > 8),"def solve(seq):
+    return sum(1 for x in seq if x > 8)",True,pass,41,"def solve(seq):
+    return sum(1 for x in seq if x > 8)",True,pass,41,41
+D138,Is it true that any elements of xs are nonzero?,predicate,def solve(xs):,    return any(x != 0 for x in xs),"def solve(xs):
+    return any(x != 0 for x in xs)",True,pass,41,"def solve(xs):
+    return any(x != 0 for x in xs)",True,pass,41,41
+E138,Check if any elements of seq are nonzero.,predicate,def solve(seq):,    return any(x != 0 for x in seq),"def solve(seq):
+    return any(x != 0 for x in seq)",True,pass,41,"def solve(seq):
+    return any(x != 0 for x in seq)",True,pass,41,41
+D139,Is it true that any elements of nums are less than 7?,predicate,def solve(nums):,    return any(x < 7 for x in nums),"def solve(nums):
+    return any(x < 7 for x in nums)",True,pass,41,"def solve(nums):
+    return any(x < 7 for x in nums)",True,pass,41,41
+E139,Check if any elements of seq are less than 7.,predicate,def solve(seq):,    return any(x < 7 for x in seq),"def solve(seq):
+    return any(x < 7 for x in seq)",True,pass,41,"def solve(seq):
+    return any(x < 7 for x in seq)",True,pass,41,41
+D140,Is it true that any elements of items are greater than 8?,predicate,def solve(items):,    return any(x > 8 for x in items),"def solve(items):
+    return any(x > 8 for x in items)",True,pass,41,"def solve(items):
+    return any(x > 8 for x in items)",True,pass,41,41
+E140,Check if any elements of seq are greater than 8.,predicate,def solve(seq):,    return any(x > 8 for x in seq),"def solve(seq):
+    return any(x > 8 for x in seq)",True,pass,41,"def solve(seq):
+    return any(x > 8 for x in 3)",False,TypeError,0,41
+D141,Is it true that all elements of items are greater than 8?,predicate,def solve(items):,    return all(x > 8 for x in items),"def solve(items):
+    return all(x > 8 for x in items)",True,pass,41,"def solve(items):
+    return all(x > 8 for x in items)",True,pass,41,41
+E141,Check if all elements of seq are greater than 8.,predicate,def solve(seq):,    return all(x > 8 for x in seq),"def solve(seq):
+    return all(x > 8 for x in seq)",True,pass,41,"def solve(seq):
+    return all(x > 8 for x in seq)",True,pass,41,41
+D142,Is it true that all elements of a are nonnegative?,predicate,def solve(a):,    return all(x >= 0 for x in a),"def solve(a):
+    return all(x < 0 for x in a)",False,wrong,16,"def solve(a):
+    return all(x % 3 == 0 for x in a)",False,wrong,29,41
+E142,Check if all elements of seq are nonnegative.,predicate,def solve(seq):,    return all(x >= 0 for x in seq),"def solve(seq):
+    return all(x >= 0 for x in seq)",True,pass,41,"def solve(seq):
+    return all(x % 2 == 0 for x in seq)",False,wrong,29,41
+D143,How many entries of xs are less than 6?,predicate,def solve(xs):,    return sum(1 for x in xs if x < 6),"def solve(xs):
+    return sum(1 for x in xs if x < 6)",True,pass,41,"def solve(xs):
+    return sum(1 for x in xs if x < 6)",True,pass,41,41
+E143,Count elements of seq that are less than 6.,predicate,def solve(seq):,    return sum(1 for x in seq if x < 6),"def solve(seq):
+    return sum(1 for x in seq if x < 6)",True,pass,41,"def solve(seq):
+    return sum(1 for x in seq if x < 6)",True,pass,41,41
+D144,How many entries of data are greater than 7?,predicate,def solve(data):,    return sum(1 for x in data if x > 7),"def solve(data):
+    return sum(1 for x in data if x > 7)",True,pass,41,"def solve(data):
+    return sum((1 for x in data if x > 7)",False,syntax,0,41
+E144,Count elements of seq that are greater than 7.,predicate,def solve(seq):,    return sum(1 for x in seq if x > 7),"def solve(seq):
+    return sum(1 for x in seq if x > 7)",True,pass,41,"def solve(seq):
+    return sum(1 for x in seq if x > 7)",True,pass,41,41
+D145,Calculate number times 1 plus 7.,arithmetic,def solve(number):,    return number * 1 + 7,"def solve(number):
+    return number * 1 + 7",True,pass,39,"def solve(number):
+    return number * 1 - 7",False,wrong,0,39
+E145,Multiply v by 1 then add 7.,arithmetic,def solve(v):,    return v * 1 + 7,"def solve(v):
+    return x * 1 + 7",False,NameError,0,"def solve(v):
+    return n * 1 + 7",False,NameError,0,39
+D146,Calculate a times 10 minus 9.,arithmetic,def solve(a):,    return a * 10 - 9,"def solve(a):
+    return a * 10 + 9",False,wrong,0,"def solve(a):
+    return a * 10 + 9",False,wrong,0,39
+E146,Multiply v by 10 then subtract 9.,arithmetic,def solve(v):,    return v * 10 - 9,"def solve(v):
+    return x * 10 - 9",False,NameError,0,"def solve(v):
+    return n * 10 - 9",False,NameError,0,39
+D147,Calculate val times 5 plus 4.,arithmetic,def solve(val):,    return val * 5 + 4,"def solve(val):
+    return val * 5 + 4",True,pass,39,"def solve(val):
+    return val * 5 * 5",False,wrong,0,39
+E147,Multiply v by 5 then add 4.,arithmetic,def solve(v):,    return v * 5 + 4,"def solve(v):
+    return x * 5 + 4",False,NameError,0,"def solve(v):
+    return n * 5 + 4",False,NameError,0,39
+D148,Calculate number times 5 minus 10.,arithmetic,def solve(number):,    return number * 5 - 10,"def solve(number):
+    return number * 5",False,wrong,0,"def solve(number):
+    return number * 5 * 100",False,wrong,0,39
+E148,Multiply v by 5 then subtract 10.,arithmetic,def solve(v):,    return v * 5 - 10,"def solve(v):
+    return x * 5 - 10",False,NameError,0,"def solve(v):
+    return n * 5 - 10",False,NameError,0,39
+D149,Calculate x times 6 plus 8.,arithmetic,def solve(x):,    return x * 6 + 8,"def solve(x):
+    return x * 6 + 8",True,pass,39,"def solve(x):
+    return x * 6 - 8",False,wrong,0,39
+E149,Multiply v by 6 then add 8.,arithmetic,def solve(v):,    return v * 6 + 8,"def solve(v):
+    return x * 6 + 8",False,NameError,0,"def solve(v):
+    return n * 6 + 8",False,NameError,0,39
+D150,Calculate a times 6 minus 6.,arithmetic,def solve(a):,    return a * 6 - 6,"def solve(a):
+    return a * 6 / 6",False,wrong,0,"def solve(a):
+    return a * 6",False,wrong,0,39
+E150,Multiply v by 6 then subtract 6.,arithmetic,def solve(v):,    return v * 6 - 6,"def solve(v):
+    return val * 6 - 6",False,NameError,0,"def solve(v):
+    return n * 6 - 6",False,NameError,0,39
+D151,Calculate value times 8 minus 7.,arithmetic,def solve(value):,    return value * 8 - 7,"def solve(value):
+    return value * 8",False,wrong,0,"def solve(value):
+    return value * 8",False,wrong,0,39
+E151,Multiply v by 8 then subtract 7.,arithmetic,def solve(v):,    return v * 8 - 7,"def solve(v):
+    return x * 8 - 7",False,NameError,0,"def solve(v):
+    return n * 8 - 7",False,NameError,0,39
+D152,Calculate number times 1 minus 9.,arithmetic,def solve(number):,    return number * 1 - 9,"def solve(number):
+    return number * (2 - 9)",False,wrong,0,"def solve(number):
+    return number * 1 - 9",True,pass,39,39
+E152,Multiply v by 1 then subtract 9.,arithmetic,def solve(v):,    return v * 1 - 9,"def solve(v):
+    return val * 1 - 9",False,NameError,0,"def solve(v):
+    return n * 1 - 9",False,NameError,0,39
+D153,Calculate number times 12 plus 4.,arithmetic,def solve(number):,    return number * 12 + 4,"def solve(number):
+    return number * 4 - 4",False,wrong,0,"def solve(number):
+    return number * 12 - 4",False,wrong,0,39
+E153,Multiply v by 12 then add 4.,arithmetic,def solve(v):,    return v * 12 + 4,"def solve(v):
+    return x * 12 + 4",False,NameError,0,"def solve(v):
+    return n * 12 + 4",False,NameError,0,39
+D154,Calculate val times 12 plus 10.,arithmetic,def solve(val):,    return val * 12 + 10,"def solve(val):
+    return val * 10 + 10",False,wrong,1,"def solve(val):
+    return val * 12 + 10",True,pass,39,39
+E154,Multiply v by 12 then add 10.,arithmetic,def solve(v):,    return v * 12 + 10,"def solve(v):
+    return x * 12 + 10",False,NameError,0,"def solve(v):
+    return n * 12 + 10",False,NameError,0,39
+D155,Calculate a times 12 plus 3.,arithmetic,def solve(a):,    return a * 12 + 3,"def solve(a):
+    return a *a:
+        a = a * 3 - 1
+    return a * 3",False,syntax,0,"def solve(a):
+    return a * 12 + 3",True,pass,39,39
+E155,Multiply v by 12 then add 3.,arithmetic,def solve(v):,    return v * 12 + 3,"def solve(v):
+    return x * 12 + 3",False,NameError,0,"def solve(v):
+    return n * 12 + 3",False,NameError,0,39
+D156,Calculate x times 11 minus 7.,arithmetic,def solve(x):,    return x * 11 - 7,"def solve(x):
+    return x * 11 - 7",True,pass,39,"def solve(x):
+    return x * 11 + 7",False,wrong,0,39
+E156,Multiply v by 11 then subtract 7.,arithmetic,def solve(v):,    return v * 11 - 7,"def solve(v):
+    return val * 11 - 7",False,NameError,0,"def solve(v):
+    return n * 11 - 7",False,NameError,0,39
+D157,Calculate number times 2 minus 6.,arithmetic,def solve(number):,    return number * 2 - 6,"def solve(number):
+    return number * (2 - 6)",False,wrong,1,"def solve(number):
+    return number * 2 * 2",False,wrong,0,39
+E157,Multiply v by 2 then subtract 6.,arithmetic,def solve(v):,    return v * 2 - 6,"def solve(v):
+    return val * 2 - 6",False,NameError,0,"def solve(v):
+    return n * 2 - 6",False,NameError,0,39
+D158,Calculate val times 6 minus 7.,arithmetic,def solve(val):,    return val * 6 - 7,"def solve(val):
+    return val * 6 + 7",False,wrong,0,"def solve(val):
+    return val * 6 for val * 7
+    return sum((val for val in val(val))",False,syntax,0,39
+E158,Multiply v by 6 then subtract 7.,arithmetic,def solve(v):,    return v * 6 - 7,"def solve(v):
+    return val * 6 - 7",False,NameError,0,"def solve(v):
+    return n * 6 - 7",False,NameError,0,39
+D159,Calculate x times 4 minus 9.,arithmetic,def solve(x):,    return x * 4 - 9,"def solve(x):
+    return x * 4 + 9",False,wrong,0,"def solve(x):
+    return x * 4 - 9",True,pass,39,39
+E159,Multiply v by 4 then subtract 9.,arithmetic,def solve(v):,    return v * 4 - 9,"def solve(v):
+    return x * 4 - 9",False,NameError,0,"def solve(v):
+    return n * 4 - 9",False,NameError,0,39
+D160,Calculate val times 11 minus 11.,arithmetic,def solve(val):,    return val * 11 - 11,"def solve(val):
+    return val * 11 + 11",False,wrong,0,"def solve(val):
+    return val * 11 - 11",True,pass,39,39
+E160,Multiply v by 11 then subtract 11.,arithmetic,def solve(v):,    return v * 11 - 11,"def solve(v):
+    return val * 11 - 11",False,NameError,0,"def solve(v):
+    return n * 11 - 11",False,NameError,0,39
+D161,Calculate x times 10 minus 2.,arithmetic,def solve(x):,    return x * 10 - 2,"def solve(x):
+    return x * 10 - 2",True,pass,39,"def solve(x):
+    return x * 10 + 2",False,wrong,0,39
+E161,Multiply v by 10 then subtract 2.,arithmetic,def solve(v):,    return v * 10 - 2,"def solve(v):
+    return x * 10 - 2",False,NameError,0,"def solve(v):
+    return n * 10 - 2",False,NameError,0,39
+D162,Calculate a times 1 minus 12.,arithmetic,def solve(a):,    return a * 1 - 12,"def solve(a):
+    return a * 1 - 12",True,pass,39,"def solve(a):
+    return a * 1 - 12",True,pass,39,39
+E162,Multiply v by 1 then subtract 12.,arithmetic,def solve(v):,    return v * 1 - 12,"def solve(v):
+    return x * 1 - 12",False,NameError,0,"def solve(v):
+    return n * 1 - 12",False,NameError,0,39
+D163,Calculate value times 11 plus 9.,arithmetic,def solve(value):,    return value * 11 + 9,"def solve(value):
+    return value * 11 + 9",True,pass,39,"def solve(value):
+    return value * 11 + 9",True,pass,39,39
+E163,Multiply v by 11 then add 9.,arithmetic,def solve(v):,    return v * 11 + 9,"def solve(v):
+    return val * 11 + 9",False,NameError,0,"def solve(v):
+    return n * 11 + 9",False,NameError,0,39
+D164,Calculate a times 3 minus 9.,arithmetic,def solve(a):,    return a * 3 - 9,"def solve(a):
+    return a * 3 + 9",False,wrong,0,"def solve(a):
+    return a * 3 - 9",True,pass,39,39
+E164,Multiply v by 3 then subtract 9.,arithmetic,def solve(v):,    return v * 3 - 9,"def solve(v):
+    return val * 3 - 9",False,NameError,0,"def solve(v):
+    return n * 3 - 9",False,NameError,0,39
+D165,Calculate value times 11 plus 4.,arithmetic,def solve(value):,    return value * 11 + 4,"def solve(value):
+    return value * 4 + 4",False,wrong,1,"def solve(value):
+    return value * 11 + 4",True,pass,39,39
+E165,Multiply v by 11 then add 4.,arithmetic,def solve(v):,    return v * 11 + 4,"def solve(v):
+    return value * 11 + 4",False,NameError,0,"def solve(v):
+    return n * 11 + 4",False,NameError,0,39
+D166,Calculate x times 1 plus 6.,arithmetic,def solve(x):,    return x * 1 + 6,"def solve(x):
+    return x * 1 + 6",True,pass,39,"def solve(x):
+    return x * 1 - 6",False,wrong,0,39
+E166,Multiply v by 1 then add 6.,arithmetic,def solve(v):,    return v * 1 + 6,"def solve(v):
+    return x * 1 + 6",False,NameError,0,"def solve(v):
+    return n * 1 + 6",False,NameError,0,39
+D167,Calculate number times 9 minus 3.,arithmetic,def solve(number):,    return number * 9 - 3,"def solve(number):
+    return number * 9 - 3",True,pass,39,"def solve(number):
+    return number * 9 - 3",True,pass,39,39
+E167,Multiply v by 9 then subtract 3.,arithmetic,def solve(v):,    return v * 9 - 3,"def solve(v):
+    return val * 9 - 3",False,NameError,0,"def solve(v):
+    return n * 9 - 3",False,NameError,0,39
+D168,Calculate a times 8 plus 8.,arithmetic,def solve(a):,    return a * 8 + 8,"def solve(a):
+    return a * 8 8",False,syntax,0,"def solve(a):
+    return a * 8 - 8",False,wrong,0,39
+E168,Multiply v by 8 then add 8.,arithmetic,def solve(v):,    return v * 8 + 8,"def solve(v):
+    return x * 8 + 8",False,NameError,0,"def solve(v):
+    return x * 8 + 8",False,NameError,0,39
+D169,"On a, call capitalize first and upper second.",string,def solve(a):,    return a.capitalize().upper(),"def solve(a):
+    return a.capitalize().upper()",True,pass,41,"def solve(a):
+    return a.capitalize().upper()",True,pass,41,41
+E169,Apply capitalize then upper to txt.,string,def solve(txt):,    return txt.capitalize().upper(),"def solve(txt):
+    return text.upper().capitalize()",False,NameError,0,"def solve(txt):
+    returnlower_truter - 5.upper()",False,syntax,0,41
+D170,"On text, call lower first and upper second.",string,def solve(text):,    return text.lower().upper(),"def solve(text):
+    return text.lower().upper()",True,pass,41,"def solve(text):
+    return text.lower().upper()",True,pass,41,41
+E170,Apply lower then upper to txt.,string,def solve(txt):,    return txt.lower().upper(),"def solve(txt):
+    return text.upper().upper()",False,NameError,0,"def solve(txt):
+    returnlower_ca.strip()",False,NameError,0,41
+D171,"On string, call rstrip first and title second.",string,def solve(string):,    return string.rstrip().title(),"def solve(string):
+    return string.rstrip().title()",True,pass,41,"def solve(string):
+    return string.rstrip().title()",True,pass,41,41
+E171,Apply rstrip then title to txt.,string,def solve(txt):,    return txt.rstrip().title(),"def solve(txt):
+    return text.title().rstrip()",False,NameError,0,"def solve(txt):
+    returnlower_tab.strip()",False,NameError,0,41
+D172,"On a, call strip first and title second.",string,def solve(a):,    return a.strip().title(),"def solve(a):
+    return a.strip().title()",True,pass,41,"def solve(a):
+    return []",False,wrong,0,41
+E172,Apply strip then title to txt.,string,def solve(txt):,    return txt.strip().title(),"def solve(txt):
+    return text.title().title()",False,NameError,0,"def solve(txt):
+    returnlower_tabs_tary.title()",False,NameError,0,41
+D173,"On text, call upper first and lower second.",string,def solve(text):,    return text.upper().lower(),"def solve(text):
+    return text.upper().lower()",True,pass,41,"def solve(text):
+    return text.upper().lower()",True,pass,41,41
+E173,Apply upper then lower to txt.,string,def solve(txt):,    return txt.upper().lower(),"def solve(txt):
+    return text.lower().upper()",False,NameError,0,"def solve(txt):
+    returnlower_ca.strip()",False,NameError,0,41
+D174,"On s, call lstrip first and upper second.",string,def solve(s):,    return s.lstrip().upper(),"def solve(s):
+    return s.lstrip().upper()",True,pass,41,"def solve(s):
+    return s.lstrip().upper()",True,pass,41,41
+E174,Apply lstrip then upper to txt.,string,def solve(txt):,    return txt.lstrip().upper(),"def solve(txt):
+    return text.upper().lstrip()",False,NameError,0,"def solve(txt):
+    returnlower_case_.lstrip()",False,NameError,0,41
+D175,"On s, call title first and upper second.",string,def solve(s):,    return s.title().upper(),"def solve(s):
+    return s.title().upper()",True,pass,41,"def solve(s):
+    return s.title().upper()",True,pass,41,41
+E175,Apply title then upper to txt.,string,def solve(txt):,    return txt.title().upper(),"def solve(txt):
+    return text.upper().title()",False,NameError,0,"def solve(txt):
+    returnlower_tab.strip()",False,NameError,0,41
+D176,"On s, call strip first and rstrip second.",string,def solve(s):,    return s.strip().rstrip(),"def solve(s):
+    return s.strip().rstrip()",True,pass,41,"def solve(s):
+    return s.strip().rstrip()",True,pass,41,41
+E176,Apply strip then rstrip to txt.,string,def solve(txt):,    return txt.strip().rstrip(),"def solve(txt):
+    return text.rstrip().strip()",False,NameError,0,"def solve(txt):
+    returnlower_tabs_tring.strip()",False,NameError,0,41
+D177,"On value, call capitalize first and rstrip second.",string,def solve(value):,    return value.capitalize().rstrip(),"def solve(value):
+    return value.capitalize().rstrip()",True,pass,41,"def solve(value):
+    return value.capitalize().rstrip()",True,pass,41,41
+E177,Apply capitalize then rstrip to txt.,string,def solve(txt):,    return txt.capitalize().rstrip(),"def solve(txt):
+    return text.rstrip().capitalize()",False,NameError,0,"def solve(txt):
+    returnlower_tab.capitalize()",False,NameError,0,41
+D178,"On string, call rstrip first and lower second.",string,def solve(string):,    return string.rstrip().lower(),"def solve(string):
+    return string.rstrip().lower()",True,pass,41,"def solve(string):
+    return string.rstrip().lower()",True,pass,41,41
+E178,Apply rstrip then lower to txt.,string,def solve(txt):,    return txt.rstrip().lower(),"def solve(txt):
+    return text.lower().rstrip()",False,NameError,0,"def solve(txt):
+    returnlower_tabs.rstrip()",False,NameError,0,41
+D179,"On text, call swapcase first and rstrip second.",string,def solve(text):,    return text.swapcase().rstrip(),"def solve(text):
+    return text.swapcase().rstrip()",True,pass,41,"def solve(text):
+    return text.swapcase().rstrip()",True,pass,41,41
+E179,Apply swapcase then rstrip to txt.,string,def solve(txt):,    return txt.swapcase().rstrip(),"def solve(txt):
+    return text.rstrip().swapcase()",False,NameError,0,"def solve(txt):
+    returnlower_truter -x. - 5",False,syntax,0,41
+D180,"On a, call title first and strip second.",string,def solve(a):,    return a.title().strip(),"def solve(a):
+    return a.title().strip()",True,pass,41,"def solve(a):
+    return [element.strip().strip()",False,syntax,0,41
+E180,Apply title then strip to txt.,string,def solve(txt):,    return txt.title().strip(),"def solve(txt):
+    return text.strip().title()",False,NameError,0,"def solve(txt):
+    returnlower_tabs_tary.title()",False,NameError,0,41
+D181,From data take a slice beginning at index -8 with step 4.,slice,def solve(data):,    return data[-8::4],"def solve(data):
+    return data[-8::4]",True,pass,42,"def solve(data):
+    return data[-8::4]",True,pass,42,42
+E181,Return every 4 elements of seq starting at index -8.,slice,def solve(seq):,    return seq[-8::4],"def solve(seq):
+    return seq[-8::4]",True,pass,42,"def solve(seq):
+    return seq[-8::4]",True,pass,42,42
+D182,From items take a slice beginning at index 5 with step 4.,slice,def solve(items):,    return items[5::4],"def solve(items):
+    return items[5::4]",True,pass,42,"def solve(items):
+    return items[5::4]",True,pass,42,42
+E182,Return every 4 elements of seq starting at index 5.,slice,def solve(seq):,    return seq[5::4],"def solve(seq):
+    return seq[5::4]",True,pass,42,"def solve(seq):
+    return seq[-1::4]",False,wrong,2,42
+D183,From a take a slice beginning at index -4 with step 6.,slice,def solve(a):,    return a[-4::6],"def solve(a):
+    return a[-4::6]",True,pass,42,"def solve(a):
+    return a[-4::6]",True,pass,42,42
+E183,Return every 6 elements of seq starting at index -4.,slice,def solve(seq):,    return seq[-4::6],"def solve(seq):
+    return seq[-4::6]",True,pass,42,"def solve(seq):
+    return [-4:6 for i in range(len(list))]",False,syntax,0,42
+D184,From items take a slice beginning at index 4 with step 3.,slice,def solve(items):,    return items[4::3],"def solve(items):
+    return items[4::3]",True,pass,42,"def solve(items):
+    return items[4::3]",True,pass,42,42
+E184,Return every 3 elements of seq starting at index 4.,slice,def solve(seq):,    return seq[4::3],"def solve(seq):
+    return seq[4::3]",True,pass,42,"def solve(seq):
+    return seq[4::3]",True,pass,42,42
+D185,From a take a slice beginning at index 5 with step 7.,slice,def solve(a):,    return a[5::7],"def solve(a):
+    return a[5::7]",True,pass,42,"def solve(a):
+    return a[5::7]",True,pass,42,42
+E185,Return every 7 elements of seq starting at index 5.,slice,def solve(seq):,    return seq[5::7],"def solve(seq):
+    return seq[5::7]",True,pass,42,"def solve(seq):
+    return seq[-1::7]",False,wrong,2,42
+D186,From nums take a slice beginning at index -10 with step 2.,slice,def solve(nums):,    return nums[-10::2],"def solve(nums):
+    return nums[-10::2]",True,pass,42,"def solve(nums):
+    return nums[-10::2]",True,pass,42,42
+E186,Return every 2 elements of seq starting at index -10.,slice,def solve(seq):,    return seq[-10::2],"def solve(seq):
+    return seq[-10::2]",True,pass,42,"def solve(seq):
+    return []",False,wrong,1,42
+D187,From nums take a slice beginning at index -7 with step 2.,slice,def solve(nums):,    return nums[-7::2],"def solve(nums):
+    return nums[-7::2]",True,pass,42,"def solve(nums):
+    return nums[-7::2]",True,pass,42,42
+E187,Return every 2 elements of seq starting at index -7.,slice,def solve(seq):,    return seq[-7::2],"def solve(seq):
+    return seq[-7::2]",True,pass,42,"def solve(seq):
+    return seq[-7::2]",True,pass,42,42
+D188,From xs take a slice beginning at index 10 with step 6.,slice,def solve(xs):,    return xs[10::6],"def solve(xs):
+    return xs[10::6]",True,pass,42,"def solve(xs):
+    return xs[10::6]",True,pass,42,42
+E188,Return every 6 elements of seq starting at index 10.,slice,def solve(seq):,    return seq[10::6],"def solve(seq):
+    return seq[10::6]",True,pass,42,"def solve(seq):
+    return seq[10::6]",True,pass,42,42
+D189,From values take a slice beginning at index -6 with step 6.,slice,def solve(values):,    return values[-6::6],"def solve(values):
+    return values[-6::6]",True,pass,42,"def solve(values):
+    return values[-6::6]",True,pass,42,42
+E189,Return every 6 elements of seq starting at index -6.,slice,def solve(seq):,    return seq[-6::6],"def solve(seq):
+    return seq[-6::6]",True,pass,42,"def solve(seq):
+    return seq[-6::6]",True,pass,42,42
+D190,From values take a slice beginning at index 10 with step 1.,slice,def solve(values):,    return values[10::1],"def solve(values):
+    return values[10::1]",True,pass,42,"def solve(values):
+    return values[10::1]",True,pass,42,42
+E190,Return every 1 elements of seq starting at index 10.,slice,def solve(seq):,    return seq[10::1],"def solve(seq):
+    return seq[10::1]",True,pass,42,"def solve(seq):
+    return seq[10::1]",True,pass,42,42
+D191,From items take a slice beginning at index 10 with step 8.,slice,def solve(items):,    return items[10::8],"def solve(items):
+    return items[10::8]",True,pass,42,"def solve(items):
+    return items[10::8]",True,pass,42,42
+E191,Return every 8 elements of seq starting at index 10.,slice,def solve(seq):,    return seq[10::8],"def solve(seq):
+    return seq[10::8]",True,pass,42,"def solve(seq):
+    return seq[10::8]",True,pass,42,42
+D192,From data take a slice beginning at index -3 with step 8.,slice,def solve(data):,    return data[-3::8],"def solve(data):
+    return data[-3::8]",True,pass,42,"def solve(data):
+    return data[-3::8]",True,pass,42,42
+E192,Return every 8 elements of seq starting at index -3.,slice,def solve(seq):,    return seq[-3::8],"def solve(seq):
+    return seq[-3::8]",True,pass,42,"def solve(seq):
+    return seq[-3::8]",True,pass,42,42
+D193,From items take a slice beginning at index -1 with step 4.,slice,def solve(items):,    return items[-1::4],"def solve(items):
+    return items[-1::4]",True,pass,42,"def solve(items):
+    return items[-1::4]",True,pass,42,42
+E193,Return every 4 elements of seq starting at index -1.,slice,def solve(seq):,    return seq[-1::4],"def solve(seq):
+    return seq[-1::4]",True,pass,42,"def solve(seq):
+    return seq[-1::4]",True,pass,42,42
+D194,From a take a slice beginning at index -6 with step 3.,slice,def solve(a):,    return a[-6::3],"def solve(a):
+    return a[-6::3]",True,pass,42,"def solve(a):
+    return a[-6::3]",True,pass,42,42
+E194,Return every 3 elements of seq starting at index -6.,slice,def solve(seq):,    return seq[-6::3],"def solve(seq):
+    return seq[-6::3]",True,pass,42,"def solve(seq):
+    return seq[-6::3]",True,pass,42,42
+D195,From items take a slice beginning at index 10 with step 2.,slice,def solve(items):,    return items[10::2],"def solve(items):
+    return items[10::2]",True,pass,42,"def solve(items):
+    return items[10::2]",True,pass,42,42
+E195,Return every 2 elements of seq starting at index 10.,slice,def solve(seq):,    return seq[10::2],"def solve(seq):
+    return seq[10::2]",True,pass,42,"def solve(seq):
+    return seq[10::2]",True,pass,42,42
+D196,From nums take a slice beginning at index -3 with step 6.,slice,def solve(nums):,    return nums[-3::6],"def solve(nums):
+    return nums[-3::6]",True,pass,42,"def solve(nums):
+    return nums[-3::6]",True,pass,42,42
+E196,Return every 6 elements of seq starting at index -3.,slice,def solve(seq):,    return seq[-3::6],"def solve(seq):
+    return seq[-3::6]",True,pass,42,"def solve(seq):
+    return seq[-3::6]",True,pass,42,42
+D197,From values take a slice beginning at index 1 with step 2.,slice,def solve(values):,    return values[1::2],"def solve(values):
+    return values[1::2]",True,pass,42,"def solve(values):
+    return values[1::2]",True,pass,42,42
+E197,Return every 2 elements of seq starting at index 1.,slice,def solve(seq):,    return seq[1::2],"def solve(seq):
+    return seq[1::1]",False,wrong,25,"def solve(seq):
+    return seq[1::2]",True,pass,42,42
+D198,From data take a slice beginning at index 3 with step 1.,slice,def solve(data):,    return data[3::1],"def solve(data):
+    return data[1::1]",False,wrong,25,"def solve(data):
+    return data[3::1]",True,pass,42,42
+E198,Return every 1 elements of seq starting at index 3.,slice,def solve(seq):,    return seq[3::1],"def solve(seq):
+    return seq[1::1]",False,wrong,25,"def solve(seq):
+    return seq[3::1]",True,pass,42,42
+D199,From items take a slice beginning at index 9 with step 8.,slice,def solve(items):,    return items[9::8],"def solve(items):
+    return items[9::8]",True,pass,42,"def solve(items):
+    return items[9::8]",True,pass,42,42
+E199,Return every 8 elements of seq starting at index 9.,slice,def solve(seq):,    return seq[9::8],"def solve(seq):
+    return seq8[9::8]",False,NameError,0,"def solve(seq):
+    return seq[9::8]",True,pass,42,42
+D200,From values take a slice beginning at index -7 with step 1.,slice,def solve(values):,    return values[-7::1],"def solve(values):
+    return values[-1::1]",False,wrong,25,"def solve(values):
+    return values[-7::1]",True,pass,42,42
+E200,Return every 1 elements of seq starting at index -7.,slice,def solve(seq):,    return seq[-7::1],"def solve(seq):
+    return seq[-7::1]",True,pass,42,"def solve(seq):
+    return seq[-7::1]",True,pass,42,42
+D201,From a take a slice beginning at index -7 with step 6.,slice,def solve(a):,    return a[-7::6],"def solve(a):
+    return a[-7::6]",True,pass,42,"def solve(a):
+    return a[-7::6]",True,pass,42,42
+E201,Return every 6 elements of seq starting at index -7.,slice,def solve(seq):,    return seq[-7::6],"def solve(seq):
+    return seq[-7::6]",True,pass,42,"def solve(seq):
+    return seq[-7::6]",True,pass,42,42
+D202,From xs take a slice beginning at index -8 with step 2.,slice,def solve(xs):,    return xs[-8::2],"def solve(xs):
+    return xs[-8::2]",True,pass,42,"def solve(xs):
+    return xs[-8::2]",True,pass,42,42
+E202,Return every 2 elements of seq starting at index -8.,slice,def solve(seq):,    return seq[-8::2],"def solve(seq):
+    return seq[-8::2]",True,pass,42,"def solve(seq):
+    return seq[-8::2]",True,pass,42,42
+D203,From a take a slice beginning at index 3 with step 2.,slice,def solve(a):,    return a[3::2],"def solve(a):
+    return a[3::2]",True,pass,42,"def solve(a):
+    return a[3::2]",True,pass,42,42
+E203,Return every 2 elements of seq starting at index 3.,slice,def solve(seq):,    return seq[3::2],"def solve(seq):
+    return seq[3::3]",False,wrong,28,"def solve(seq):
+    return seq[3::2]",True,pass,42,42
+D204,From items take a slice beginning at index -2 with step 5.,slice,def solve(items):,    return items[-2::5],"def solve(items):
+    return items[-2::5]",True,pass,42,"def solve(items):
+    return items[-2::5]",True,pass,42,42
+E204,Return every 5 elements of seq starting at index -2.,slice,def solve(seq):,    return seq[-2::5],"def solve(seq):
+    return seq[-2::5]",True,pass,42,"def solve(seq):
+    return seq[-2::5]",True,pass,42,42

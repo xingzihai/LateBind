@@ -1,0 +1,410 @@
+{
+ "128": {
+  "late": [
+   {
+    "prefill_ms": 8.712590999493841,
+    "ms_per_step": 5.87653131249984,
+    "tps": 170.1684117419611,
+    "seconds": 0.28207350299999234,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 3.20263671875
+   },
+   {
+    "prefill_ms": 10.025784000390559,
+    "ms_per_step": 5.8800159375020185,
+    "tps": 170.0675662496292,
+    "seconds": 0.28224076500009687,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 3.20263671875
+   },
+   {
+    "prefill_ms": 9.082964999834076,
+    "ms_per_step": 5.818550520833317,
+    "tps": 171.8641088393923,
+    "seconds": 0.27929042499999923,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 3.20263671875
+   },
+   {
+    "prefill_ms": 9.117259000049671,
+    "ms_per_step": 5.818579437497344,
+    "tps": 171.86325472426904,
+    "seconds": 0.2792918129998725,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 3.20263671875
+   },
+   {
+    "prefill_ms": 9.21098100116069,
+    "ms_per_step": 5.964965499970276,
+    "tps": 167.6455630807895,
+    "seconds": 0.28631834399857325,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 3.20263671875
+   },
+   {
+    "prefill_ms": 10.082138998768642,
+    "ms_per_step": 5.918980250006219,
+    "tps": 168.9480210715265,
+    "seconds": 0.2841110520002985,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 3.20263671875
+   }
+  ],
+  "transformer": [
+   {
+    "prefill_ms": 8.218086999477237,
+    "ms_per_step": 7.1544748750132685,
+    "tps": 139.7726622106763,
+    "seconds": 0.3434147940006369,
+    "cache_bytes_per_session": 2252800,
+    "extra_MiB": 3.9697265625
+   },
+   {
+    "prefill_ms": 7.640633000846719,
+    "ms_per_step": 7.266873020815486,
+    "tps": 137.61077111648504,
+    "seconds": 0.3488099049991433,
+    "cache_bytes_per_session": 2252800,
+    "extra_MiB": 3.9697265625
+   },
+   {
+    "prefill_ms": 7.196538999778568,
+    "ms_per_step": 7.292146791655796,
+    "tps": 137.13382746823922,
+    "seconds": 0.3500230459994782,
+    "cache_bytes_per_session": 2252800,
+    "extra_MiB": 3.9697265625
+   },
+   {
+    "prefill_ms": 7.408903000396094,
+    "ms_per_step": 7.140114416680869,
+    "tps": 140.05377808285274,
+    "seconds": 0.3427254920006817,
+    "cache_bytes_per_session": 2252800,
+    "extra_MiB": 3.9697265625
+   },
+   {
+    "prefill_ms": 8.045910999499029,
+    "ms_per_step": 7.200568249989677,
+    "tps": 138.87792814149546,
+    "seconds": 0.3456272759995045,
+    "cache_bytes_per_session": 2252800,
+    "extra_MiB": 3.9697265625
+   },
+   {
+    "prefill_ms": 7.2043139989546034,
+    "ms_per_step": 7.243824458328163,
+    "tps": 138.04862414222484,
+    "seconds": 0.3477035739997518,
+    "cache_bytes_per_session": 2252800,
+    "extra_MiB": 3.9697265625
+   }
+  ]
+ },
+ "512": {
+  "late": [
+   {
+    "prefill_ms": 10.446172000229126,
+    "ms_per_step": 6.114391083353136,
+    "tps": 163.5485833941128,
+    "seconds": 0.29349077200095053,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 17.17724609375
+   },
+   {
+    "prefill_ms": 10.6158750004397,
+    "ms_per_step": 5.84736447914717,
+    "tps": 171.01721699856287,
+    "seconds": 0.28067349499906413,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 17.17724609375
+   },
+   {
+    "prefill_ms": 10.383585000454332,
+    "ms_per_step": 5.843419125009556,
+    "tps": 171.1326842396171,
+    "seconds": 0.2804841180004587,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 17.17724609375
+   },
+   {
+    "prefill_ms": 11.114356999314623,
+    "ms_per_step": 6.030450895840052,
+    "tps": 165.82507962875937,
+    "seconds": 0.2894616430003225,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 17.17724609375
+   },
+   {
+    "prefill_ms": 11.383417999240919,
+    "ms_per_step": 5.8941347916743325,
+    "tps": 169.66018514074946,
+    "seconds": 0.28291847000036796,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 17.17724609375
+   },
+   {
+    "prefill_ms": 11.580340998989413,
+    "ms_per_step": 5.802510166669587,
+    "tps": 172.33920687362806,
+    "seconds": 0.2785204880001402,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 17.17724609375
+   }
+  ],
+  "transformer": [
+   {
+    "prefill_ms": 7.496127000194974,
+    "ms_per_step": 7.153920062478392,
+    "tps": 139.78350208928134,
+    "seconds": 0.3433881629989628,
+    "cache_bytes_per_session": 7168000,
+    "extra_MiB": 15.87890625
+   },
+   {
+    "prefill_ms": 7.443350999892573,
+    "ms_per_step": 7.116368604177599,
+    "tps": 140.52110783201408,
+    "seconds": 0.34158569300052477,
+    "cache_bytes_per_session": 7168000,
+    "extra_MiB": 15.87890625
+   },
+   {
+    "prefill_ms": 7.706023001446738,
+    "ms_per_step": 7.18628810413217,
+    "tps": 139.15389774381472,
+    "seconds": 0.34494182899834414,
+    "cache_bytes_per_session": 7168000,
+    "extra_MiB": 15.87890625
+   },
+   {
+    "prefill_ms": 7.878211001298041,
+    "ms_per_step": 7.037056604152288,
+    "tps": 142.10486802251094,
+    "seconds": 0.33777871699930984,
+    "cache_bytes_per_session": 7168000,
+    "extra_MiB": 15.87890625
+   },
+   {
+    "prefill_ms": 7.732378000582685,
+    "ms_per_step": 7.074994083344184,
+    "tps": 141.34287438546144,
+    "seconds": 0.33959971600052086,
+    "cache_bytes_per_session": 7168000,
+    "extra_MiB": 15.87890625
+   },
+   {
+    "prefill_ms": 7.291748001080123,
+    "ms_per_step": 7.186200541658157,
+    "tps": 139.15559330734433,
+    "seconds": 0.34493762599959155,
+    "cache_bytes_per_session": 7168000,
+    "extra_MiB": 15.87890625
+   }
+  ]
+ },
+ "1024": {
+  "late": [
+   {
+    "prefill_ms": 9.943081000528764,
+    "ms_per_step": 5.819181229147337,
+    "tps": 171.84548145556317,
+    "seconds": 0.2793206989990722,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 57.9521484375
+   },
+   {
+    "prefill_ms": 11.070425000070827,
+    "ms_per_step": 5.889894999995704,
+    "tps": 169.7823136067331,
+    "seconds": 0.2827149599997938,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 57.9521484375
+   },
+   {
+    "prefill_ms": 11.401910000131465,
+    "ms_per_step": 5.836313541673614,
+    "tps": 171.3410345176968,
+    "seconds": 0.28014305000033346,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 57.9521484375
+   },
+   {
+    "prefill_ms": 10.458815000674804,
+    "ms_per_step": 5.838995374991403,
+    "tps": 171.26233808696455,
+    "seconds": 0.28027177799958736,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 57.9521484375
+   },
+   {
+    "prefill_ms": 10.22227599969483,
+    "ms_per_step": 5.814032458336745,
+    "tps": 171.99766378429817,
+    "seconds": 0.27907355800016376,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 57.9521484375
+   },
+   {
+    "prefill_ms": 10.545662000367884,
+    "ms_per_step": 5.839737895826147,
+    "tps": 171.24056213460076,
+    "seconds": 0.28030741899965506,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 57.9521484375
+   }
+  ],
+  "transformer": [
+   {
+    "prefill_ms": 7.035402000838076,
+    "ms_per_step": 7.2138592291442665,
+    "tps": 138.62205627189977,
+    "seconds": 0.3462652429989248,
+    "cache_bytes_per_session": 13721600,
+    "extra_MiB": 33.9921875
+   },
+   {
+    "prefill_ms": 7.501079000576283,
+    "ms_per_step": 7.173235729169392,
+    "tps": 139.4071013076539,
+    "seconds": 0.3443153150001308,
+    "cache_bytes_per_session": 13721600,
+    "extra_MiB": 33.9921875
+   },
+   {
+    "prefill_ms": 7.122619999790913,
+    "ms_per_step": 7.086855354183778,
+    "tps": 141.10630879599407,
+    "seconds": 0.34016905700082134,
+    "cache_bytes_per_session": 13721600,
+    "extra_MiB": 33.9921875
+   },
+   {
+    "prefill_ms": 7.82524900023418,
+    "ms_per_step": 7.095421229185679,
+    "tps": 140.93595964207006,
+    "seconds": 0.3405802190009126,
+    "cache_bytes_per_session": 13721600,
+    "extra_MiB": 33.9921875
+   },
+   {
+    "prefill_ms": 7.960717999594635,
+    "ms_per_step": 7.071264000008644,
+    "tps": 141.41743258330865,
+    "seconds": 0.3394206720004149,
+    "cache_bytes_per_session": 13721600,
+    "extra_MiB": 33.9921875
+   },
+   {
+    "prefill_ms": 7.150925999667379,
+    "ms_per_step": 7.215415500013478,
+    "tps": 138.59215730516587,
+    "seconds": 0.34633994400064694,
+    "cache_bytes_per_session": 13721600,
+    "extra_MiB": 33.9921875
+   }
+  ]
+ },
+ "2000": {
+  "late": [
+   {
+    "prefill_ms": 11.558121001144173,
+    "ms_per_step": 5.884181354152436,
+    "tps": 169.9471752845118,
+    "seconds": 0.28244070499931695,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 201.771484375
+   },
+   {
+    "prefill_ms": 12.394344999847817,
+    "ms_per_step": 5.903961104195332,
+    "tps": 169.37780963519626,
+    "seconds": 0.28339013300137594,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 201.771484375
+   },
+   {
+    "prefill_ms": 12.113218001104542,
+    "ms_per_step": 5.868171541654495,
+    "tps": 170.41083289771316,
+    "seconds": 0.28167223399941577,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 201.771484375
+   },
+   {
+    "prefill_ms": 11.590520000027027,
+    "ms_per_step": 5.85606552082633,
+    "tps": 170.7631167109779,
+    "seconds": 0.2810911449996638,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 201.771484375
+   },
+   {
+    "prefill_ms": 12.083084000551025,
+    "ms_per_step": 5.850780458331428,
+    "tps": 170.9173685667891,
+    "seconds": 0.28083746199990856,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 201.771484375
+   },
+   {
+    "prefill_ms": 11.799962001532549,
+    "ms_per_step": 5.788039354153322,
+    "tps": 172.77007615410048,
+    "seconds": 0.27782588899935945,
+    "cache_bytes_per_session": 343040,
+    "extra_MiB": 201.771484375
+   }
+  ],
+  "transformer": [
+   {
+    "prefill_ms": 7.702841001446359,
+    "ms_per_step": 7.20475489583805,
+    "tps": 138.79722689493116,
+    "seconds": 0.3458282350002264,
+    "cache_bytes_per_session": 26214400,
+    "extra_MiB": 62.9453125
+   },
+   {
+    "prefill_ms": 8.209247000195319,
+    "ms_per_step": 7.085835145820359,
+    "tps": 141.126625079594,
+    "seconds": 0.34012008699937724,
+    "cache_bytes_per_session": 26214400,
+    "extra_MiB": 62.9453125
+   },
+   {
+    "prefill_ms": 7.6001159995939815,
+    "ms_per_step": 7.345689187521505,
+    "tps": 136.13426520941707,
+    "seconds": 0.35259308100103226,
+    "cache_bytes_per_session": 26214400,
+    "extra_MiB": 62.9453125
+   },
+   {
+    "prefill_ms": 7.8921749991422985,
+    "ms_per_step": 7.170575354166431,
+    "tps": 139.4588231220462,
+    "seconds": 0.3441876169999887,
+    "cache_bytes_per_session": 26214400,
+    "extra_MiB": 62.9453125
+   },
+   {
+    "prefill_ms": 7.754633001241018,
+    "ms_per_step": 7.225031208311823,
+    "tps": 138.40770664763076,
+    "seconds": 0.34680149799896753,
+    "cache_bytes_per_session": 26214400,
+    "extra_MiB": 62.9453125
+   },
+   {
+    "prefill_ms": 7.823187001122278,
+    "ms_per_step": 7.178068520829584,
+    "tps": 139.31324242700708,
+    "seconds": 0.34454728899982,
+    "cache_bytes_per_session": 26214400,
+    "extra_MiB": 62.9453125
+   }
+  ]
+ }
+}

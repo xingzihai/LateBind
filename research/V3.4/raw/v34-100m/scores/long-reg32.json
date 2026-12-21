@@ -1,0 +1,104 @@
+{
+  "sha256": "4709840b0bac2627da8d415113d26e2cdbbb805e17dbc13bbb90068946fb0c3e",
+  "suite": "082481f808292b31fe428c6c16159a30b6789a4d6aef18c30efa64c87059e091",
+  "harness": "04876f903079a0a36f28466823363d6f4896ac7c4346bb0e4f6c33d5a7d553c2",
+  "results": {
+    "A": {
+      "n": 32,
+      "late": {
+        "ok": 17,
+        "passed": 647,
+        "cases": 1024,
+        "parsed": 31,
+        "reads_all": 31,
+        "eos": 32,
+        "reasons": {
+          "pass": 17,
+          "wrong": 14,
+          "syntax": 1
+        }
+      },
+      "transformer": {
+        "ok": 16,
+        "passed": 609,
+        "cases": 1024,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 16,
+          "wrong": 15,
+          "restricted": 1
+        }
+      },
+      "both_transformer": 13
+    },
+    "B": {
+      "n": 32,
+      "late": {
+        "ok": 5,
+        "passed": 383,
+        "cases": 1024,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "wrong": 27,
+          "pass": 5
+        }
+      },
+      "transformer": {
+        "ok": 3,
+        "passed": 315,
+        "cases": 1024,
+        "parsed": 31,
+        "reads_all": 31,
+        "eos": 32,
+        "reasons": {
+          "wrong": 26,
+          "pass": 3,
+          "syntax": 1,
+          "NameError": 2
+        }
+      },
+      "both_transformer": 2
+    },
+    "C": {
+      "n": 32,
+      "late": {
+        "ok": 3,
+        "passed": 228,
+        "cases": 1024,
+        "parsed": 31,
+        "reads_all": 30,
+        "eos": 32,
+        "reasons": {
+          "NameError": 2,
+          "wrong": 20,
+          "TypeError": 6,
+          "pass": 3,
+          "syntax": 1
+        }
+      },
+      "transformer": {
+        "ok": 1,
+        "passed": 161,
+        "cases": 1024,
+        "parsed": 30,
+        "reads_all": 30,
+        "eos": 32,
+        "reasons": {
+          "TypeError": 4,
+          "wrong": 19,
+          "syntax": 2,
+          "IndexError": 1,
+          "AttributeError": 3,
+          "pass": 1,
+          "ValueError": 1,
+          "NameError": 1
+        }
+      },
+      "both_transformer": 0
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "steps": 1325,
+  "seen": 5000310,
+  "supervised": 2294715,
+  "pair_seconds": 76.91974778602162,
+  "pair_progress_tokens_s": 65006.843416986485,
+  "process_peak_MiB": 1066.43798828125,
+  "buckets": 19,
+  "fallback": 0,
+  "sha256": {
+    "base.pt": "209211f167da662dc244fbbd18c40daeaa13f20cbfc441d6cdab00d57607d5ef",
+    "late.pt": "3ce0216a757b33aa49fb80d2a2fc6bda6a50e5a5c23304b7d6f0819afe08e518",
+    "noloss.pt": "cd5c7fe4eba59f141c4437d5acec560e546d4897090e5cccc5a35326a3360bf8",
+    "pair.pt": "83c7f3dc2663a1e18ee3049ba59df17140c605493eec4fb43e8297f168b991d7",
+    "snapshot-5000310.pt": "b16233e91606c75a54d4bb9e9eed9464808c464d226ff30c85090fec2c410c6f",
+    "transformer.pt": "ceee1bc895ac07731557b6b5a434a6d35cef93e3eb11a4a37703fea0e474d789"
+  }
+}

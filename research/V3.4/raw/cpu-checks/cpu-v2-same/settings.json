@@ -1,0 +1,19 @@
+{
+ "mode": "train",
+ "device": "cpu",
+ "threads": 5,
+ "seed": 2702,
+ "tokens": 5500,
+ "batch_tokens": 2048,
+ "steps": 16,
+ "save_every": 250,
+ "lr": 0.00065,
+ "out": "../../cpu-v2-same",
+ "resume": false,
+ "precision": "fp32",
+ "actual_bf16": false,
+ "torch": "2.14.1+cpu",
+ "params": 7137920,
+ "hardware": "CPU",
+ "data_id": "05018fc35fe09bf99824e1d647fc316da9aae1a1a6720abb4066f0accc5d78f4"
+}

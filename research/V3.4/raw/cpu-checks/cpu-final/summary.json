@@ -1,0 +1,14 @@
+{
+  "steps": 3,
+  "seen": 5704,
+  "supervised": 2931,
+  "pair_seconds": 4.125873586002854,
+  "pair_progress_tokens_s": 1382.495096153936,
+  "process_peak_MiB": null,
+  "sha256": {
+    "late.pt": "654f1ff286cc61853461c9078a588344112432a24ad1d3cb33375e8263922ffb",
+    "pair.pt": "38f3b1907aaa782ed4b3e126be955c7d3ef8d83ff33ac54430243f7a3056b548",
+    "snapshot-5704.pt": "5af4152d582d5e9ff90454721b752c33d32fd9b4e9802e66e0d9b528bfc742ff",
+    "transformer.pt": "feeb25d1522f81bdebed07c9eac6ca652f2c6fc237bf57ab27992d480e77cad3"
+  }
+}

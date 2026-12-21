@@ -1,0 +1,1917 @@
+{
+  "pilots": {
+    "2702": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 30,
+        "both": 30,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 30,
+        "both": 30,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 10,
+        "transformer": 10,
+        "both": 8,
+        "neither": 20
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 32,
+        "transformer": 16,
+        "both": 16,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 30,
+        "both": 30,
+        "neither": 0,
+        "late_reads": 32,
+        "late_same": 32,
+        "transformer_reads": 32,
+        "transformer_same": 32
+      },
+      "two": {
+        "n": 32,
+        "late": 0,
+        "transformer": 27,
+        "both": 0,
+        "neither": 5
+      },
+      "swap": {
+        "n": 32,
+        "late": 28,
+        "transformer": 26,
+        "both": 26,
+        "neither": 4
+      },
+      "joint": {
+        "n": 32,
+        "late": 0,
+        "transformer": 26,
+        "both": 0,
+        "neither": 6
+      }
+    },
+    "2703": {
+      "iid": {
+        "n": 32,
+        "late": 28,
+        "transformer": 28,
+        "both": 28,
+        "neither": 4
+      },
+      "rename": {
+        "n": 32,
+        "late": 28,
+        "transformer": 28,
+        "both": 28,
+        "neither": 4
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 9,
+        "transformer": 13,
+        "both": 9,
+        "neither": 19
+      },
+      "composition": {
+        "n": 32,
+        "late": 28,
+        "transformer": 32,
+        "both": 28,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 32,
+        "transformer": 9,
+        "both": 9,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 28,
+        "transformer": 28,
+        "both": 28,
+        "neither": 4,
+        "late_reads": 32,
+        "late_same": 32,
+        "transformer_reads": 32,
+        "transformer_same": 32
+      },
+      "two": {
+        "n": 32,
+        "late": 4,
+        "transformer": 25,
+        "both": 4,
+        "neither": 7
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 30,
+        "both": 30,
+        "neither": 0
+      },
+      "joint": {
+        "n": 32,
+        "late": 4,
+        "transformer": 23,
+        "both": 3,
+        "neither": 8
+      }
+    },
+    "2704": {
+      "iid": {
+        "n": 32,
+        "late": 28,
+        "transformer": 30,
+        "both": 28,
+        "neither": 2
+      },
+      "rename": {
+        "n": 32,
+        "late": 28,
+        "transformer": 30,
+        "both": 28,
+        "neither": 2
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 8,
+        "transformer": 9,
+        "both": 7,
+        "neither": 22
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 28,
+        "transformer": 30,
+        "both": 28,
+        "neither": 2,
+        "late_reads": 32,
+        "late_same": 32,
+        "transformer_reads": 32,
+        "transformer_same": 32
+      },
+      "two": {
+        "n": 32,
+        "late": 15,
+        "transformer": 29,
+        "both": 13,
+        "neither": 1
+      },
+      "swap": {
+        "n": 32,
+        "late": 16,
+        "transformer": 26,
+        "both": 13,
+        "neither": 3
+      },
+      "joint": {
+        "n": 32,
+        "late": 0,
+        "transformer": 26,
+        "both": 0,
+        "neither": 6
+      }
+    }
+  },
+  "curve": {
+    "10002524": {
+      "iid": {
+        "n": 32,
+        "late": 30,
+        "transformer": 30,
+        "both": 28,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 30,
+        "transformer": 30,
+        "both": 28,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 10,
+        "transformer": 11,
+        "both": 8,
+        "neither": 19
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 26,
+        "both": 26,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 6,
+        "transformer": 0,
+        "both": 0,
+        "neither": 26
+      },
+      "fresh": {
+        "n": 32,
+        "late": 30,
+        "transformer": 30,
+        "both": 28,
+        "neither": 0,
+        "late_reads": 32,
+        "late_same": 32,
+        "transformer_reads": 32,
+        "transformer_same": 32
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 0,
+        "transformer": 32,
+        "both": 0,
+        "neither": 0
+      },
+      "joint": {
+        "n": 32,
+        "late": 0,
+        "transformer": 32,
+        "both": 0,
+        "neither": 0
+      }
+    },
+    "20000495": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 0,
+        "transformer": 12,
+        "both": 0,
+        "neither": 20
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 26,
+        "both": 26,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 16,
+        "transformer": 16,
+        "both": 8,
+        "neither": 8
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "late_reads": 32,
+        "late_same": 32,
+        "transformer_reads": 32,
+        "transformer_same": 32
+      },
+      "two": {
+        "n": 32,
+        "late": 25,
+        "transformer": 32,
+        "both": 25,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 25,
+        "transformer": 32,
+        "both": 25,
+        "neither": 0
+      },
+      "joint": {
+        "n": 32,
+        "late": 25,
+        "transformer": 32,
+        "both": 25,
+        "neither": 0
+      }
+    },
+    "30001307": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 0,
+        "transformer": 12,
+        "both": 0,
+        "neither": 20
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 25,
+        "transformer": 32,
+        "both": 25,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "late_reads": 32,
+        "late_same": 32,
+        "transformer_reads": 32,
+        "transformer_same": 32
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      }
+    },
+    "40001377": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 4,
+        "transformer": 12,
+        "both": 4,
+        "neither": 20
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 31,
+        "transformer": 30,
+        "both": 29,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "late_reads": 32,
+        "late_same": 32,
+        "transformer_reads": 32,
+        "transformer_same": 32
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      }
+    },
+    "50003287": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 3,
+        "transformer": 10,
+        "both": 2,
+        "neither": 21
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 27,
+        "transformer": 32,
+        "both": 27,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "late_reads": 32,
+        "late_same": 32,
+        "transformer_reads": 32,
+        "transformer_same": 32
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      }
+    },
+    "60001331": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 0,
+        "transformer": 8,
+        "both": 0,
+        "neither": 24
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 31,
+        "both": 31,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "late_reads": 32,
+        "late_same": 32,
+        "transformer_reads": 32,
+        "transformer_same": 32
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      }
+    },
+    "70000849": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 0,
+        "transformer": 12,
+        "both": 0,
+        "neither": 20
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 30,
+        "transformer": 32,
+        "both": 30,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "late_reads": 32,
+        "late_same": 32,
+        "transformer_reads": 32,
+        "transformer_same": 32
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      }
+    },
+    "80002216": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 6,
+        "transformer": 12,
+        "both": 6,
+        "neither": 20
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "late_reads": 32,
+        "late_same": 32,
+        "transformer_reads": 32,
+        "transformer_same": 32
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      }
+    },
+    "90000339": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 2,
+        "transformer": 12,
+        "both": 2,
+        "neither": 20
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 31,
+        "transformer": 32,
+        "both": 31,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "late_reads": 32,
+        "late_same": 32,
+        "transformer_reads": 32,
+        "transformer_same": 32
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      }
+    },
+    "100001208": {
+      "iid": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rename": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "rewrite": {
+        "n": 32,
+        "late": 2,
+        "transformer": 13,
+        "both": 2,
+        "neither": 19
+      },
+      "composition": {
+        "n": 32,
+        "late": 32,
+        "transformer": 30,
+        "both": 30,
+        "neither": 0
+      },
+      "family": {
+        "n": 32,
+        "late": 30,
+        "transformer": 32,
+        "both": 30,
+        "neither": 0
+      },
+      "fresh": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0,
+        "late_reads": 32,
+        "late_same": 32,
+        "transformer_reads": 32,
+        "transformer_same": 32
+      },
+      "two": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "swap": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      },
+      "joint": {
+        "n": 32,
+        "late": 32,
+        "transformer": 32,
+        "both": 32,
+        "neither": 0
+      }
+    }
+  },
+  "quality": {
+    "iid": {
+      "n": 32,
+      "late": 32,
+      "transformer": 32,
+      "both": 32,
+      "neither": 0
+    },
+    "rename": {
+      "n": 32,
+      "late": 32,
+      "transformer": 32,
+      "both": 32,
+      "neither": 0
+    },
+    "rewrite": {
+      "n": 32,
+      "late": 2,
+      "transformer": 13,
+      "both": 2,
+      "neither": 19
+    },
+    "composition": {
+      "n": 32,
+      "late": 32,
+      "transformer": 30,
+      "both": 30,
+      "neither": 0
+    },
+    "family": {
+      "n": 32,
+      "late": 30,
+      "transformer": 32,
+      "both": 30,
+      "neither": 0
+    },
+    "fresh": {
+      "n": 32,
+      "late": 32,
+      "transformer": 32,
+      "both": 32,
+      "neither": 0,
+      "late_reads": 32,
+      "late_same": 32,
+      "transformer_reads": 32,
+      "transformer_same": 32
+    },
+    "two": {
+      "n": 32,
+      "late": 32,
+      "transformer": 32,
+      "both": 32,
+      "neither": 0
+    },
+    "swap": {
+      "n": 32,
+      "late": 32,
+      "transformer": 32,
+      "both": 32,
+      "neither": 0
+    },
+    "joint": {
+      "n": 32,
+      "late": 32,
+      "transformer": 32,
+      "both": 32,
+      "neither": 0
+    },
+    "A": {
+      "n": 32,
+      "late": 11,
+      "transformer": 17,
+      "both": 8,
+      "neither": 12
+    },
+    "B": {
+      "n": 32,
+      "late": 3,
+      "transformer": 3,
+      "both": 3,
+      "neither": 29
+    },
+    "C": {
+      "n": 32,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 32
+    },
+    "controlled": {
+      "n": 204,
+      "late": 204,
+      "transformer": 202,
+      "both": 202,
+      "neither": 0
+    },
+    "mbpp": {
+      "n": 126,
+      "late": 22,
+      "transformer": 21,
+      "both": 10,
+      "neither": 93
+    },
+    "reworded": {
+      "n": 204,
+      "late": 128,
+      "transformer": 139,
+      "both": 110,
+      "neither": 47
+    },
+    "reg": {
+      "n": 96,
+      "late": 14,
+      "transformer": 20,
+      "both": 11,
+      "neither": 73
+    },
+    "h1": {
+      "n": 48,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 48
+    },
+    "H1 · block_tail": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "H1 · modular_histogram": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "H1 · bounded_backref": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "H1 · alternating_blocks": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "H1 · field_truncation": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "H1 · decimal_stride": {
+      "n": 8,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "neither": 8
+    },
+    "traffic": {
+      "n": 128,
+      "late": 128,
+      "transformer": 126,
+      "both": 126,
+      "neither": 0
+    }
+  },
+  "h1_delta": {
+    "observed": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+  },
+  "h1_details": {
+    "block_tail": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "reasons": {
+          "wrong": 8
+        },
+        "passed": 8,
+        "cases": 256,
+        "eos": 8
+      },
+      "transformer": {
+        "ok": 0,
+        "reasons": {
+          "TypeError": 4,
+          "syntax": 4
+        },
+        "passed": 2,
+        "cases": 256,
+        "eos": 3
+      },
+      "both": 0,
+      "neither": 8
+    },
+    "modular_histogram": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "reasons": {
+          "wrong": 3,
+          "UnboundLocalError": 2,
+          "restricted": 1,
+          "syntax": 2
+        },
+        "passed": 0,
+        "cases": 256,
+        "eos": 7
+      },
+      "transformer": {
+        "ok": 0,
+        "reasons": {
+          "wrong": 8
+        },
+        "passed": 0,
+        "cases": 256,
+        "eos": 8
+      },
+      "both": 0,
+      "neither": 8
+    },
+    "bounded_backref": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "reasons": {
+          "syntax": 5,
+          "NameError": 3
+        },
+        "passed": 0,
+        "cases": 256,
+        "eos": 8
+      },
+      "transformer": {
+        "ok": 0,
+        "reasons": {
+          "wrong": 8
+        },
+        "passed": 22,
+        "cases": 256,
+        "eos": 8
+      },
+      "both": 0,
+      "neither": 8
+    },
+    "alternating_blocks": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "reasons": {
+          "wrong": 2,
+          "TypeError": 5,
+          "IndexError": 1
+        },
+        "passed": 0,
+        "cases": 256,
+        "eos": 8
+      },
+      "transformer": {
+        "ok": 0,
+        "reasons": {
+          "KeyError": 1,
+          "wrong": 3,
+          "syntax": 3,
+          "AttributeError": 1
+        },
+        "passed": 0,
+        "cases": 256,
+        "eos": 8
+      },
+      "both": 0,
+      "neither": 8
+    },
+    "field_truncation": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "reasons": {
+          "AttributeError": 1,
+          "wrong": 4,
+          "syntax": 1,
+          "TypeError": 1,
+          "IndexError": 1
+        },
+        "passed": 4,
+        "cases": 256,
+        "eos": 7
+      },
+      "transformer": {
+        "ok": 0,
+        "reasons": {
+          "wrong": 2,
+          "UnboundLocalError": 2,
+          "syntax": 2,
+          "NameError": 1,
+          "IndexError": 1
+        },
+        "passed": 1,
+        "cases": 256,
+        "eos": 3
+      },
+      "both": 0,
+      "neither": 8
+    },
+    "decimal_stride": {
+      "n": 8,
+      "late": {
+        "ok": 0,
+        "reasons": {
+          "syntax": 4,
+          "wrong": 1,
+          "ValueError": 2,
+          "TypeError": 1
+        },
+        "passed": 7,
+        "cases": 256,
+        "eos": 7
+      },
+      "transformer": {
+        "ok": 0,
+        "reasons": {
+          "wrong": 3,
+          "TypeError": 3,
+          "syntax": 1,
+          "TimeoutError": 1
+        },
+        "passed": 11,
+        "cases": 256,
+        "eos": 8
+      },
+      "both": 0,
+      "neither": 8
+    }
+  },
+  "raw": {
+    "iid": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "reasons": {
+          "pass": 32
+        },
+        "passed": 512,
+        "cases": 512,
+        "eos": 32
+      },
+      "transformer": {
+        "ok": 32,
+        "reasons": {
+          "pass": 32
+        },
+        "passed": 512,
+        "cases": 512,
+        "eos": 32
+      },
+      "both": 32,
+      "neither": 0
+    },
+    "rename": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "reasons": {
+          "pass": 32
+        },
+        "passed": 512,
+        "cases": 512,
+        "eos": 32
+      },
+      "transformer": {
+        "ok": 32,
+        "reasons": {
+          "pass": 32
+        },
+        "passed": 512,
+        "cases": 512,
+        "eos": 32
+      },
+      "both": 32,
+      "neither": 0
+    },
+    "rewrite": {
+      "n": 32,
+      "late": {
+        "ok": 2,
+        "reasons": {
+          "wrong": 18,
+          "syntax": 9,
+          "AttributeError": 1,
+          "NameError": 1,
+          "TypeError": 1,
+          "pass": 2
+        },
+        "passed": 69,
+        "cases": 512,
+        "eos": 32
+      },
+      "transformer": {
+        "ok": 13,
+        "reasons": {
+          "wrong": 18,
+          "pass": 13,
+          "syntax": 1
+        },
+        "passed": 251,
+        "cases": 512,
+        "eos": 32
+      },
+      "both": 2,
+      "neither": 19
+    },
+    "composition": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "reasons": {
+          "pass": 32
+        },
+        "passed": 512,
+        "cases": 512,
+        "eos": 32
+      },
+      "transformer": {
+        "ok": 30,
+        "reasons": {
+          "pass": 30,
+          "wrong": 2
+        },
+        "passed": 505,
+        "cases": 512,
+        "eos": 32
+      },
+      "both": 30,
+      "neither": 0
+    },
+    "family": {
+      "n": 32,
+      "late": {
+        "ok": 30,
+        "reasons": {
+          "pass": 30,
+          "TypeError": 1,
+          "syntax": 1
+        },
+        "passed": 480,
+        "cases": 512,
+        "eos": 32
+      },
+      "transformer": {
+        "ok": 32,
+        "reasons": {
+          "pass": 32
+        },
+        "passed": 512,
+        "cases": 512,
+        "eos": 32
+      },
+      "both": 30,
+      "neither": 0
+    },
+    "fresh": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "reasons": {
+          "pass": 32
+        },
+        "passed": 512,
+        "cases": 512,
+        "eos": 32
+      },
+      "transformer": {
+        "ok": 32,
+        "reasons": {
+          "pass": 32
+        },
+        "passed": 512,
+        "cases": 512,
+        "eos": 32
+      },
+      "both": 32,
+      "neither": 0
+    },
+    "two": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "reasons": {
+          "pass": 32
+        },
+        "passed": 384,
+        "cases": 384,
+        "eos": 32
+      },
+      "transformer": {
+        "ok": 32,
+        "reasons": {
+          "pass": 32
+        },
+        "passed": 384,
+        "cases": 384,
+        "eos": 32
+      },
+      "both": 32,
+      "neither": 0
+    },
+    "swap": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "reasons": {
+          "pass": 32
+        },
+        "passed": 384,
+        "cases": 384,
+        "eos": 32
+      },
+      "transformer": {
+        "ok": 32,
+        "reasons": {
+          "pass": 32
+        },
+        "passed": 384,
+        "cases": 384,
+        "eos": 32
+      },
+      "both": 32,
+      "neither": 0
+    },
+    "A": {
+      "n": 32,
+      "late": {
+        "ok": 11,
+        "reasons": {
+          "pass": 11,
+          "wrong": 20,
+          "syntax": 1
+        },
+        "passed": 465,
+        "cases": 1024,
+        "eos": 32
+      },
+      "transformer": {
+        "ok": 17,
+        "reasons": {
+          "pass": 17,
+          "wrong": 15
+        },
+        "passed": 613,
+        "cases": 1024,
+        "eos": 32
+      },
+      "both": 8,
+      "neither": 12
+    },
+    "B": {
+      "n": 32,
+      "late": {
+        "ok": 3,
+        "reasons": {
+          "wrong": 28,
+          "pass": 3,
+          "syntax": 1
+        },
+        "passed": 258,
+        "cases": 1024,
+        "eos": 32
+      },
+      "transformer": {
+        "ok": 3,
+        "reasons": {
+          "wrong": 29,
+          "pass": 3
+        },
+        "passed": 277,
+        "cases": 1024,
+        "eos": 32
+      },
+      "both": 3,
+      "neither": 29
+    },
+    "C": {
+      "n": 32,
+      "late": {
+        "ok": 0,
+        "reasons": {
+          "wrong": 16,
+          "IndexError": 2,
+          "NameError": 1,
+          "syntax": 6,
+          "TypeError": 4,
+          "AttributeError": 3
+        },
+        "passed": 121,
+        "cases": 1024,
+        "eos": 32
+      },
+      "transformer": {
+        "ok": 0,
+        "reasons": {
+          "wrong": 15,
+          "syntax": 6,
+          "TypeError": 6,
+          "IndexError": 1,
+          "AttributeError": 2,
+          "NameError": 1,
+          "restricted": 1
+        },
+        "passed": 130,
+        "cases": 1024,
+        "eos": 31
+      },
+      "both": 0,
+      "neither": 32
+    },
+    "controlled": {
+      "n": 204,
+      "late": {
+        "ok": 204,
+        "reasons": {
+          "pass": 204
+        },
+        "passed": 1812,
+        "cases": 1812,
+        "eos": 204
+      },
+      "transformer": {
+        "ok": 202,
+        "reasons": {
+          "pass": 202,
+          "wrong": 2
+        },
+        "passed": 1806,
+        "cases": 1812,
+        "eos": 204
+      },
+      "both": 202,
+      "neither": 0
+    },
+    "mbpp": {
+      "n": 126,
+      "late": {
+        "ok": 22,
+        "reasons": {
+          "TypeError": 21,
+          "wrong": 54,
+          "pass": 22,
+          "syntax": 13,
+          "AttributeError": 8,
+          "UnboundLocalError": 1,
+          "NameError": 4,
+          "IndexError": 2,
+          "ValueError": 1
+        },
+        "passed": 79,
+        "cases": 378,
+        "eos": 125
+      },
+      "transformer": {
+        "ok": 21,
+        "reasons": {
+          "wrong": 63,
+          "TypeError": 18,
+          "pass": 21,
+          "syntax": 13,
+          "NameError": 3,
+          "AttributeError": 3,
+          "ValueError": 2,
+          "IndexError": 2,
+          "restricted": 1
+        },
+        "passed": 81,
+        "cases": 378,
+        "eos": 124
+      },
+      "both": 10,
+      "neither": 93
+    },
+    "reworded": {
+      "n": 204,
+      "late": {
+        "ok": 128,
+        "reasons": {
+          "pass": 128,
+          "wrong": 39,
+          "NameError": 19,
+          "restricted": 2,
+          "AttributeError": 2,
+          "TypeError": 7,
+          "syntax": 7
+        },
+        "passed": 1192,
+        "cases": 1812,
+        "eos": 203
+      },
+      "transformer": {
+        "ok": 139,
+        "reasons": {
+          "pass": 139,
+          "wrong": 51,
+          "TypeError": 6,
+          "syntax": 3,
+          "AttributeError": 5
+        },
+        "passed": 1273,
+        "cases": 1812,
+        "eos": 204
+      },
+      "both": 110,
+      "neither": 47
+    }
+  },
+  "training": {
+    "steps": 26332,
+    "seen": 100001208,
+    "supervised": 49556080,
+    "pair_seconds": 728.3237893530204,
+    "pair_progress_tokens_s": 137303.22895100323,
+    "process_peak_MiB": 797.7734375,
+    "buckets": 19,
+    "fallback": 0,
+    "sha256": {
+      "late.pt": "1164ad155d975c86dae20163ff00f568daaae290404f09abb15178eb6dce6a54",
+      "pair.pt": "cce4f3ed43652fab2f0a87b9e343f8c808420d73d6062bc2ceefbc6822d37035",
+      "snapshot-100001208.pt": "571eca9e8fabad7e6c36c24eed344ee1ea8401d59d7d43a6722ec73cf6fe02ae",
+      "snapshot-10002524.pt": "bb028fe3a73df10672c187887d09032992aed9783b64680f5fb5a2c715f7b751",
+      "snapshot-20000495.pt": "5b63960cfd68312bc7f869f3c82c9b2b27121870b4673b78d972f5600af07cff",
+      "snapshot-30001307.pt": "98e801711031e54f95ccb6baf1d2affc1948ecd700de8fd5a325062054f018f9",
+      "snapshot-40001377.pt": "c0c4030ccc1e6baa3a444e0633ae7584735a3627a47f56e7a3685d7f80434cf3",
+      "snapshot-50003287.pt": "f35c2a62f0a10072b8dcd9f9da22ead9c524f19d7fdac723adb716392ad89d52",
+      "snapshot-60001331.pt": "4dac16af81b6bca76550fba3e96272305c4beb85d4f39ad237737b67ccb8ec3a",
+      "snapshot-70000849.pt": "c4af01caa2705694e3e5039892a91c6339753cf895be110dd6220490b9d2d158",
+      "snapshot-80002216.pt": "a294a2815c0411773ba52432e38124613efd0a668d526231e9e95316a0a65561",
+      "snapshot-90000339.pt": "e6a2b3e8b170a35d6153dce4687ea33f99948b1bf264caa104577356acd846af",
+      "transformer.pt": "1c37a3cf7f9d442aba1a967106727dd4e29c3e053b67da035d03d1947c63782e"
+    }
+  },
+  "speed": {
+    "1": {
+      "late": {
+        "tps": 172.8830757861562,
+        "tps_all": [
+          173.5,
+          172.6,
+          173.1,
+          173.7,
+          172.7,
+          171.2
+        ],
+        "ms_per_step": 5.7842633645843,
+        "cache_KiB": 335.0,
+        "request_s": 9.366706382560558,
+        "ttft": 7.597549999445619,
+        "p50": 106.69908649924764,
+        "p95": 125.82130999908259,
+        "avg_tokens": 17.666666666666668,
+        "eos": 6,
+        "total": 6,
+        "p99": 125.82130999908259,
+        "extra_MiB": 0.6943359375
+      },
+      "transformer": {
+        "tps": 140.81570903008804,
+        "tps_all": [
+          141.2,
+          139.5,
+          141.6,
+          141.0,
+          140.6,
+          140.1
+        ],
+        "ms_per_step": 7.101492239598883,
+        "cache_KiB": 925.0,
+        "request_s": 7.715852927357018,
+        "ttft": 7.537772499745188,
+        "p50": 129.55122950097575,
+        "p95": 148.69062699835922,
+        "avg_tokens": 17.666666666666668,
+        "eos": 6,
+        "total": 6,
+        "p99": 148.69062699835922,
+        "extra_MiB": 1.1005859375
+      }
+    },
+    "8": {
+      "late": {
+        "tps": 1349.12640149236,
+        "tps_all": [
+          1353.6,
+          1321.9,
+          1344.7,
+          1321.6,
+          1354.1,
+          1364.5
+        ],
+        "ms_per_step": 5.929827302092386,
+        "cache_KiB": 335.0,
+        "request_s": 59.69627432287912,
+        "ttft": 8.597387998634076,
+        "p50": 119.6161130001201,
+        "p95": 177.01542400027392,
+        "avg_tokens": 18.645833333333332,
+        "eos": 48,
+        "total": 48,
+        "p99": 177.57459999847924,
+        "extra_MiB": 5.54345703125
+      },
+      "transformer": {
+        "tps": 1086.5538699839035,
+        "tps_all": [
+          1065.7,
+          1078.7,
+          1066.7,
+          1108.1,
+          1094.4,
+          1116.6
+        ],
+        "ms_per_step": 7.363114729192452,
+        "cache_KiB": 925.0,
+        "request_s": 49.47114705597143,
+        "ttft": 8.196003000193741,
+        "p50": 142.67549449959915,
+        "p95": 211.34333299960417,
+        "avg_tokens": 18.645833333333332,
+        "eos": 48,
+        "total": 48,
+        "p99": 211.44717499919352,
+        "extra_MiB": 8.7861328125
+      }
+    },
+    "32": {
+      "late": {
+        "tps": 5316.201136988986,
+        "tps_all": [
+          5352.0,
+          5306.5,
+          5281.5,
+          5325.9,
+          5326.4,
+          5217.4
+        ],
+        "ms_per_step": 6.019355791674267,
+        "cache_KiB": 335.0,
+        "request_s": 175.3033577252687,
+        "ttft": 8.773545499025204,
+        "p50": 120.5839014992307,
+        "p95": 135.82179399963934,
+        "avg_tokens": 18.53125,
+        "eos": 192,
+        "total": 192,
+        "p99": 189.45279699983075,
+        "extra_MiB": 22.8740234375
+      },
+      "transformer": {
+        "tps": 4360.580791062349,
+        "tps_all": [
+          4411.8,
+          4334.9,
+          4382.6,
+          4338.5,
+          4395.0,
+          4187.8
+        ],
+        "ms_per_step": 7.338659864577343,
+        "cache_KiB": 925.0,
+        "request_s": 141.5470833743439,
+        "ttft": 8.325537000018812,
+        "p50": 143.74682850029785,
+        "p95": 170.15358599928732,
+        "avg_tokens": 18.53125,
+        "eos": 192,
+        "total": 192,
+        "p99": 232.75280099915108,
+        "extra_MiB": 36.080078125
+      }
+    },
+    "128": {
+      "late": {
+        "tps": 21390.319911671635,
+        "tps_all": [
+          19902.8,
+          21380.1,
+          21602.9,
+          20703.9,
+          21441.0,
+          21400.5
+        ],
+        "ms_per_step": 5.98401658334069,
+        "cache_KiB": 335.0,
+        "request_s": 634.9762878343336,
+        "ttft": 11.979473499195592,
+        "p50": 127.2950544998821,
+        "p95": 148.10928000042622,
+        "avg_tokens": 18.6015625,
+        "eos": 768,
+        "total": 768,
+        "p99": 197.80180199995812,
+        "extra_MiB": 90.16650390625
+      },
+      "transformer": {
+        "tps": 17616.829843564694,
+        "tps_all": [
+          17594.9,
+          17702.7,
+          17638.8,
+          17638.9,
+          17536.8,
+          16716.7
+        ],
+        "ms_per_step": 7.265790697924027,
+        "cache_KiB": 925.0,
+        "request_s": 529.7817586644107,
+        "ttft": 11.447274499914784,
+        "p50": 149.3247424996298,
+        "p95": 176.35023500042735,
+        "avg_tokens": 18.6015625,
+        "eos": 768,
+        "total": 768,
+        "p99": 236.54032999911578,
+        "extra_MiB": 142.4697265625
+      }
+    }
+  },
+  "lengths": {
+    "128": {
+      "late": {
+        "prefill_ms": 7.745380000415025,
+        "tps": 171.9237153585526,
+        "cache_bytes_per_session": 343040.0,
+        "extra_MiB": 3.20263671875
+      },
+      "transformer": {
+        "prefill_ms": 7.3343130006833235,
+        "tps": 141.54841525033655,
+        "cache_bytes_per_session": 2252800.0,
+        "extra_MiB": 3.9697265625
+      }
+    },
+    "512": {
+      "late": {
+        "prefill_ms": 9.222652500284312,
+        "tps": 172.81421473447352,
+        "cache_bytes_per_session": 343040.0,
+        "extra_MiB": 17.17724609375
+      },
+      "transformer": {
+        "prefill_ms": 7.279065000147966,
+        "tps": 141.1221757533361,
+        "cache_bytes_per_session": 7168000.0,
+        "extra_MiB": 15.87890625
+      }
+    },
+    "1024": {
+      "late": {
+        "prefill_ms": 9.326312499979394,
+        "tps": 171.72444479990935,
+        "cache_bytes_per_session": 343040.0,
+        "extra_MiB": 57.9521484375
+      },
+      "transformer": {
+        "prefill_ms": 7.285113500074658,
+        "tps": 140.1889551626058,
+        "cache_bytes_per_session": 13721600.0,
+        "extra_MiB": 33.9921875
+      }
+    },
+    "2000": {
+      "late": {
+        "prefill_ms": 10.2445845004695,
+        "tps": 177.03765949067775,
+        "cache_bytes_per_session": 343040.0,
+        "extra_MiB": 201.771484375
+      },
+      "transformer": {
+        "prefill_ms": 7.446156499099743,
+        "tps": 144.10010747738022,
+        "cache_bytes_per_session": 26214400.0,
+        "extra_MiB": 62.9453125
+      }
+    }
+  },
+  "traffic": {
+    "late": {
+      "ok": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "correct_per_s": 735.2455229961761
+    },
+    "transformer": {
+      "ok": [
+        126,
+        126,
+        126,
+        126,
+        126,
+        126
+      ],
+      "correct_per_s": 613.3304811025013
+    }
+  }
+}

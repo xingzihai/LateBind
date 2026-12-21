@@ -1,0 +1,226 @@
+{
+  "iid": {
+    "control": {
+      "n": 32,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "late_only": 0,
+      "transformer_only": 0,
+      "neither": 32,
+      "boundary_pairs_exact": {
+        "late": 0,
+        "transformer": 0
+      },
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "candidate": {
+      "n": 32,
+      "late": 26,
+      "transformer": 22,
+      "both": 20,
+      "late_only": 6,
+      "transformer_only": 2,
+      "neither": 4,
+      "boundary_pairs_exact": {
+        "late": 13,
+        "transformer": 11
+      },
+      "paired_delta_ci95": [
+        -0.125,
+        0.375
+      ]
+    }
+  },
+  "rename": {
+    "control": {
+      "n": 32,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "late_only": 0,
+      "transformer_only": 0,
+      "neither": 32,
+      "boundary_pairs_exact": {
+        "late": 0,
+        "transformer": 0
+      },
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "candidate": {
+      "n": 32,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "late_only": 0,
+      "transformer_only": 0,
+      "neither": 32,
+      "boundary_pairs_exact": {
+        "late": 0,
+        "transformer": 0
+      },
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "rewrite": {
+    "control": {
+      "n": 32,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "late_only": 0,
+      "transformer_only": 0,
+      "neither": 32,
+      "boundary_pairs_exact": {
+        "late": 0,
+        "transformer": 0
+      },
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "candidate": {
+      "n": 32,
+      "late": 21,
+      "transformer": 18,
+      "both": 18,
+      "late_only": 3,
+      "transformer_only": 0,
+      "neither": 11,
+      "boundary_pairs_exact": {
+        "late": 10,
+        "transformer": 9
+      },
+      "paired_delta_ci95": [
+        0.0,
+        0.25
+      ]
+    }
+  },
+  "composition": {
+    "control": {
+      "n": 32,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "late_only": 0,
+      "transformer_only": 0,
+      "neither": 32,
+      "boundary_pairs_exact": {
+        "late": 0,
+        "transformer": 0
+      },
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "candidate": {
+      "n": 32,
+      "late": 25,
+      "transformer": 21,
+      "both": 18,
+      "late_only": 7,
+      "transformer_only": 3,
+      "neither": 4,
+      "boundary_pairs_exact": {
+        "late": 11,
+        "transformer": 10
+      },
+      "paired_delta_ci95": [
+        -0.09375,
+        0.375
+      ]
+    }
+  },
+  "family": {
+    "control": {
+      "n": 32,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "late_only": 0,
+      "transformer_only": 0,
+      "neither": 32
+    },
+    "candidate": {
+      "n": 32,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "late_only": 0,
+      "transformer_only": 0,
+      "neither": 32
+    }
+  },
+  "A": {
+    "control": {
+      "n": 32,
+      "late": 0,
+      "transformer": 2,
+      "both": 0,
+      "late_only": 0,
+      "transformer_only": 2,
+      "neither": 30
+    },
+    "candidate": {
+      "n": 32,
+      "late": 9,
+      "transformer": 9,
+      "both": 8,
+      "late_only": 1,
+      "transformer_only": 1,
+      "neither": 22
+    }
+  },
+  "B": {
+    "control": {
+      "n": 32,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "late_only": 0,
+      "transformer_only": 0,
+      "neither": 32
+    },
+    "candidate": {
+      "n": 32,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "late_only": 0,
+      "transformer_only": 0,
+      "neither": 32
+    }
+  },
+  "C": {
+    "control": {
+      "n": 32,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "late_only": 0,
+      "transformer_only": 0,
+      "neither": 32
+    },
+    "candidate": {
+      "n": 32,
+      "late": 0,
+      "transformer": 0,
+      "both": 0,
+      "late_only": 0,
+      "transformer_only": 0,
+      "neither": 32
+    }
+  }
+}

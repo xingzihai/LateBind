@@ -1,0 +1,129 @@
+{
+  "sha256": "fffd18d0f85f5a29f291b18a3da4d2e7fa5837e310852158145314d545627347",
+  "suite": "ad028f92c051565333442590814eea6f7f0d131a69fdf82b49fddcb3621bb6d1",
+  "harness": "04876f903079a0a36f28466823363d6f4896ac7c4346bb0e4f6c33d5a7d553c2",
+  "results": {
+    "extra-condition": {
+      "n": 32,
+      "late": {
+        "ok": 7,
+        "passed": 188,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "wrong": 25,
+          "pass": 7
+        }
+      },
+      "transformer": {
+        "ok": 3,
+        "passed": 127,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "wrong": 29,
+          "pass": 3
+        }
+      },
+      "both_transformer": 1
+    },
+    "extra-result": {
+      "n": 32,
+      "late": {
+        "ok": 7,
+        "passed": 194,
+        "cases": 512,
+        "parsed": 31,
+        "reads_all": 31,
+        "eos": 32,
+        "reasons": {
+          "syntax": 1,
+          "wrong": 22,
+          "pass": 7,
+          "TypeError": 2
+        }
+      },
+      "transformer": {
+        "ok": 3,
+        "passed": 164,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "wrong": 29,
+          "pass": 3
+        }
+      },
+      "both_transformer": 2
+    },
+    "extra-synonym": {
+      "n": 32,
+      "late": {
+        "ok": 0,
+        "passed": 8,
+        "cases": 512,
+        "parsed": 15,
+        "reads_all": 15,
+        "eos": 32,
+        "reasons": {
+          "syntax": 17,
+          "wrong": 10,
+          "TypeError": 2,
+          "AttributeError": 2,
+          "NameError": 1
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 38,
+        "cases": 512,
+        "parsed": 21,
+        "reads_all": 21,
+        "eos": 31,
+        "reasons": {
+          "syntax": 11,
+          "NameError": 4,
+          "TypeError": 3,
+          "wrong": 14
+        }
+      },
+      "both_transformer": 0
+    },
+    "extra-exclude": {
+      "n": 32,
+      "late": {
+        "ok": 0,
+        "passed": 64,
+        "cases": 512,
+        "parsed": 27,
+        "reads_all": 27,
+        "eos": 32,
+        "reasons": {
+          "wrong": 22,
+          "syntax": 5,
+          "NameError": 4,
+          "UnboundLocalError": 1
+        }
+      },
+      "transformer": {
+        "ok": 0,
+        "passed": 80,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "wrong": 30,
+          "NameError": 1,
+          "TypeError": 1
+        }
+      },
+      "both_transformer": 0
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "train_manifest": "b01ea16eb5d0ee602dba6d4d894cbc95acfdc61de8413f630dc37463e9a4ddc8",
+  "suite": {
+    "dev32": "bfb82ca8ffdabf852f83e7ccd948492bb186e456bbed6f4035b893297a919f1f",
+    "reg32": "082481f808292b31fe428c6c16159a30b6789a4d6aef18c30efa64c87059e091",
+    "traffic32": "ecf0359ac79b6747fc9de72c7181499000ed0c3ae0f1e62a9ab353af3ba5236c",
+    "h1": "a0eaf33ddd85e5795ac76acbe81cf059769895d375a254c1976b665cc7e06506",
+    "new33": "43031d4c8fa1353369fc9760e605a44d0768e06295adb75e6f910fa13dcd09da",
+    "legacy32": "b4ea9cab15ac21251d9b66465ba81f223d2ca454c13b51d80a22615c03e37e7d",
+    "h2": "284f1a03b16379a0126a91c82cbf844a7dadf0489d918a11b8119db11fe06099",
+    "extra33": "ad028f92c051565333442590814eea6f7f0d131a69fdf82b49fddcb3621bb6d1",
+    "novel34": "136136e4dd370b7c9536976899553170918b9636e9452ae57e0b8b68c4584ba7"
+  },
+  "validation": {
+    "seeds": [
+      2702,
+      2703,
+      2704
+    ],
+    "tokens_each": 5000000,
+    "gate": "All seeds, all four arms with finite losses, valid counts, verified dev32, new33, extra33 and novel34 grading before long. No seed or model selection from the scores.",
+    "arms": [
+      "late",
+      "transformer",
+      "base",
+      "noloss"
+    ]
+  },
+  "long": {
+    "seed": 2705,
+    "tokens_each": 100000000,
+    "interval": 10000000,
+    "selection": "Use only final weights for planned LateBind and ordinary Transformer, from scratch. H3 once after endpoint."
+  },
+  "train": {
+    "precision": "amp",
+    "batch_tokens": 4096,
+    "peak_lr": 0.00065,
+    "params": 7137920,
+    "accelerator": "deterministic math SDPA, paired CUDA Graphs, shared workspace, FP16 autocast, FP32 master/AdamW, loss scale 128"
+  },
+  "score": "Greedy once, limit 128 tokens. BindCodec identical for both. Raw tokens with prompt-only argument lookup. Frozen isolated V2 harness, exact all cases. EOS separate. No output repair.",
+  "primary": "Four new wordings on the 32 held-out rules, whole-task pass@1 and paired robustness. H3 by family at the final endpoint, raw and decontaminated if there are overlaps.",
+  "secondary": [
+    "dev32",
+    "new33",
+    "extra33",
+    "H1 and H2 regression",
+    "legacy32",
+    "reg32",
+    "traffic32"
+  ],
+  "timing": "6 alternating repetitions with 1/8/32/128 simultaneous requests. 26 prompt plus 48 fixed decode. Natural completion max 72. Additional 128 fresh names, 33 prompt, max 128. Grade timed outputs.",
+  "plan": "Eight parallel predictions from prefix after block two. Tied embedding classifier. Aux CE weight 0.2. Form, first arithmetic operation, first comparison, first three unsigned integer literals, first two distinct arguments read. Soft predicted plan appended to original nine slots. Exact field and tuple scores against reference AST, separate from functional correctness. Base lacks slots for plans, noloss retains slots with zero auxiliary weight.",
+  "h3": "Separately frozen h3.sha256, never access content until 100M. No post-selection. Future overlap audit uses full training corpus.",
+  "data": {
+    "compose": "46daed8ae38a3106df0f460f8217a69f9438d5697540152d58cbbf2b223ffcae",
+    "external34": "5264f4be9cd61aab9701d21f9fe0ad79347ca4b77442b546131d9263721d5637",
+    "opc34": "feab3a5f8ec169eb88ac7852bef6a9be8b3404070f43a2649305ca2383067efa",
+    "ace34": "e4202ba54af2733eb6f449c1114de27db8e3b39f5deab0976e37d7586aae3797"
+  }
+}

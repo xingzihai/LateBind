@@ -1,0 +1,1 @@
+{"step": 3, "seen": 5704, "answers": 2931, "source": "oci", "batch_id": "c7c0c25b50bbd6b79ebc2800d22c47f157764b5cda72d2b9852d94f1c663697a", "lr": 7.8e-05, "nonpad": 1900, "padded": 2016, "late": 6.825325012207031, "transformer": 6.910820007324219, "elapsed_s": 4.125873586002854}

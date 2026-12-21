@@ -1,0 +1,1823 @@
+{
+  "schema": 1,
+  "repository": "https://github.com/xingzihai/LateBind",
+  "branch": "coder-v3.4",
+  "tag": "coder-v3.4-research",
+  "parent_v2": "f5224320bfd6cdacc54037c6b1c5b8d16f2036d2",
+  "hash": "SHA-256",
+  "size_unit": "byte",
+  "total_bytes": 6718995070,
+  "release": [
+    {
+      "name": "LateBind-Coder-V33-inference.zip",
+      "bytes": 53081085,
+      "sha256": "c06454929deefdcae911527a44db7c941194f4fa2f1c712acc00bbf96f0e1dbe",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/LateBind-Coder-V33-inference.zip",
+      "experiments": [
+        "V33"
+      ],
+      "members": [
+        {
+          "path": "runs/v33-100m/data/manifest.json",
+          "bytes": 1675,
+          "sha256": "e3783674e5bf7a686d7b477805e40a4c573d751e40068203d54d0de2287ac3ba"
+        },
+        {
+          "path": "runs/v33-100m/data/vocab.json",
+          "bytes": 27283,
+          "sha256": "8add83bc60dd0005ff014d2ca72d0a7d90620f78618efeef18579fdf92a2388e"
+        },
+        {
+          "path": "runs/v33-100m/long/summary.json",
+          "bytes": 1460,
+          "sha256": "8be874705ec8ad6c67a1a7c911eae920d5a91949dc96c7e27535e04696eb9c35"
+        },
+        {
+          "path": "runs/v33-100m/long/settings.json",
+          "bytes": 1420,
+          "sha256": "02535034fc45216ec7a927f1029279be174b427a4cd56152eb47fa3b2352e4ed"
+        },
+        {
+          "path": "runs/v33-100m/long/late.pt",
+          "bytes": 28564989,
+          "sha256": "f607639a15313f209addfbfdc9f5adcaa19dabd508374958785cd5a2d517fdd1",
+          "experiment": "V33",
+          "model": "late",
+          "version": "3.3",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 100000169
+        },
+        {
+          "path": "runs/v33-100m/long/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "ee647b2c4d9cf9ba297c2bab29d0d44c8d323c0955d514cabd81347a1ffd3dff",
+          "experiment": "V33",
+          "model": "transformer",
+          "version": "3.3",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 100000169
+        },
+        {
+          "path": "LateBind-Coder-V2/train.py",
+          "bytes": 6778,
+          "sha256": "5c451e95d225c6e0bb719c2af88978f813db88dd489f52382fbeaa67580a7067"
+        },
+        {
+          "path": "LateBind-Coder-V2/model.py",
+          "bytes": 6823,
+          "sha256": "7902a83c8399a772ecf8f49689c08b45530165265d331e52a89c7f195cef4d1d"
+        },
+        {
+          "path": "LateBind-Coder-V2/dataset.py",
+          "bytes": 2297,
+          "sha256": "ab663675c228d6b55c65a68992efbb4b8ffb93c718c57f1e7dc8cfb126979ee5"
+        },
+        {
+          "path": "LateBind-Coder-V2/harness.py",
+          "bytes": 4148,
+          "sha256": "04876f903079a0a36f28466823363d6f4896ac7c4346bb0e4f6c33d5a7d553c2"
+        },
+        {
+          "path": "LateBind-Coder-V2/infer.py",
+          "bytes": 3557,
+          "sha256": "1173aa685f96e5dd9276156bd37ae41940ffa722d729b39c1210bcf5ced64df5"
+        },
+        {
+          "path": "LateBind-Coder-V3/generate33.py",
+          "bytes": 1422,
+          "sha256": "e08c941fc312ca89df70a159264472cf44163a49d20fa6f613280222333d9f4c"
+        },
+        {
+          "path": "LateBind-Coder-V3/evaluate33.py",
+          "bytes": 3171,
+          "sha256": "b1a9bf2510ba549f87485c78bbf6b3f52a88cbbf5bd0d391d3569c365c285150"
+        },
+        {
+          "path": "LateBind-Coder-V3/binding32.py",
+          "bytes": 2147,
+          "sha256": "f77cc53351203afe3a1205f527d4e677aa5adfb8306277d760e234dbbe0163b4"
+        },
+        {
+          "path": "LateBind-Coder-V3/audit.py",
+          "bytes": 3015,
+          "sha256": "651a4c4bb357afc2f273f8152c7030665006af85007da1e4b5e5acaa1b960908"
+        },
+        {
+          "path": "LateBind-Coder-V3/pair.py",
+          "bytes": 9598,
+          "sha256": "cb6ed6e7ca62d29570ed0c10d5a838fd98f9b478982caed773d4c7c466a1179f"
+        },
+        {
+          "path": "LateBind-Coder-V3/plan33.py",
+          "bytes": 1793,
+          "sha256": "69e80c9f405f0c7a18ac9bbb1c8b7f4652745e24a7a7f07ec8d7533426587d79"
+        },
+        {
+          "path": "README.txt",
+          "bytes": 414,
+          "sha256": "2fa90cba5c460be50192fbab759fda84db33da72152319cfc6371aaf1b542986"
+        }
+      ]
+    },
+    {
+      "name": "LateBind-Coder-V34-inference.zip",
+      "bytes": 53106672,
+      "sha256": "8f021fde2226652bd78668ee04bcaf2097381473dc02e92bc174c47f6ad3f984",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/LateBind-Coder-V34-inference.zip",
+      "experiments": [
+        "V34"
+      ],
+      "members": [
+        {
+          "path": "runs/v34-100m/data/manifest.json",
+          "bytes": 1590,
+          "sha256": "b01ea16eb5d0ee602dba6d4d894cbc95acfdc61de8413f630dc37463e9a4ddc8"
+        },
+        {
+          "path": "runs/v34-100m/data/vocab.json",
+          "bytes": 27283,
+          "sha256": "8add83bc60dd0005ff014d2ca72d0a7d90620f78618efeef18579fdf92a2388e"
+        },
+        {
+          "path": "runs/v34-100m/long/summary.json",
+          "bytes": 1459,
+          "sha256": "c376e4c788779445f3b5440f179cfb436623be87f14e17caaaedd7f35d0155c1"
+        },
+        {
+          "path": "runs/v34-100m/long/settings.json",
+          "bytes": 1594,
+          "sha256": "43d53ca1e66d38506e7f173d38983610798650ad8ba60894e1b491a24d109f49"
+        },
+        {
+          "path": "runs/v34-100m/long/late.pt",
+          "bytes": 28564989,
+          "sha256": "20b4b0cc8e6e2251d8b8ed27a6da17a514b9988a07b9417c7d536d3b369a9898",
+          "experiment": "V34",
+          "model": "late",
+          "version": "3.4",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 100003536
+        },
+        {
+          "path": "runs/v34-100m/long/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "c29b1fa21c358540b960fd02f37582a4e72268229eb44dd630de911e884c895f",
+          "experiment": "V34",
+          "model": "transformer",
+          "version": "3.4",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 100003536
+        },
+        {
+          "path": "LateBind-Coder-V2/train.py",
+          "bytes": 6778,
+          "sha256": "5c451e95d225c6e0bb719c2af88978f813db88dd489f52382fbeaa67580a7067"
+        },
+        {
+          "path": "LateBind-Coder-V2/model.py",
+          "bytes": 6823,
+          "sha256": "7902a83c8399a772ecf8f49689c08b45530165265d331e52a89c7f195cef4d1d"
+        },
+        {
+          "path": "LateBind-Coder-V2/dataset.py",
+          "bytes": 2297,
+          "sha256": "ab663675c228d6b55c65a68992efbb4b8ffb93c718c57f1e7dc8cfb126979ee5"
+        },
+        {
+          "path": "LateBind-Coder-V2/harness.py",
+          "bytes": 4148,
+          "sha256": "04876f903079a0a36f28466823363d6f4896ac7c4346bb0e4f6c33d5a7d553c2"
+        },
+        {
+          "path": "LateBind-Coder-V2/infer.py",
+          "bytes": 3557,
+          "sha256": "1173aa685f96e5dd9276156bd37ae41940ffa722d729b39c1210bcf5ced64df5"
+        },
+        {
+          "path": "LateBind-Coder-V3/generate34.py",
+          "bytes": 1808,
+          "sha256": "5656ca8ec8891894d920f45edcad9e293de6eeb2dae76687d9009d424bd3c4ce"
+        },
+        {
+          "path": "LateBind-Coder-V3/evaluate34.py",
+          "bytes": 3440,
+          "sha256": "0390787c9bfe63ebc59d4571215b6281572b6a3a0f9c15e7ac75f896132d0971"
+        },
+        {
+          "path": "LateBind-Coder-V3/binding32.py",
+          "bytes": 2147,
+          "sha256": "f77cc53351203afe3a1205f527d4e677aa5adfb8306277d760e234dbbe0163b4"
+        },
+        {
+          "path": "LateBind-Coder-V3/audit.py",
+          "bytes": 3015,
+          "sha256": "651a4c4bb357afc2f273f8152c7030665006af85007da1e4b5e5acaa1b960908"
+        },
+        {
+          "path": "LateBind-Coder-V3/pair.py",
+          "bytes": 9598,
+          "sha256": "cb6ed6e7ca62d29570ed0c10d5a838fd98f9b478982caed773d4c7c466a1179f"
+        },
+        {
+          "path": "LateBind-Coder-V3/plan34.py",
+          "bytes": 2018,
+          "sha256": "1fdadedd63cbbaaf90e63e529831ef6b19154b50e84d6825508e559626c0f9cd"
+        },
+        {
+          "path": "LateBind-Coder-V3/labels34.py",
+          "bytes": 2485,
+          "sha256": "221476bd375ab0d52e1034839fee53ed52478d8a654f43223afdd6faa830a6ad"
+        },
+        {
+          "path": "README.txt",
+          "bytes": 456,
+          "sha256": "f9402efda0509063e48d1a0adc9d749750cf709a1791b76341d14a5a3d98fb87"
+        }
+      ]
+    },
+    {
+      "name": "R0-pilot-weights.zip",
+      "bytes": 159362398,
+      "sha256": "8b014432905ae939b51b82a000b75f973918d270a461f75973f4c37b2acb7701",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/R0-pilot-weights.zip",
+      "experiments": [
+        "P1",
+        "P0",
+        "R0"
+      ],
+      "members": [
+        {
+          "path": "runs/v100-pilot/candidate/late.pt",
+          "bytes": 28564989,
+          "sha256": "599c49fddcd21c7619ebd88452df8a839b157eb27082539e81b303395debdd7e",
+          "experiment": "P1",
+          "model": "late",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 1000000,
+          "checkpoint_tokens": 1000498
+        },
+        {
+          "path": "runs/v100-pilot/candidate/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "c2fb43393a3cf66d4725ac4353714972b3fb0830cdc4586bdbbf1db83d76dbca",
+          "experiment": "P1",
+          "model": "transformer",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 1000000,
+          "checkpoint_tokens": 1000498
+        },
+        {
+          "path": "runs/v100-pilot/control/late.pt",
+          "bytes": 28564989,
+          "sha256": "adc38b98885196d0ad5627565abee23a77210acbe1a43c50ce0fb00ece084471",
+          "experiment": "P0",
+          "model": "late",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 1000000,
+          "checkpoint_tokens": 1000394
+        },
+        {
+          "path": "runs/v100-pilot/control/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "7f9b71e6d957b3e656d8259981e1886f340e4fdf4fde2b5726849d06c0142922",
+          "experiment": "P0",
+          "model": "transformer",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 1000000,
+          "checkpoint_tokens": 1000394
+        },
+        {
+          "path": "runs/v100-r0/stability/full/late.pt",
+          "bytes": 28564989,
+          "sha256": "81fa52799f9566d0ea2b12c0b519b72b2536b3189ad4ee19fe302ccd425098f8",
+          "experiment": "R0",
+          "model": "late",
+          "version": "2",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 1000000,
+          "checkpoint_tokens": 1000394
+        },
+        {
+          "path": "runs/v100-r0/stability/full/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "5a82350ebd40ebd3de618890bece0bf4ec47fc30325f49836c96411ad3b7319a",
+          "experiment": "R0",
+          "model": "transformer",
+          "version": "2",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 1000000,
+          "checkpoint_tokens": 1000394
+        }
+      ]
+    },
+    {
+      "name": "V2-S4000-weights.zip",
+      "bytes": 57182619,
+      "sha256": "8d533548875b03a361fc69cd9f38fb6f6127f1db9e0dd2590f9f3400a95997be",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V2-S4000-weights.zip",
+      "experiments": [
+        "V2"
+      ],
+      "members": [
+        {
+          "path": "late.pt",
+          "bytes": 28565209,
+          "sha256": "82269dd4744c8839ecca4120429eaac6ab5bcefb6501e733b7bec72c7fed80da",
+          "experiment": "V2",
+          "model": "late",
+          "version": "2",
+          "seed": 2702,
+          "training_device": "MTT S4000",
+          "budget_tokens": 50000000,
+          "checkpoint_tokens": 50000613
+        },
+        {
+          "path": "transformer.pt",
+          "bytes": 28565241,
+          "sha256": "01c826b324480521c8bf59c4eb1fb7c7c909addac82cf9c61a5756538cf994c8",
+          "experiment": "V2",
+          "model": "transformer",
+          "version": "2",
+          "seed": 2702,
+          "training_device": "MTT S4000",
+          "budget_tokens": 50000000,
+          "checkpoint_tokens": 50000613
+        },
+        {
+          "path": "infer.py",
+          "bytes": 3596,
+          "sha256": "5e4d41cb99a4f614e28c91e6c4a93097f29cdfa8d7dcf3d1fc58bf76203e6352"
+        },
+        {
+          "path": "model.py",
+          "bytes": 7375,
+          "sha256": "128b0f36674fc10d69877e52541acea0d46caff35306dc1ca22dfb0e26004d94"
+        },
+        {
+          "path": "dataset.py",
+          "bytes": 2297,
+          "sha256": "ab663675c228d6b55c65a68992efbb4b8ffb93c718c57f1e7dc8cfb126979ee5"
+        },
+        {
+          "path": "vocab.json",
+          "bytes": 27283,
+          "sha256": "8add83bc60dd0005ff014d2ca72d0a7d90620f78618efeef18579fdf92a2388e"
+        },
+        {
+          "path": "harness.py",
+          "bytes": 4148,
+          "sha256": "04876f903079a0a36f28466823363d6f4896ac7c4346bb0e4f6c33d5a7d553c2"
+        },
+        {
+          "path": "settings.json",
+          "bytes": 378,
+          "sha256": "ac963ffebc221eb8fb2a42f75293a357a29d4b71fb71f51046d0151a170ac42a"
+        },
+        {
+          "path": "README.md",
+          "bytes": 6208,
+          "sha256": "4a0ea1a99c11733a889fdef1842a5d0a2bdbd162def1128e15963534bfaee85f"
+        }
+      ]
+    },
+    {
+      "name": "V30-V31-span-joint.zip",
+      "bytes": 157862221,
+      "sha256": "149f31926e95af48f0732d9a7c8e1533b340d29aa0db34d859833349a621b41d",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V30-V31-span-joint.zip",
+      "experiments": [
+        "V31"
+      ],
+      "members": [
+        {
+          "path": "runs/formal-s2702-5m/span/pair.pt",
+          "bytes": 171400889,
+          "sha256": "47d14957c442155d92681da1bd79459488e0f0b974fd6b1ff66733170e7cafce",
+          "experiment": "V31",
+          "model": "all arms",
+          "version": "3.1",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001746
+        }
+      ]
+    },
+    {
+      "name": "V30-V31-weights.zip",
+      "bytes": 159599815,
+      "sha256": "2bdfd5450c0dc8eba8012724d36b37ece7abba57bea0f74943f0d373621aec39",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V30-V31-weights.zip",
+      "experiments": [
+        "V30",
+        "C0",
+        "V31"
+      ],
+      "members": [
+        {
+          "path": "runs/formal-s2702-5m/candidate/late.pt",
+          "bytes": 28564989,
+          "sha256": "ae8024ca2fe9f5d7ef112c66624f1fbc727521a2f6cf5c7744a35b4e0bb9d6ae",
+          "experiment": "V30",
+          "model": "late",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001746
+        },
+        {
+          "path": "runs/formal-s2702-5m/candidate/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "47bd00b767d2eab5dc17f2f953701f2dee33a238e575ae4497f183692294357f",
+          "experiment": "V30",
+          "model": "transformer",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001746
+        },
+        {
+          "path": "runs/formal-s2702-5m/control/late.pt",
+          "bytes": 28564989,
+          "sha256": "67c7baf4ef92a73e29ef64f5409e50f3dfac092132215a48fd520dc73d5d7984",
+          "experiment": "C0",
+          "model": "late",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001242
+        },
+        {
+          "path": "runs/formal-s2702-5m/control/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "c7d068d73dbb541d55878b378756605e6952967382826e2a0ebb4d5e099fadd5",
+          "experiment": "C0",
+          "model": "transformer",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001242
+        },
+        {
+          "path": "runs/formal-s2702-5m/span/late.pt",
+          "bytes": 28564989,
+          "sha256": "0f86ed050333d0d5f06325c792a5c3d788abbfb17f9066b2bcccc16212ecac44",
+          "experiment": "V31",
+          "model": "late",
+          "version": "3.1",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001746
+        },
+        {
+          "path": "runs/formal-s2702-5m/span/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "47bd00b767d2eab5dc17f2f953701f2dee33a238e575ae4497f183692294357f",
+          "experiment": "V31",
+          "model": "transformer",
+          "version": "3.1",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001746
+        },
+        {
+          "path": "runs/r1-v1/candidate/vocab.json",
+          "bytes": 27283,
+          "sha256": "8add83bc60dd0005ff014d2ca72d0a7d90620f78618efeef18579fdf92a2388e"
+        }
+      ]
+    },
+    {
+      "name": "V30-candidate-joint.zip",
+      "bytes": 157853409,
+      "sha256": "cf358be0d17cab9264f8eef9f87f973098ce2877ed5988a05405e99b85f89ba7",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V30-candidate-joint.zip",
+      "experiments": [
+        "V30"
+      ],
+      "members": [
+        {
+          "path": "runs/formal-s2702-5m/candidate/pair.pt",
+          "bytes": 171400761,
+          "sha256": "c34bf32fe5351419dd693f9a9e219e989838251d8edc4adff701e4b2dd6f0df4",
+          "experiment": "V30",
+          "model": "all arms",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001746
+        }
+      ]
+    },
+    {
+      "name": "V30-control-joint.zip",
+      "bytes": 157872147,
+      "sha256": "79c930a1876c06376c33150fd16ff259740ce7bbb9866b92b1f5f1c97a0fa31c",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V30-control-joint.zip",
+      "experiments": [
+        "C0"
+      ],
+      "members": [
+        {
+          "path": "runs/formal-s2702-5m/control/pair.pt",
+          "bytes": 171400761,
+          "sha256": "afbae1378f872fce1fe9107be625bbe67a7adf4f068fad53c98282d0cdeefd93",
+          "experiment": "C0",
+          "model": "all arms",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001242
+        }
+      ]
+    },
+    {
+      "name": "V32-joint.zip",
+      "bytes": 157960854,
+      "sha256": "77bce90e133ee4598e26e5ec4be10d9b7fa8fca187805ecfd5beee494f58e685",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V32-joint.zip",
+      "experiments": [
+        "V32"
+      ],
+      "members": [
+        {
+          "path": "runs/v32-100m/long/pair.pt",
+          "bytes": 171400889,
+          "sha256": "cce4f3ed43652fab2f0a87b9e343f8c808420d73d6062bc2ceefbc6822d37035",
+          "experiment": "V32",
+          "model": "all arms",
+          "version": "3.2",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 100001208
+        }
+      ]
+    },
+    {
+      "name": "V32-seed-2702-joint.zip",
+      "bytes": 157787713,
+      "sha256": "7e915d1cb47c0694c8ff16b291a5b0552de302883e5a8562b0e009d4edfe3452",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V32-seed-2702-joint.zip",
+      "experiments": [
+        "V32-2702"
+      ],
+      "members": [
+        {
+          "path": "runs/v32-100m/seed-2702/pair.pt",
+          "bytes": 171400889,
+          "sha256": "dce7ad8c8c4169ebbdbe94499b4c02464784ac6b773d992c04f18b66ac9cb432",
+          "experiment": "V32-2702",
+          "model": "all arms",
+          "version": "3.2",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5002783
+        }
+      ]
+    },
+    {
+      "name": "V32-seed-2703-joint.zip",
+      "bytes": 157776693,
+      "sha256": "fcc9652434432cbfd5085ab1814fb0ccfeedc5a6ced9f31511a54b64eb606713",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V32-seed-2703-joint.zip",
+      "experiments": [
+        "V32-2703"
+      ],
+      "members": [
+        {
+          "path": "runs/v32-100m/seed-2703/pair.pt",
+          "bytes": 171400889,
+          "sha256": "0ffbc9e3b0bdd07c8b4a1cf94cce657e8cde2f32097404aae9d072cbb8241d74",
+          "experiment": "V32-2703",
+          "model": "all arms",
+          "version": "3.2",
+          "seed": 2703,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000677
+        }
+      ]
+    },
+    {
+      "name": "V32-seed-2704-joint.zip",
+      "bytes": 157791883,
+      "sha256": "2abc2dc90f76406550f3ff70881a9fe1f73a66c4b2fcf969c1389f5b46aeb0d7",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V32-seed-2704-joint.zip",
+      "experiments": [
+        "V32-2704"
+      ],
+      "members": [
+        {
+          "path": "runs/v32-100m/seed-2704/pair.pt",
+          "bytes": 171400889,
+          "sha256": "b2e259443040486af2dab7136d69d1dad6adda0acc64de0b09a5432af2dc63ed",
+          "experiment": "V32-2704",
+          "model": "all arms",
+          "version": "3.2",
+          "seed": 2704,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000712
+        }
+      ]
+    },
+    {
+      "name": "V32-seeds.zip",
+      "bytes": 159454026,
+      "sha256": "d419acebd582a239fe1568878c6ed2e9c8268fbb5742cab3af0b897806b2af7f",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V32-seeds.zip",
+      "experiments": [
+        "V32-2702",
+        "V32-2703",
+        "V32-2704"
+      ],
+      "members": [
+        {
+          "path": "runs/v32-100m/seed-2702/late.pt",
+          "bytes": 28564989,
+          "sha256": "408b55e4249b094f59c59f1543fa3baffddb7703a0f5a73e2fc840e28c73c89f",
+          "experiment": "V32-2702",
+          "model": "late",
+          "version": "3.2",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5002783
+        },
+        {
+          "path": "runs/v32-100m/seed-2702/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "e9a287620414a438903d111f8b20561c75404384f6ccf56c6c98c45464b5c487",
+          "experiment": "V32-2702",
+          "model": "transformer",
+          "version": "3.2",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5002783
+        },
+        {
+          "path": "runs/v32-100m/seed-2703/late.pt",
+          "bytes": 28564989,
+          "sha256": "9d0031f1691cbe446e569738bc26e16771f3552f8de4b82f4fe3f86f83463145",
+          "experiment": "V32-2703",
+          "model": "late",
+          "version": "3.2",
+          "seed": 2703,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000677
+        },
+        {
+          "path": "runs/v32-100m/seed-2703/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "a15e4576f73ecaf9491de54a18edee135c618bf012808226614fcc9d1fa0ecfc",
+          "experiment": "V32-2703",
+          "model": "transformer",
+          "version": "3.2",
+          "seed": 2703,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000677
+        },
+        {
+          "path": "runs/v32-100m/seed-2704/late.pt",
+          "bytes": 28564989,
+          "sha256": "79d25507a3746dbae320fd51e3a93c6f7a88b5a5aabbcf0e83644d3abf0f6112",
+          "experiment": "V32-2704",
+          "model": "late",
+          "version": "3.2",
+          "seed": 2704,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000712
+        },
+        {
+          "path": "runs/v32-100m/seed-2704/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "9836af2642553ff38941da8681f439be8ee9867b335a1bbf5255cff9da0280f7",
+          "experiment": "V32-2704",
+          "model": "transformer",
+          "version": "3.2",
+          "seed": 2704,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000712
+        }
+      ]
+    },
+    {
+      "name": "V32-trajectory.zip",
+      "bytes": 477806759,
+      "sha256": "4f43bc4927adb464edd515847db5b1b4dba6fcb2e395dfc868cf7f26c5171745",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V32-trajectory.zip",
+      "experiments": [
+        "V32"
+      ],
+      "members": [
+        {
+          "path": "runs/v32-100m/long/snapshot-10002524.pt",
+          "bytes": 57135694,
+          "sha256": "bb028fe3a73df10672c187887d09032992aed9783b64680f5fb5a2c715f7b751",
+          "experiment": "V32",
+          "model": "all arms",
+          "version": "3.2",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 10002524
+        },
+        {
+          "path": "runs/v32-100m/long/snapshot-20000495.pt",
+          "bytes": 57135694,
+          "sha256": "5b63960cfd68312bc7f869f3c82c9b2b27121870b4673b78d972f5600af07cff",
+          "experiment": "V32",
+          "model": "all arms",
+          "version": "3.2",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 20000495
+        },
+        {
+          "path": "runs/v32-100m/long/snapshot-30001307.pt",
+          "bytes": 57135694,
+          "sha256": "98e801711031e54f95ccb6baf1d2affc1948ecd700de8fd5a325062054f018f9",
+          "experiment": "V32",
+          "model": "all arms",
+          "version": "3.2",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 30001307
+        },
+        {
+          "path": "runs/v32-100m/long/snapshot-40001377.pt",
+          "bytes": 57135694,
+          "sha256": "c0c4030ccc1e6baa3a444e0633ae7584735a3627a47f56e7a3685d7f80434cf3",
+          "experiment": "V32",
+          "model": "all arms",
+          "version": "3.2",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 40001377
+        },
+        {
+          "path": "runs/v32-100m/long/snapshot-50003287.pt",
+          "bytes": 57135694,
+          "sha256": "f35c2a62f0a10072b8dcd9f9da22ead9c524f19d7fdac723adb716392ad89d52",
+          "experiment": "V32",
+          "model": "all arms",
+          "version": "3.2",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 50003287
+        },
+        {
+          "path": "runs/v32-100m/long/snapshot-60001331.pt",
+          "bytes": 57135694,
+          "sha256": "4dac16af81b6bca76550fba3e96272305c4beb85d4f39ad237737b67ccb8ec3a",
+          "experiment": "V32",
+          "model": "all arms",
+          "version": "3.2",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 60001331
+        },
+        {
+          "path": "runs/v32-100m/long/snapshot-70000849.pt",
+          "bytes": 57135694,
+          "sha256": "c4af01caa2705694e3e5039892a91c6339753cf895be110dd6220490b9d2d158",
+          "experiment": "V32",
+          "model": "all arms",
+          "version": "3.2",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 70000849
+        },
+        {
+          "path": "runs/v32-100m/long/snapshot-80002216.pt",
+          "bytes": 57135694,
+          "sha256": "a294a2815c0411773ba52432e38124613efd0a668d526231e9e95316a0a65561",
+          "experiment": "V32",
+          "model": "all arms",
+          "version": "3.2",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 80002216
+        },
+        {
+          "path": "runs/v32-100m/long/snapshot-90000339.pt",
+          "bytes": 57135694,
+          "sha256": "e6a2b3e8b170a35d6153dce4687ea33f99948b1bf264caa104577356acd846af",
+          "experiment": "V32",
+          "model": "all arms",
+          "version": "3.2",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 90000339
+        }
+      ]
+    },
+    {
+      "name": "V32-weights.zip",
+      "bytes": 53086853,
+      "sha256": "afaa184fdd9bf815d5c1ccbea912a77671902c9eb1d87524b1227844c507fc2b",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V32-weights.zip",
+      "experiments": [
+        "V32"
+      ],
+      "members": [
+        {
+          "path": "runs/v32-100m/data/vocab.json",
+          "bytes": 27283,
+          "sha256": "8add83bc60dd0005ff014d2ca72d0a7d90620f78618efeef18579fdf92a2388e"
+        },
+        {
+          "path": "runs/v32-100m/long/late.pt",
+          "bytes": 28564989,
+          "sha256": "1164ad155d975c86dae20163ff00f568daaae290404f09abb15178eb6dce6a54",
+          "experiment": "V32",
+          "model": "late",
+          "version": "3.2",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 100001208
+        },
+        {
+          "path": "runs/v32-100m/long/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "1c37a3cf7f9d442aba1a967106727dd4e29c3e053b67da035d03d1947c63782e",
+          "experiment": "V32",
+          "model": "transformer",
+          "version": "3.2",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 100001208
+        }
+      ]
+    },
+    {
+      "name": "V33-joint.zip",
+      "bytes": 157920620,
+      "sha256": "2fd883c25dc0cc6c3dfa05763a17376743768d067feb099e41747a4c146ea328",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V33-joint.zip",
+      "experiments": [
+        "V33"
+      ],
+      "members": [
+        {
+          "path": "runs/v33-100m/long/pair.pt",
+          "bytes": 171401081,
+          "sha256": "e9ad223305a8c847e18e6732260d9e0c914fd2731ea2165cb8b228f3edd591b0",
+          "experiment": "V33",
+          "model": "all arms",
+          "version": "3.3",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 100000169
+        }
+      ]
+    },
+    {
+      "name": "V33-seed-2702-joint.zip",
+      "bytes": 236785822,
+      "sha256": "2c0e5df3a9b09a320715992e53619182974aaff7be0b9a8343217f8e98189573",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V33-seed-2702-joint.zip",
+      "experiments": [
+        "V33-2702"
+      ],
+      "members": [
+        {
+          "path": "runs/v33-100m/seed-2702/pair.pt",
+          "bytes": 257102113,
+          "sha256": "dbacd820babb3b8f02b2b208be050fb3e5c8e1a0a688127be39a7feda512ef3c",
+          "experiment": "V33-2702",
+          "model": "all arms",
+          "version": "3.3",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000996
+        }
+      ]
+    },
+    {
+      "name": "V33-seed-2703-joint.zip",
+      "bytes": 236804276,
+      "sha256": "aba632ea212b71441a7186c2c3dd5e23c9ff97c8f079b63d996ad0661c6e8c63",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V33-seed-2703-joint.zip",
+      "experiments": [
+        "V33-2703"
+      ],
+      "members": [
+        {
+          "path": "runs/v33-100m/seed-2703/pair.pt",
+          "bytes": 257102113,
+          "sha256": "d2986e21cab5720beaf0c2cc7115bc62a253fa639c4a6d7c7eaf6dc7731d4540",
+          "experiment": "V33-2703",
+          "model": "all arms",
+          "version": "3.3",
+          "seed": 2703,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001789
+        }
+      ]
+    },
+    {
+      "name": "V33-seed-2704-joint.zip",
+      "bytes": 236781045,
+      "sha256": "99bbb2c205235fabacd837a51139ee37316600d63a4e907071431d3ac9c02347",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V33-seed-2704-joint.zip",
+      "experiments": [
+        "V33-2704"
+      ],
+      "members": [
+        {
+          "path": "runs/v33-100m/seed-2704/pair.pt",
+          "bytes": 257102113,
+          "sha256": "12e8f378ea3b128a2b1b956d697ae7fae6b85f8673e449e360fd3cf71b64adb3",
+          "experiment": "V33-2704",
+          "model": "all arms",
+          "version": "3.3",
+          "seed": 2704,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000141
+        }
+      ]
+    },
+    {
+      "name": "V33-seeds.zip",
+      "bytes": 239201026,
+      "sha256": "c3914688a37e02ebdd7e8d8bdf217a02ecc0b029953bc8aa9ada137b8ffad460",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V33-seeds.zip",
+      "experiments": [
+        "V33-2702",
+        "V33-2703",
+        "V33-2704"
+      ],
+      "members": [
+        {
+          "path": "runs/v33-100m/seed-2702/base.pt",
+          "bytes": 28564989,
+          "sha256": "55b6b0618d7e8da5fd9e018eb33fa28c2677bb08d256bda9fa1b762409510f1b",
+          "experiment": "V33-2702",
+          "model": "base",
+          "version": "3.3",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000996
+        },
+        {
+          "path": "runs/v33-100m/seed-2702/late.pt",
+          "bytes": 28564989,
+          "sha256": "ba21551e168f2a6ec6f207fb7f170cf8dc4c58b7312945dda8be3ff5b67a3439",
+          "experiment": "V33-2702",
+          "model": "late",
+          "version": "3.3",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000996
+        },
+        {
+          "path": "runs/v33-100m/seed-2702/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "75f641508fdfd00070735e4cd9c71083b540eba395a3b22e4a0400068890f853",
+          "experiment": "V33-2702",
+          "model": "transformer",
+          "version": "3.3",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000996
+        },
+        {
+          "path": "runs/v33-100m/seed-2703/base.pt",
+          "bytes": 28564989,
+          "sha256": "d4e5f493946cb6a809949f3f675556dcb56438a4e4753acf0f38afa18abf5346",
+          "experiment": "V33-2703",
+          "model": "base",
+          "version": "3.3",
+          "seed": 2703,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001789
+        },
+        {
+          "path": "runs/v33-100m/seed-2703/late.pt",
+          "bytes": 28564989,
+          "sha256": "272654637edfb5c6398a4c06bce54ea053f0edfec6aee0e86c92de69af80e553",
+          "experiment": "V33-2703",
+          "model": "late",
+          "version": "3.3",
+          "seed": 2703,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001789
+        },
+        {
+          "path": "runs/v33-100m/seed-2703/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "cb47214da5642b7d8c3b4359ca8c060f2803cb8d5d4dfed8a63b48adab1e011b",
+          "experiment": "V33-2703",
+          "model": "transformer",
+          "version": "3.3",
+          "seed": 2703,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001789
+        },
+        {
+          "path": "runs/v33-100m/seed-2704/base.pt",
+          "bytes": 28564989,
+          "sha256": "8b2c67ad9c2692fcf99652e0e3d518306f0f659035719ce5416ed7c3e8495922",
+          "experiment": "V33-2704",
+          "model": "base",
+          "version": "3.3",
+          "seed": 2704,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000141
+        },
+        {
+          "path": "runs/v33-100m/seed-2704/late.pt",
+          "bytes": 28564989,
+          "sha256": "82e9efa41cf72bfdbe3579ddf470c983e05865bdce6bd9e5d3d18444bdff71fd",
+          "experiment": "V33-2704",
+          "model": "late",
+          "version": "3.3",
+          "seed": 2704,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000141
+        },
+        {
+          "path": "runs/v33-100m/seed-2704/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "d70a6b700e07143391f5354bd606e25a6fc236b85427fdf190f910e04e826129",
+          "experiment": "V33-2704",
+          "model": "transformer",
+          "version": "3.3",
+          "seed": 2704,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000141
+        }
+      ]
+    },
+    {
+      "name": "V33-trajectory.zip",
+      "bytes": 477838512,
+      "sha256": "a991a85cad8de9c7933a639b1a2c09bced3451232d2256a0d07bb5c119e3c730",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V33-trajectory.zip",
+      "experiments": [
+        "V33"
+      ],
+      "members": [
+        {
+          "path": "runs/v33-100m/long/snapshot-10002246.pt",
+          "bytes": 57135694,
+          "sha256": "e458b909e2d206433bec25eb9d0144b1553b69196ef7b5f69e898432d7a23bbf",
+          "experiment": "V33",
+          "model": "all arms",
+          "version": "3.3",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 10002246
+        },
+        {
+          "path": "runs/v33-100m/long/snapshot-20003197.pt",
+          "bytes": 57135694,
+          "sha256": "39ecee6807bb4843a2132d1655512cbf8ef2e577b869bc11fbc6376f8ff27882",
+          "experiment": "V33",
+          "model": "all arms",
+          "version": "3.3",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 20003197
+        },
+        {
+          "path": "runs/v33-100m/long/snapshot-30001917.pt",
+          "bytes": 57135694,
+          "sha256": "8fa7c33a52eda9a0b9c518b3a8a85a447e615b4f37f03a4966445d244e18271a",
+          "experiment": "V33",
+          "model": "all arms",
+          "version": "3.3",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 30001917
+        },
+        {
+          "path": "runs/v33-100m/long/snapshot-40000032.pt",
+          "bytes": 57135694,
+          "sha256": "86305f6f4288db6a3d553963e7d34d29480511c537e0b05a0a5f971a960797e9",
+          "experiment": "V33",
+          "model": "all arms",
+          "version": "3.3",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 40000032
+        },
+        {
+          "path": "runs/v33-100m/long/snapshot-50002639.pt",
+          "bytes": 57135694,
+          "sha256": "3402d846d99ba5b9876c6e082c64e4af9abf1c6f0b53f2b4ae8fa3413ecab6ba",
+          "experiment": "V33",
+          "model": "all arms",
+          "version": "3.3",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 50002639
+        },
+        {
+          "path": "runs/v33-100m/long/snapshot-60001737.pt",
+          "bytes": 57135694,
+          "sha256": "f856c12c667abb5193d9336b4703570d4017449b70c0b03a96da1b324fcd7f02",
+          "experiment": "V33",
+          "model": "all arms",
+          "version": "3.3",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 60001737
+        },
+        {
+          "path": "runs/v33-100m/long/snapshot-70000583.pt",
+          "bytes": 57135694,
+          "sha256": "64d72c9060681e8b0f782f449b4dbe9a2dd30e3d341f1f58a816ce13a877da62",
+          "experiment": "V33",
+          "model": "all arms",
+          "version": "3.3",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 70000583
+        },
+        {
+          "path": "runs/v33-100m/long/snapshot-80003443.pt",
+          "bytes": 57135694,
+          "sha256": "4aea3458f0e2a1c5f1d546157e707432c9e3a55f3facb126a7e59e3904b303ac",
+          "experiment": "V33",
+          "model": "all arms",
+          "version": "3.3",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 80003443
+        },
+        {
+          "path": "runs/v33-100m/long/snapshot-90002502.pt",
+          "bytes": 57135694,
+          "sha256": "900461b95cdb6ee8f968a844c6bc6dc5d3ef26df5426ecf3f06c138baf86a2b8",
+          "experiment": "V33",
+          "model": "all arms",
+          "version": "3.3",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 90002502
+        }
+      ]
+    },
+    {
+      "name": "V34-joint.zip",
+      "bytes": 157945992,
+      "sha256": "cd62bbbf1e946cdec43880725248c137523d90e9215d1bdd810ba43bc4bf1aba",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V34-joint.zip",
+      "experiments": [
+        "V34"
+      ],
+      "members": [
+        {
+          "path": "runs/v34-100m/long/pair.pt",
+          "bytes": 171401273,
+          "sha256": "61a828d6052234d9eebcee21fbc58b70059fef3111cfcfe3cc44f0b23d8e0781",
+          "experiment": "V34",
+          "model": "all arms",
+          "version": "3.4",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 100003536
+        }
+      ]
+    },
+    {
+      "name": "V34-seed-2702-joint.zip",
+      "bytes": 315867961,
+      "sha256": "d75837d17d9981ea3e3ea6c85d0d8c4bb3e79cc7f3f9341f307f54d9a413a3a8",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V34-seed-2702-joint.zip",
+      "experiments": [
+        "V34-2702"
+      ],
+      "members": [
+        {
+          "path": "runs/v34-100m/seed-2702/pair.pt",
+          "bytes": 342803401,
+          "sha256": "4e48ff769816d315371b0e64a0dde95fccc8aec07463234e13c03f873e4d796c",
+          "experiment": "V34-2702",
+          "model": "all arms",
+          "version": "3.4",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001002
+        }
+      ]
+    },
+    {
+      "name": "V34-seed-2703-joint.zip",
+      "bytes": 315842933,
+      "sha256": "58b9e86212fc4b89baaab725c4339946b673c35fa0d2e1b4b854c83325a5d0c4",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V34-seed-2703-joint.zip",
+      "experiments": [
+        "V34-2703"
+      ],
+      "members": [
+        {
+          "path": "runs/v34-100m/seed-2703/pair.pt",
+          "bytes": 342803401,
+          "sha256": "d3504afb4690da9fbf2d21d4c24f877d836c0233234d05798c3d2f37af3b251d",
+          "experiment": "V34-2703",
+          "model": "all arms",
+          "version": "3.4",
+          "seed": 2703,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5002921
+        }
+      ]
+    },
+    {
+      "name": "V34-seed-2704-joint.zip",
+      "bytes": 315808592,
+      "sha256": "d39011ec17ab7de32696e1056ef9c33e7faddf3ea9c29c1229b37623bfa3fe6f",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V34-seed-2704-joint.zip",
+      "experiments": [
+        "V34-2704"
+      ],
+      "members": [
+        {
+          "path": "runs/v34-100m/seed-2704/pair.pt",
+          "bytes": 342803401,
+          "sha256": "83c7f3dc2663a1e18ee3049ba59df17140c605493eec4fb43e8297f168b991d7",
+          "experiment": "V34-2704",
+          "model": "all arms",
+          "version": "3.4",
+          "seed": 2704,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000310
+        }
+      ]
+    },
+    {
+      "name": "V34-seeds.zip",
+      "bytes": 318938345,
+      "sha256": "a05cd8fdca1245e394d2bb92a3f991efa72972fdfa2c52b3462eaab3f26af1e7",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V34-seeds.zip",
+      "experiments": [
+        "V34-2702",
+        "V34-2703",
+        "V34-2704"
+      ],
+      "members": [
+        {
+          "path": "runs/v34-100m/seed-2702/base.pt",
+          "bytes": 28564989,
+          "sha256": "329833e32e86820bf79acc94f831eb5739a7bdc9a1e59f3ab79360c604ee9301",
+          "experiment": "V34-2702",
+          "model": "base",
+          "version": "3.4",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001002
+        },
+        {
+          "path": "runs/v34-100m/seed-2702/late.pt",
+          "bytes": 28564989,
+          "sha256": "9d78b77467401604cd2cb1b811e2a097a601ec22ec71925958f6175a3fa284e9",
+          "experiment": "V34-2702",
+          "model": "late",
+          "version": "3.4",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001002
+        },
+        {
+          "path": "runs/v34-100m/seed-2702/noloss.pt",
+          "bytes": 28565093,
+          "sha256": "669d35cb181d524349652decb13e6055ec5420ae5a869ac6a9f3acbd80a54992",
+          "experiment": "V34-2702",
+          "model": "noloss",
+          "version": "3.4",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001002
+        },
+        {
+          "path": "runs/v34-100m/seed-2702/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "59583597a907c9fee92b61bdcef6d4d4668fcf311239d1435dfeeb0060fcf54e",
+          "experiment": "V34-2702",
+          "model": "transformer",
+          "version": "3.4",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5001002
+        },
+        {
+          "path": "runs/v34-100m/seed-2703/base.pt",
+          "bytes": 28564989,
+          "sha256": "93bafc11b3de441277bdc9212585b4c6566cc1f584a17b0b2c31ea8a768ba6d0",
+          "experiment": "V34-2703",
+          "model": "base",
+          "version": "3.4",
+          "seed": 2703,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5002921
+        },
+        {
+          "path": "runs/v34-100m/seed-2703/late.pt",
+          "bytes": 28564989,
+          "sha256": "9518676dbab5cac4efc4355ffd7c320d459a78eebf589caf85d7b4beaca8fd78",
+          "experiment": "V34-2703",
+          "model": "late",
+          "version": "3.4",
+          "seed": 2703,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5002921
+        },
+        {
+          "path": "runs/v34-100m/seed-2703/noloss.pt",
+          "bytes": 28565093,
+          "sha256": "29f2f2c2aa2551705db5f181cc9af334604f23139eecf55b6c514365a7389ce7",
+          "experiment": "V34-2703",
+          "model": "noloss",
+          "version": "3.4",
+          "seed": 2703,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5002921
+        },
+        {
+          "path": "runs/v34-100m/seed-2703/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "540fc3d5a0d564b1ba746a16fe53ed217bacc9e41a60b08188b1f94d3035a427",
+          "experiment": "V34-2703",
+          "model": "transformer",
+          "version": "3.4",
+          "seed": 2703,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5002921
+        },
+        {
+          "path": "runs/v34-100m/seed-2704/base.pt",
+          "bytes": 28564989,
+          "sha256": "209211f167da662dc244fbbd18c40daeaa13f20cbfc441d6cdab00d57607d5ef",
+          "experiment": "V34-2704",
+          "model": "base",
+          "version": "3.4",
+          "seed": 2704,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000310
+        },
+        {
+          "path": "runs/v34-100m/seed-2704/late.pt",
+          "bytes": 28564989,
+          "sha256": "3ce0216a757b33aa49fb80d2a2fc6bda6a50e5a5c23304b7d6f0819afe08e518",
+          "experiment": "V34-2704",
+          "model": "late",
+          "version": "3.4",
+          "seed": 2704,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000310
+        },
+        {
+          "path": "runs/v34-100m/seed-2704/noloss.pt",
+          "bytes": 28565093,
+          "sha256": "cd5c7fe4eba59f141c4437d5acec560e546d4897090e5cccc5a35326a3360bf8",
+          "experiment": "V34-2704",
+          "model": "noloss",
+          "version": "3.4",
+          "seed": 2704,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000310
+        },
+        {
+          "path": "runs/v34-100m/seed-2704/transformer.pt",
+          "bytes": 28567334,
+          "sha256": "ceee1bc895ac07731557b6b5a434a6d35cef93e3eb11a4a37703fea0e474d789",
+          "experiment": "V34-2704",
+          "model": "transformer",
+          "version": "3.4",
+          "seed": 2704,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 5000310
+        }
+      ]
+    },
+    {
+      "name": "V34-trajectory.zip",
+      "bytes": 477897121,
+      "sha256": "96e03c9776d82e8a0de8314a49db1c921bd22ecda680b41677b672a58715c41f",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/V34-trajectory.zip",
+      "experiments": [
+        "V34"
+      ],
+      "members": [
+        {
+          "path": "runs/v34-100m/long/snapshot-10002984.pt",
+          "bytes": 57135694,
+          "sha256": "fe0a268240dfc887c60e5ba4052ec432e0eba22bf3862020f15120f66cb591fa",
+          "experiment": "V34",
+          "model": "all arms",
+          "version": "3.4",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 10002984
+        },
+        {
+          "path": "runs/v34-100m/long/snapshot-20001893.pt",
+          "bytes": 57135694,
+          "sha256": "54d8057f489c4ad0fed14c3b7edadca08a61146bd3b72c329d78e393670bd55d",
+          "experiment": "V34",
+          "model": "all arms",
+          "version": "3.4",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 20001893
+        },
+        {
+          "path": "runs/v34-100m/long/snapshot-30000931.pt",
+          "bytes": 57135694,
+          "sha256": "a45657956787ff1119c0355411d71af779fdd5b2d4cefa40672968b5703b5296",
+          "experiment": "V34",
+          "model": "all arms",
+          "version": "3.4",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 30000931
+        },
+        {
+          "path": "runs/v34-100m/long/snapshot-40003033.pt",
+          "bytes": 57135694,
+          "sha256": "d5c1d8463bd93539c6be2e27f78196c90962a6b3380d260786794c2304ce9441",
+          "experiment": "V34",
+          "model": "all arms",
+          "version": "3.4",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 40003033
+        },
+        {
+          "path": "runs/v34-100m/long/snapshot-50001872.pt",
+          "bytes": 57135694,
+          "sha256": "1f6131174fda95f5c8e8c68079332c36178ad0c5ed3b16f8e4ee80d6febe9d95",
+          "experiment": "V34",
+          "model": "all arms",
+          "version": "3.4",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 50001872
+        },
+        {
+          "path": "runs/v34-100m/long/snapshot-60002990.pt",
+          "bytes": 57135694,
+          "sha256": "1f3c53a885849ac93826bea0fbd7b9e60c5fc7b0b55a97d3661eb2de13aae71e",
+          "experiment": "V34",
+          "model": "all arms",
+          "version": "3.4",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 60002990
+        },
+        {
+          "path": "runs/v34-100m/long/snapshot-70000077.pt",
+          "bytes": 57135694,
+          "sha256": "7248f232ccaf4c2357640eb3a5e49c9363c17e0229b2a74821e0cd6ba911790b",
+          "experiment": "V34",
+          "model": "all arms",
+          "version": "3.4",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 70000077
+        },
+        {
+          "path": "runs/v34-100m/long/snapshot-80003581.pt",
+          "bytes": 57135694,
+          "sha256": "44261222dd129bbe0fa37573c1adb4201afe161744146f12e7369906df72e990",
+          "experiment": "V34",
+          "model": "all arms",
+          "version": "3.4",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 80003581
+        },
+        {
+          "path": "runs/v34-100m/long/snapshot-90000446.pt",
+          "bytes": 57135694,
+          "sha256": "8ac5bca30a014cd01455af2ce176e960ed3e272768ea527334189b89daffec72",
+          "experiment": "V34",
+          "model": "all arms",
+          "version": "3.4",
+          "seed": 2705,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 100000000,
+          "checkpoint_tokens": 90000446
+        }
+      ]
+    },
+    {
+      "name": "formal-candidate-trajectory.zip",
+      "bytes": 212702854,
+      "sha256": "5eec593f3e1759f2a58fc3ac5519cb4f5426780ccbef43f8d8d12dfb1f63ffe7",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/formal-candidate-trajectory.zip",
+      "experiments": [
+        "V30"
+      ],
+      "members": [
+        {
+          "path": "runs/formal-s2702-5m/candidate/snapshot-1000498.pt",
+          "bytes": 57135535,
+          "sha256": "48fb2e3bd6601833abdd9d9457d4d9a242031238cf0fdc94c52506838928a314",
+          "experiment": "V30",
+          "model": "all arms",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 1000498
+        },
+        {
+          "path": "runs/formal-s2702-5m/candidate/snapshot-2000568.pt",
+          "bytes": 57135535,
+          "sha256": "4f91921c4fa395f0ce46417c284486ee34cf3d3338768c8fc84efa7b178c9333",
+          "experiment": "V30",
+          "model": "all arms",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 2000568
+        },
+        {
+          "path": "runs/formal-s2702-5m/candidate/snapshot-3000822.pt",
+          "bytes": 57135535,
+          "sha256": "b26c294e80dfae609db7676cc79f2042644d0152787495e0a0001a87097e3929",
+          "experiment": "V30",
+          "model": "all arms",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 3000822
+        },
+        {
+          "path": "runs/formal-s2702-5m/candidate/snapshot-4001060.pt",
+          "bytes": 57135535,
+          "sha256": "8859ee886f679b9942ca57b565ff78aaafd7bab4f68f4a72049b00288fd38d30",
+          "experiment": "V30",
+          "model": "all arms",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 4001060
+        }
+      ]
+    },
+    {
+      "name": "formal-control-trajectory.zip",
+      "bytes": 212703353,
+      "sha256": "e1022454cf80a0505a09f797d3aca3a49f1999cef26d1cdc6dffbed8104cfc19",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/formal-control-trajectory.zip",
+      "experiments": [
+        "C0"
+      ],
+      "members": [
+        {
+          "path": "runs/formal-s2702-5m/control/snapshot-1000394.pt",
+          "bytes": 57135535,
+          "sha256": "02d5c42773fceed067fd1c9b05a0fea99f7725fee5ec877f75983d78898bd304",
+          "experiment": "C0",
+          "model": "all arms",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 1000394
+        },
+        {
+          "path": "runs/formal-s2702-5m/control/snapshot-2000639.pt",
+          "bytes": 57135535,
+          "sha256": "d1de6d7fddc70efe635dc521313c01f3f99b532169badb33e413980440d02208",
+          "experiment": "C0",
+          "model": "all arms",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 2000639
+        },
+        {
+          "path": "runs/formal-s2702-5m/control/snapshot-3001396.pt",
+          "bytes": 57135535,
+          "sha256": "a1bc327fb85fb6e92482734f333c6527d663030b45fdcfcdd2a9bc5d7671eaca",
+          "experiment": "C0",
+          "model": "all arms",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 3001396
+        },
+        {
+          "path": "runs/formal-s2702-5m/control/snapshot-4001833.pt",
+          "bytes": 57135535,
+          "sha256": "b5c24b7c71cd78b663ba0113cfe782b3c7b5b203b3a1074b662a1283ce563a79",
+          "experiment": "C0",
+          "model": "all arms",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 4001833
+        }
+      ]
+    },
+    {
+      "name": "formal-span-trajectory.zip",
+      "bytes": 212702397,
+      "sha256": "6edaf3952f7bca2d8ff3d6bd0d1ec3360ec681f671b4e6b0aff85db2017201f9",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/formal-span-trajectory.zip",
+      "experiments": [
+        "V31"
+      ],
+      "members": [
+        {
+          "path": "runs/formal-s2702-5m/span/snapshot-1000498.pt",
+          "bytes": 57135535,
+          "sha256": "f3a3cd6b2ff66bc67052bac8990298192bd6a58418839251a7124c5ea7d16f75",
+          "experiment": "V31",
+          "model": "all arms",
+          "version": "3.1",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 1000498
+        },
+        {
+          "path": "runs/formal-s2702-5m/span/snapshot-2000568.pt",
+          "bytes": 57135535,
+          "sha256": "4f9a4d42e3f86ffca54535ee5a6d3f97562b871b4d1e36d9697aaf1cb3fa4c93",
+          "experiment": "V31",
+          "model": "all arms",
+          "version": "3.1",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 2000568
+        },
+        {
+          "path": "runs/formal-s2702-5m/span/snapshot-3000822.pt",
+          "bytes": 57135535,
+          "sha256": "edcd4ce15fc39a13878060c063790d7a53cfb682fd78411ae2a311c124607396",
+          "experiment": "V31",
+          "model": "all arms",
+          "version": "3.1",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 3000822
+        },
+        {
+          "path": "runs/formal-s2702-5m/span/snapshot-4001060.pt",
+          "bytes": 57135535,
+          "sha256": "c0f4cb58c7d5b6aa6733c4897a1165c01e2d7210311594976e274ead926dc436",
+          "experiment": "V31",
+          "model": "all arms",
+          "version": "3.1",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 5000000,
+          "checkpoint_tokens": 4001060
+        }
+      ]
+    },
+    {
+      "name": "pilot-candidate-joint.zip",
+      "bytes": 157837876,
+      "sha256": "78c6a95f1811bb12a0a68f0efa9f84c332cc9b7b5d6497eef17795ecc2e42adc",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/pilot-candidate-joint.zip",
+      "experiments": [
+        "P1"
+      ],
+      "members": [
+        {
+          "path": "runs/v100-pilot/candidate/pair.pt",
+          "bytes": 171400761,
+          "sha256": "b79d5eea7ccbde01dff5d1e3b5ee1daec88d3d63e3d60ca716978cd4d7b40bac",
+          "experiment": "P1",
+          "model": "all arms",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 1000000,
+          "checkpoint_tokens": 1000498
+        }
+      ]
+    },
+    {
+      "name": "pilot-control-joint.zip",
+      "bytes": 157831198,
+      "sha256": "e02e836af5c3d9eb60534bdc961dc5fcfc49fda2226cd84465fc32e49ac97e25",
+      "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.4-research/pilot-control-joint.zip",
+      "experiments": [
+        "P0"
+      ],
+      "members": [
+        {
+          "path": "runs/v100-pilot/control/pair.pt",
+          "bytes": 171400761,
+          "sha256": "d5387d91281b697aa32bc58894466e4da731713147cffd0c24922630cb67008b",
+          "experiment": "P0",
+          "model": "all arms",
+          "version": "3.0",
+          "seed": 2702,
+          "training_device": "Tesla V100-SXM2-16GB",
+          "budget_tokens": 1000000,
+          "checkpoint_tokens": 1000394
+        }
+      ]
+    }
+  ],
+  "source_tree_checksums": "SHA256SUMS",
+  "training_runs": "metrics/experiment_summary.json",
+  "restore": "ASSETS.md"
+}

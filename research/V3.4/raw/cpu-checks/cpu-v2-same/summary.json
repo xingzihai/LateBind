@@ -1,0 +1,15 @@
+{
+ "mode": "train",
+ "seen": 5704,
+ "measured": 5704,
+ "supervised": 2931,
+ "steps": 3,
+ "pair_seconds": 4.243030099009047,
+ "seconds_per_model": {
+  "late": 2.171215320995543,
+  "transformer": 2.0704529819922755
+ },
+ "wall_in_loop": 4.460249982003006,
+ "pair_progress_tokens_s": 1344.3223043202452,
+ "peak_cuda_MiB": null
+}

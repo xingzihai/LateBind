@@ -1,0 +1,12 @@
+{
+ "late": {
+  "reworded_all_extra": 153,
+  "space": 199,
+  "drop_dot": 201
+ },
+ "transformer": {
+  "reworded_all_extra": 128,
+  "space": 201,
+  "drop_dot": 203
+ }
+}

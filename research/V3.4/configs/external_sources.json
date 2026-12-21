@@ -1,0 +1,27 @@
+[
+  {
+    "file": "educational.parquet",
+    "bytes": 53572508,
+    "sha256": "59cc262e240140ca265655a8d14d2a0f28139164a8e532294308692408095759"
+  },
+  {
+    "file": "spp.jsonl",
+    "bytes": 10412893,
+    "sha256": "d3585aa68d16230b80f03656643d4b15025958df581f8e029d55906fd5adca53"
+  },
+  {
+    "file": "tiny.jsonl",
+    "bytes": 133908297,
+    "sha256": "7793c3288a95d128614dff8bdfcfecc431ffffe245a7a8f51331ac0bedb46e80"
+  },
+  {
+    "file": "bigcode.parquet",
+    "bytes": 90128158,
+    "sha256": "7bd6092e9940aedebe31f7049c460ba1549a920de5cb4b9bb36b0093cd51fc93"
+  },
+  {
+    "file": "train-00000-of-00011.parquet",
+    "bytes": 92158888,
+    "sha256": "40cf40aa0121caf4f52f3dbd254af228b72c670315c2033d07a745b23258cb33"
+  }
+]

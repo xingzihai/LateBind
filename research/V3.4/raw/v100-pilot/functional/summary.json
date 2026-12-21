@@ -1,0 +1,447 @@
+{
+  "harness": "04876f903079a0a36f28466823363d6f4896ac7c4346bb0e4f6c33d5a7d553c2",
+  "dev": "e01f986613ea5a4c9aaaec5d273b4ff65bd562684752ce76b6dec692f09d54e9",
+  "extra": null,
+  "sources": {
+    "control-dev-snapshot-1000394": {
+      "sha256": "2654e275b03404bc0ad3883346d3ebd1af593303bd072b7d4e54a2179d4c48f3",
+      "results": {
+        "iid": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 18,
+              "NameError": 14
+            },
+            "passed": 62,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 14,
+              "NameError": 17,
+              "syntax": 1
+            },
+            "passed": 57,
+            "cases": 512,
+            "eos": 31
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "rename": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "syntax": 21,
+              "NameError": 11
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 14
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 21,
+              "syntax": 11
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 23
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "rewrite": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 18,
+              "syntax": 1,
+              "NameError": 13
+            },
+            "passed": 55,
+            "cases": 512,
+            "eos": 31
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 18,
+              "syntax": 5,
+              "NameError": 9
+            },
+            "passed": 68,
+            "cases": 512,
+            "eos": 28
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "composition": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 26,
+              "NameError": 5,
+              "syntax": 1
+            },
+            "passed": 80,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 26,
+              "NameError": 6
+            },
+            "passed": 69,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "family": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "TypeError": 16,
+              "syntax": 2,
+              "wrong": 8,
+              "NameError": 6
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "TypeError": 6,
+              "syntax": 8,
+              "wrong": 16,
+              "NameError": 2
+            },
+            "passed": 24,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        }
+      }
+    },
+    "control-regression-cpu-snapshot-1000394": {
+      "sha256": "9e3a7d317fcc6a681fec4258b5bebec5970bb05378ebd3450da48749de18485f",
+      "results": {
+        "A": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 32
+            },
+            "passed": 233,
+            "cases": 1024,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 3,
+            "reasons": {
+              "pass": 3,
+              "wrong": 29
+            },
+            "passed": 286,
+            "cases": 1024,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 29
+        },
+        "B": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 21,
+              "NameError": 8,
+              "syntax": 3
+            },
+            "passed": 101,
+            "cases": 1024,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 25,
+              "syntax": 7
+            },
+            "passed": 98,
+            "cases": 1024,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "C": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 22,
+              "syntax": 6,
+              "NameError": 2,
+              "TypeError": 2
+            },
+            "passed": 74,
+            "cases": 1024,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "syntax": 12,
+              "wrong": 11,
+              "NameError": 9
+            },
+            "passed": 22,
+            "cases": 1024,
+            "eos": 31
+          },
+          "both": 0,
+          "neither": 32
+        }
+      }
+    },
+    "candidate-dev-snapshot-1000498": {
+      "sha256": "af0419d807371a7e2db462d8289f900f892eabe089df5b5ae58ff2798f1acd97",
+      "results": {
+        "iid": {
+          "n": 32,
+          "late": {
+            "ok": 26,
+            "reasons": {
+              "pass": 26,
+              "wrong": 6
+            },
+            "passed": 455,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 22,
+            "reasons": {
+              "pass": 22,
+              "wrong": 10
+            },
+            "passed": 427,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 20,
+          "neither": 4
+        },
+        "rename": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 27,
+              "syntax": 5
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 29
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "syntax": 22,
+              "NameError": 10
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 26
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "rewrite": {
+          "n": 32,
+          "late": {
+            "ok": 21,
+            "reasons": {
+              "pass": 21,
+              "wrong": 11
+            },
+            "passed": 394,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 18,
+            "reasons": {
+              "pass": 18,
+              "wrong": 14
+            },
+            "passed": 363,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 18,
+          "neither": 11
+        },
+        "composition": {
+          "n": 32,
+          "late": {
+            "ok": 25,
+            "reasons": {
+              "pass": 25,
+              "wrong": 7
+            },
+            "passed": 448,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 21,
+            "reasons": {
+              "wrong": 11,
+              "pass": 21
+            },
+            "passed": 405,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 18,
+          "neither": 4
+        },
+        "family": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 17,
+              "syntax": 4,
+              "NameError": 7,
+              "TypeError": 4
+            },
+            "passed": 15,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 11,
+              "NameError": 6,
+              "syntax": 15
+            },
+            "passed": 12,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        }
+      }
+    },
+    "candidate-regression-cpu-snapshot-1000498": {
+      "sha256": "3ca3bda6958a19722a82bcc85b659476e0ec5eaed67177b9ebc9505a97f057f7",
+      "results": {
+        "A": {
+          "n": 32,
+          "late": {
+            "ok": 11,
+            "reasons": {
+              "pass": 11,
+              "wrong": 21
+            },
+            "passed": 463,
+            "cases": 1024,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 11,
+            "reasons": {
+              "pass": 11,
+              "wrong": 20,
+              "TypeError": 1
+            },
+            "passed": 457,
+            "cases": 1024,
+            "eos": 32
+          },
+          "both": 10,
+          "neither": 20
+        },
+        "B": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 21,
+              "syntax": 11
+            },
+            "passed": 115,
+            "cases": 1024,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 16,
+              "NameError": 15,
+              "syntax": 1
+            },
+            "passed": 132,
+            "cases": 1024,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "C": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 17,
+              "TypeError": 2,
+              "syntax": 10,
+              "NameError": 3
+            },
+            "passed": 66,
+            "cases": 1024,
+            "eos": 31
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 14,
+              "TypeError": 3,
+              "NameError": 2,
+              "syntax": 13
+            },
+            "passed": 64,
+            "cases": 1024,
+            "eos": 30
+          },
+          "both": 0,
+          "neither": 32
+        }
+      }
+    }
+  }
+}

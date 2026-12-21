@@ -1,0 +1,10 @@
+late loss differences 0 first [] max None
+late weight max 0.0 rmse 0.0
+late exp_avg max 0.0 rmse 0.0
+late exp_avg_sq max 0.0 rmse 0.0
+late step max 0.0 rmse 0.0
+transformer loss differences 137 first [(254, 2.2351741790771484e-08)] max (309, 4.76837158203125e-07)
+transformer weight max 1.296401023864746e-06 rmse 4.626656684007364e-09
+transformer exp_avg max 1.8277205526828766e-08 rmse 1.1351881404795723e-10
+transformer exp_avg_sq max 2.473825588822365e-10 rmse 7.148317417067284e-13
+transformer step max 0.0 rmse 0.0

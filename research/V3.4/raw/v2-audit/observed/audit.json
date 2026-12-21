@@ -1,0 +1,20 @@
+{
+  "python": "3.12.16",
+  "torch": "2.6.0+cpu",
+  "device": "cpu",
+  "precision": "fp32",
+  "suite": "fef6802da82eaef4d67ff586b37043476664ba784b0010ced79c45b23755a4f5",
+  "weights": "8d533548875b03a361fc69cd9f38fb6f6127f1db9e0dd2590f9f3400a95997be",
+  "models": {
+    "late": {
+      "params": 7137920,
+      "sha256": "82269dd4744c8839ecca4120429eaac6ab5bcefb6501e733b7bec72c7fed80da"
+    },
+    "transformer": {
+      "params": 7137920,
+      "sha256": "01c826b324480521c8bf59c4eb1fb7c7c909addac82cf9c61a5756538cf994c8"
+    }
+  },
+  "limit": 128,
+  "predictions": "6d4281e359fb9303b340d71de5dab7f462b1de038ab8ecf49c6b5ecc3a4f3e26"
+}

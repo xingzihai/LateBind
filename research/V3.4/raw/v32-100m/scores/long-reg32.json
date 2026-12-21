@@ -1,0 +1,105 @@
+{
+  "sha256": "fd0bcfa733b8533e426b1ce9a58b46be9a2e52b3a83955a50bb8e33b4204672c",
+  "suite": "082481f808292b31fe428c6c16159a30b6789a4d6aef18c30efa64c87059e091",
+  "harness": "04876f903079a0a36f28466823363d6f4896ac7c4346bb0e4f6c33d5a7d553c2",
+  "results": {
+    "A": {
+      "n": 32,
+      "late": {
+        "ok": 11,
+        "reasons": {
+          "pass": 11,
+          "wrong": 20,
+          "syntax": 1
+        },
+        "passed": 465,
+        "cases": 1024,
+        "eos": 32,
+        "parsed": 31,
+        "reads_all": 31
+      },
+      "transformer": {
+        "ok": 17,
+        "reasons": {
+          "pass": 17,
+          "wrong": 15
+        },
+        "passed": 613,
+        "cases": 1024,
+        "eos": 32,
+        "parsed": 32,
+        "reads_all": 32
+      },
+      "both": 8,
+      "neither": 12
+    },
+    "B": {
+      "n": 32,
+      "late": {
+        "ok": 3,
+        "reasons": {
+          "wrong": 28,
+          "pass": 3,
+          "syntax": 1
+        },
+        "passed": 258,
+        "cases": 1024,
+        "eos": 32,
+        "parsed": 31,
+        "reads_all": 31
+      },
+      "transformer": {
+        "ok": 3,
+        "reasons": {
+          "wrong": 29,
+          "pass": 3
+        },
+        "passed": 277,
+        "cases": 1024,
+        "eos": 32,
+        "parsed": 32,
+        "reads_all": 32
+      },
+      "both": 3,
+      "neither": 29
+    },
+    "C": {
+      "n": 32,
+      "late": {
+        "ok": 0,
+        "reasons": {
+          "wrong": 16,
+          "IndexError": 2,
+          "NameError": 1,
+          "syntax": 6,
+          "TypeError": 4,
+          "AttributeError": 3
+        },
+        "passed": 121,
+        "cases": 1024,
+        "eos": 32,
+        "parsed": 26,
+        "reads_all": 26
+      },
+      "transformer": {
+        "ok": 0,
+        "reasons": {
+          "wrong": 15,
+          "syntax": 6,
+          "TypeError": 6,
+          "IndexError": 1,
+          "AttributeError": 2,
+          "NameError": 1,
+          "restricted": 1
+        },
+        "passed": 130,
+        "cases": 1024,
+        "eos": 31,
+        "parsed": 26,
+        "reads_all": 26
+      },
+      "both": 0,
+      "neither": 32
+    }
+  }
+}

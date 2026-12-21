@@ -1,0 +1,1566 @@
+{
+ "late": {
+  "regrade_equal": 534,
+  "edge": {
+   "295": [
+    [
+     "wrong",
+     69
+    ],
+    70
+   ],
+   "412": [
+    [
+     "wrong",
+     3
+    ],
+    6
+   ],
+   "477": [
+    [
+     "pass",
+     6
+    ],
+    6
+   ]
+  },
+  "renamed": {
+   "arr/msg/t": {
+    "total": 165,
+    "by_group": {
+     "list": 40,
+     "sum": 40,
+     "loop": 40,
+     "predicate": 22,
+     "slice": 23
+    }
+   },
+   "numbers/line/num": {
+    "total": 200,
+    "by_group": {
+     "list": 40,
+     "sum": 40,
+     "loop": 40,
+     "predicate": 22,
+     "arithmetic": 24,
+     "string": 11,
+     "slice": 23
+    }
+   },
+   "records/buf/base": {
+    "total": 108,
+    "by_group": {
+     "list": 38,
+     "sum": 38,
+     "loop": 3,
+     "predicate": 13,
+     "arithmetic": 16
+    }
+   },
+   "z/z/z": {
+    "total": 0,
+    "by_group": {}
+   }
+  },
+  "dev": [
+   {
+    "id": "(3, 5, False)",
+    "task": "Return every 5 elements of data starting at index 3.",
+    "code": "def solve(data):\n    return data[3::5]",
+    "passed": true,
+    "n": 12,
+    "wrong": 0,
+    "loss": 0.2828359007835388
+   },
+   {
+    "id": "any28",
+    "task": "Check if any elements of items are greater than 9.",
+    "code": "def solve(items):\n    return any(x > 9 for x in items)",
+    "passed": true,
+    "n": 15,
+    "wrong": 0,
+    "loss": 0.018151646479964256
+   },
+   {
+    "id": "any5",
+    "task": "Check if any elements of nums are nonnegative.",
+    "code": "def solve(nums):\n    return any(x >= 0 for x in nums)",
+    "passed": true,
+    "n": 15,
+    "wrong": 0,
+    "loss": 0.016949506476521492
+   },
+   {
+    "id": "(7, 5, False)",
+    "task": "Return every 5 elements of xs starting at index 7.",
+    "code": "def solve(xs):\n    return xs[7::5]",
+    "passed": true,
+    "n": 12,
+    "wrong": 0,
+    "loss": 0.01158822700381279
+   },
+   {
+    "id": "(3, 7, False)",
+    "task": "Return every 7 elements of items starting at index 3.",
+    "code": "def solve(items):\n    return items[3::7]",
+    "passed": true,
+    "n": 12,
+    "wrong": 0,
+    "loss": 0.004193204455077648
+   },
+   {
+    "id": "(4, 5, False)",
+    "task": "Return every 5 elements of values starting at index 4.",
+    "code": "def solve(values):\n    return values[4::5]",
+    "passed": true,
+    "n": 12,
+    "wrong": 0,
+    "loss": 0.0021286290138959885
+   },
+   {
+    "id": "all9",
+    "task": "Check if all elements of values are divisible by 2.",
+    "code": "def solve(values):\n    return all(x % 2 == 0 for x in values)",
+    "passed": true,
+    "n": 17,
+    "wrong": 0,
+    "loss": 0.0019571627490222454
+   },
+   {
+    "id": "lstrip-title",
+    "task": "Apply lstrip then title to word.",
+    "code": "def solve(word):\n    return word.lstrip().title()",
+    "passed": true,
+    "n": 14,
+    "wrong": 0,
+    "loss": 0.0016607025172561407
+   },
+   {
+    "id": "swapcase-title",
+    "task": "Apply swapcase then title to word.",
+    "code": "def solve(word):\n    return word.swapcase().title()",
+    "passed": true,
+    "n": 14,
+    "wrong": 0,
+    "loss": 0.001342858886346221
+   },
+   {
+    "id": "rstrip-strip",
+    "task": "Apply rstrip then strip to word.",
+    "code": "def solve(word):\n    return word.rstrip().strip()",
+    "passed": true,
+    "n": 14,
+    "wrong": 0,
+    "loss": 0.000827258569188416
+   },
+   {
+    "id": "(4, 1, True)",
+    "task": "Return every 1 elements of data starting at index -4.",
+    "code": "def solve(data):\n    return data[-4::1]",
+    "passed": true,
+    "n": 13,
+    "wrong": 0,
+    "loss": 0.0007958182832226157
+   },
+   {
+    "id": "lstrip-lower",
+    "task": "Apply lstrip then lower to string.",
+    "code": "def solve(string):\n    return string.lstrip().lower()",
+    "passed": true,
+    "n": 14,
+    "wrong": 0,
+    "loss": 0.0006814614171162248
+   },
+   {
+    "id": "loop-16-8",
+    "task": "Use a loop to sum values times 6 for elements of data that are less than 2.",
+    "code": "def solve(data):\n    total = 0\n    for x in data:\n        if x < 2:\n            total += x * 6\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 0.0006358056562021375
+   },
+   {
+    "id": "minus(6, 5)",
+    "task": "Multiply a by 6 then subtract 5.",
+    "code": "def solve(a):\n    return a * 6 - 5",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 0.0006354358629323542
+   },
+   {
+    "id": "upper-swapcase",
+    "task": "Apply upper then swapcase to word.",
+    "code": "def solve(word):\n    return word.upper().swapcase()",
+    "passed": true,
+    "n": 14,
+    "wrong": 0,
+    "loss": 0.0006215977482497692
+   },
+   {
+    "id": "any24",
+    "task": "Check if any elements of items are divisible by 7.",
+    "code": "def solve(items):\n    return any(x % 7 == 0 for x in items)",
+    "passed": true,
+    "n": 17,
+    "wrong": 0,
+    "loss": 0.0005969354533590376
+   },
+   {
+    "id": "minus(12, 4)",
+    "task": "Multiply val by 12 then subtract 4.",
+    "code": "def solve(val):\n    return val * 12 - 4",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 0.0005839323857799172
+   },
+   {
+    "id": "(9, 1, True)",
+    "task": "Return every 1 elements of items starting at index -9.",
+    "code": "def solve(items):\n    return items[-9::1]",
+    "passed": true,
+    "n": 13,
+    "wrong": 0,
+    "loss": 0.0005810697330161929
+   },
+   {
+    "id": "any15",
+    "task": "Check if any elements of xs are divisible by 4.",
+    "code": "def solve(xs):\n    return any(x % 4 == 0 for x in xs)",
+    "passed": true,
+    "n": 17,
+    "wrong": 0,
+    "loss": 0.0005636854330077767
+   },
+   {
+    "id": "loop-2-22",
+    "task": "Use a loop to sum absolute values for elements of values that are greater than 7.",
+    "code": "def solve(values):\n    total = 0\n    for x in values:\n        if x > 7:\n            total += abs(x)\n    return total",
+    "passed": true,
+    "n": 29,
+    "wrong": 0,
+    "loss": 0.0005545734893530607
+   },
+   {
+    "id": "plus(8, 7)",
+    "task": "Multiply number by 8 then add 7.",
+    "code": "def solve(number):\n    return number * 8 + 7",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 0.0005184532492421567
+   },
+   {
+    "id": "rstrip-swapcase",
+    "task": "Apply rstrip then swapcase to a.",
+    "code": "def solve(a):\n    return a.rstrip().swapcase()",
+    "passed": true,
+    "n": 14,
+    "wrong": 0,
+    "loss": 0.0005140923894941807
+   },
+   {
+    "id": "any12",
+    "task": "Check if any elements of a are divisible by 3.",
+    "code": "def solve(a):\n    return any(x % 3 == 0 for x in a)",
+    "passed": true,
+    "n": 17,
+    "wrong": 0,
+    "loss": 0.0004962426028214395
+   },
+   {
+    "id": "any19",
+    "task": "Check if any elements of items are greater than 6.",
+    "code": "def solve(items):\n    return any(x > 6 for x in items)",
+    "passed": true,
+    "n": 15,
+    "wrong": 0,
+    "loss": 0.00046903276233933866
+   },
+   {
+    "id": "(6, 5, True)",
+    "task": "Return every 5 elements of xs starting at index -6.",
+    "code": "def solve(xs):\n    return xs[-6::5]",
+    "passed": true,
+    "n": 13,
+    "wrong": 0,
+    "loss": 0.00041779980529099703
+   },
+   {
+    "id": "(1, 7, True)",
+    "task": "Return every 7 elements of xs starting at index -1.",
+    "code": "def solve(xs):\n    return xs[-1::7]",
+    "passed": true,
+    "n": 13,
+    "wrong": 0,
+    "loss": 0.0004021697386633605
+   },
+   {
+    "id": "(9, 5, True)",
+    "task": "Return every 5 elements of a starting at index -9.",
+    "code": "def solve(a):\n    return a[-9::5]",
+    "passed": true,
+    "n": 13,
+    "wrong": 0,
+    "loss": 0.0004002721980214119
+   },
+   {
+    "id": "(6, 1, True)",
+    "task": "Return every 1 elements of data starting at index -6.",
+    "code": "def solve(data):\n    return data[-6::1]",
+    "passed": true,
+    "n": 13,
+    "wrong": 0,
+    "loss": 0.00034531645360402763
+   },
+   {
+    "id": "minus(3, 12)",
+    "task": "Multiply val by 3 then subtract 12.",
+    "code": "def solve(val):\n    return val * 3 - 12",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 0.0003387444594409317
+   },
+   {
+    "id": "count9",
+    "task": "Count elements of nums that are divisible by 2.",
+    "code": "def solve(nums):\n    return sum(1 for x in nums if x % 2 == 0)",
+    "passed": true,
+    "n": 19,
+    "wrong": 0,
+    "loss": 0.0002730752748902887
+   },
+   {
+    "id": "list-4-0",
+    "task": "Return a list of negatives for elements of items that are even.",
+    "code": "def solve(items):\n    return [-x for x in items if x % 2 == 0]",
+    "passed": true,
+    "n": 19,
+    "wrong": 0,
+    "loss": 0.00024745051632635295
+   },
+   {
+    "id": "all21",
+    "task": "Check if all elements of data are divisible by 6.",
+    "code": "def solve(data):\n    return all(x % 6 == 0 for x in data)",
+    "passed": true,
+    "n": 17,
+    "wrong": 0,
+    "loss": 0.00024090798979159445
+   },
+   {
+    "id": "all17",
+    "task": "Check if all elements of a are less than 5.",
+    "code": "def solve(a):\n    return all(x < 5 for x in a)",
+    "passed": true,
+    "n": 15,
+    "wrong": 0,
+    "loss": 0.00023066056019160897
+   },
+   {
+    "id": "(1, 5, True)",
+    "task": "Return every 5 elements of data starting at index -1.",
+    "code": "def solve(data):\n    return data[-1::5]",
+    "passed": true,
+    "n": 13,
+    "wrong": 0,
+    "loss": 0.00018202303908765316
+   },
+   {
+    "id": "minus(4, 8)",
+    "task": "Multiply val by 4 then subtract 8.",
+    "code": "def solve(val):\n    return val * 4 - 8",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 0.00017165360623039305
+   },
+   {
+    "id": "plus(2, 8)",
+    "task": "Multiply number by 2 then add 8.",
+    "code": "def solve(number):\n    return number * 2 + 8",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 0.0001706956245470792
+   },
+   {
+    "id": "loop-2-1",
+    "task": "Use a loop to sum absolute values for elements of a that are odd.",
+    "code": "def solve(a):\n    total = 0\n    for x in a:\n        if x % 2 != 0:\n            total += abs(x)\n    return total",
+    "passed": true,
+    "n": 31,
+    "wrong": 0,
+    "loss": 0.00016426658839918673
+   },
+   {
+    "id": "minus(9, 7)",
+    "task": "Multiply x by 9 then subtract 7.",
+    "code": "def solve(x):\n    return x * 9 - 7",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 0.0001380393368890509
+   },
+   {
+    "id": "list-2-19",
+    "task": "Return a list of absolute values for elements of xs that are greater than 6.",
+    "code": "def solve(xs):\n    return [abs(x) for x in xs if x > 6]",
+    "passed": true,
+    "n": 19,
+    "wrong": 0,
+    "loss": 0.00013052989379502833
+   },
+   {
+    "id": "list-8-23",
+    "task": "Return a list of values times 2 for elements of values that are less than 7.",
+    "code": "def solve(values):\n    return [x * 2 for x in values if x < 7]",
+    "passed": true,
+    "n": 18,
+    "wrong": 0,
+    "loss": 0.00012886030890513211
+   },
+   {
+    "id": "list-18-20",
+    "task": "Return a list of values times 7 for elements of data that are less than 6.",
+    "code": "def solve(data):\n    return [x * 7 for x in data if x < 6]",
+    "passed": true,
+    "n": 18,
+    "wrong": 0,
+    "loss": 0.0001178947786684148
+   },
+   {
+    "id": "sum-2-11",
+    "task": "Return the sum of absolute values for elements of data that are less than 3.",
+    "code": "def solve(data):\n    return sum(abs(x) for x in data if x < 3)",
+    "passed": true,
+    "n": 20,
+    "wrong": 0,
+    "loss": 0.00011705896758940071
+   },
+   {
+    "id": "sum-19-18",
+    "task": "Return the sum of values plus 8 for elements of items that are divisible by 5.",
+    "code": "def solve(items):\n    return sum(x + 8 for x in items if x % 5 == 0)",
+    "passed": true,
+    "n": 21,
+    "wrong": 0,
+    "loss": 0.00010275658860336989
+   },
+   {
+    "id": "(2, 1, True)",
+    "task": "Return every 1 elements of values starting at index -2.",
+    "code": "def solve(values):\n    return values[-2::1]",
+    "passed": true,
+    "n": 13,
+    "wrong": 0,
+    "loss": 9.96576200122945e-05
+   },
+   {
+    "id": "list-9-27",
+    "task": "Return a list of values plus 3 for elements of xs that are divisible by 8.",
+    "code": "def solve(xs):\n    return [x + 3 for x in xs if x % 8 == 0]",
+    "passed": true,
+    "n": 20,
+    "wrong": 0,
+    "loss": 8.713969873497263e-05
+   },
+   {
+    "id": "loop-13-23",
+    "task": "Use a loop to sum values plus 5 for elements of data that are less than 7.",
+    "code": "def solve(data):\n    total = 0\n    for x in data:\n        if x < 7:\n            total += x + 5\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 8.678311132825911e-05
+   },
+   {
+    "id": "count16",
+    "task": "Count elements of xs that are greater than 5.",
+    "code": "def solve(xs):\n    return sum(1 for x in xs if x > 5)",
+    "passed": true,
+    "n": 17,
+    "wrong": 0,
+    "loss": 8.320708730025217e-05
+   },
+   {
+    "id": "loop-1-17",
+    "task": "Use a loop to sum squares for elements of xs that are less than 5.",
+    "code": "def solve(xs):\n    total = 0\n    for x in xs:\n        if x < 5:\n            total += x * x\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 8.237281872425228e-05
+   },
+   {
+    "id": "list-14-22",
+    "task": "Return a list of values times 5 for elements of items that are greater than 7.",
+    "code": "def solve(items):\n    return [x * 5 for x in items if x > 7]",
+    "passed": true,
+    "n": 18,
+    "wrong": 0,
+    "loss": 8.082276326604187e-05
+   },
+   {
+    "id": "loop-2-8",
+    "task": "Use a loop to sum absolute values for elements of nums that are less than 2.",
+    "code": "def solve(nums):\n    total = 0\n    for x in nums:\n        if x < 2:\n            total += abs(x)\n    return total",
+    "passed": true,
+    "n": 29,
+    "wrong": 0,
+    "loss": 7.545903645223007e-05
+   },
+   {
+    "id": "sum-16-25",
+    "task": "Return the sum of values times 6 for elements of items that are greater than 8.",
+    "code": "def solve(items):\n    return sum(x * 6 for x in items if x > 8)",
+    "passed": true,
+    "n": 19,
+    "wrong": 0,
+    "loss": 7.474316953448579e-05
+   },
+   {
+    "id": "count17",
+    "task": "Count elements of items that are less than 5.",
+    "code": "def solve(items):\n    return sum(1 for x in items if x < 5)",
+    "passed": true,
+    "n": 17,
+    "wrong": 0,
+    "loss": 6.902122549945489e-05
+   },
+   {
+    "id": "list-20-19",
+    "task": "Return a list of values times 8 for elements of values that are greater than 6.",
+    "code": "def solve(values):\n    return [x * 8 for x in values if x > 6]",
+    "passed": true,
+    "n": 18,
+    "wrong": 0,
+    "loss": 6.747170846210793e-05
+   },
+   {
+    "id": "sum-11-24",
+    "task": "Return the sum of values plus 4 for elements of a that are divisible by 7.",
+    "code": "def solve(a):\n    return sum(x + 4 for x in a if x % 7 == 0)",
+    "passed": true,
+    "n": 21,
+    "wrong": 0,
+    "loss": 6.532569386763498e-05
+   },
+   {
+    "id": "plus(9, 11)",
+    "task": "Multiply n by 9 then add 11.",
+    "code": "def solve(n):\n    return n * 9 + 11",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 6.520659371744841e-05
+   },
+   {
+    "id": "list-16-30",
+    "task": "Return a list of values times 6 for elements of data that are divisible by 9.",
+    "code": "def solve(data):\n    return [x * 6 for x in data if x % 9 == 0]",
+    "passed": true,
+    "n": 20,
+    "wrong": 0,
+    "loss": 6.031915108906105e-05
+   },
+   {
+    "id": "sum-15-1",
+    "task": "Return the sum of values plus 6 for elements of values that are odd.",
+    "code": "def solve(values):\n    return sum(x + 6 for x in values if x % 2 != 0)",
+    "passed": true,
+    "n": 21,
+    "wrong": 0,
+    "loss": 6.0080827097408473e-05
+   },
+   {
+    "id": "loop-12-17",
+    "task": "Use a loop to sum values times 4 for elements of items that are less than 5.",
+    "code": "def solve(items):\n    total = 0\n    for x in items:\n        if x < 5:\n            total += x * 4\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 5.6981516536325216e-05
+   },
+   {
+    "id": "list-7-17",
+    "task": "Return a list of values plus 2 for elements of items that are less than 5.",
+    "code": "def solve(items):\n    return [x + 2 for x in items if x < 5]",
+    "passed": true,
+    "n": 18,
+    "wrong": 0,
+    "loss": 5.423969923867844e-05
+   },
+   {
+    "id": "sum-16-21",
+    "task": "Return the sum of values times 6 for elements of values that are divisible by 6.",
+    "code": "def solve(values):\n    return sum(x * 6 for x in values if x % 6 == 0)",
+    "passed": true,
+    "n": 21,
+    "wrong": 0,
+    "loss": 5.328607221599668e-05
+   },
+   {
+    "id": "sum-2-15",
+    "task": "Return the sum of absolute values for elements of nums that are divisible by 4.",
+    "code": "def solve(nums):\n    return sum(abs(x) for x in nums if x % 4 == 0)",
+    "passed": true,
+    "n": 22,
+    "wrong": 0,
+    "loss": 5.0663580623222515e-05
+   },
+   {
+    "id": "loop-6-29",
+    "task": "Use a loop to sum values times 1 for elements of nums that are less than 9.",
+    "code": "def solve(nums):\n    total = 0\n    for x in nums:\n        if x < 9:\n            total += x * 1\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 4.959077705279924e-05
+   },
+   {
+    "id": "loop-10-17",
+    "task": "Use a loop to sum values times 3 for elements of items that are less than 5.",
+    "code": "def solve(items):\n    total = 0\n    for x in items:\n        if x < 5:\n            total += x * 3\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 4.8637157306075096e-05
+   },
+   {
+    "id": "list-5-29",
+    "task": "Return a list of values plus 1 for elements of nums that are less than 9.",
+    "code": "def solve(nums):\n    return [x + 1 for x in nums if x < 9]",
+    "passed": true,
+    "n": 18,
+    "wrong": 0,
+    "loss": 4.792162872035988e-05
+   },
+   {
+    "id": "list-6-20",
+    "task": "Return a list of values times 1 for elements of nums that are less than 6.",
+    "code": "def solve(nums):\n    return [x * 1 for x in nums if x < 6]",
+    "passed": true,
+    "n": 18,
+    "wrong": 0,
+    "loss": 4.255736348568462e-05
+   },
+   {
+    "id": "sum-15-10",
+    "task": "Return the sum of values plus 6 for elements of nums that are greater than 3.",
+    "code": "def solve(nums):\n    return sum(x + 6 for x in nums if x > 3)",
+    "passed": true,
+    "n": 19,
+    "wrong": 0,
+    "loss": 3.98154734284617e-05
+   },
+   {
+    "id": "sum-19-25",
+    "task": "Return the sum of values plus 8 for elements of values that are greater than 8.",
+    "code": "def solve(values):\n    return sum(x + 8 for x in values if x > 8)",
+    "passed": true,
+    "n": 19,
+    "wrong": 0,
+    "loss": 3.933886546292342e-05
+   },
+   {
+    "id": "list-13-30",
+    "task": "Return a list of values plus 5 for elements of a that are divisible by 9.",
+    "code": "def solve(a):\n    return [x + 5 for x in a if x % 9 == 0]",
+    "passed": true,
+    "n": 20,
+    "wrong": 0,
+    "loss": 3.79083285224624e-05
+   },
+   {
+    "id": "loop-5-26",
+    "task": "Use a loop to sum values plus 1 for elements of nums that are less than 8.",
+    "code": "def solve(nums):\n    total = 0\n    for x in nums:\n        if x < 8:\n            total += x + 1\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 3.778917744057253e-05
+   },
+   {
+    "id": "sum-7-30",
+    "task": "Return the sum of values plus 2 for elements of a that are divisible by 9.",
+    "code": "def solve(a):\n    return sum(x + 2 for x in a if x % 9 == 0)",
+    "passed": true,
+    "n": 21,
+    "wrong": 0,
+    "loss": 3.3139996958198026e-05
+   },
+   {
+    "id": "loop-19-11",
+    "task": "Use a loop to sum values plus 8 for elements of xs that are less than 3.",
+    "code": "def solve(xs):\n    total = 0\n    for x in xs:\n        if x < 3:\n            total += x + 8\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 2.8848553483840078e-05
+   },
+   {
+    "id": "minus(11, 5)",
+    "task": "Multiply number by 11 then subtract 5.",
+    "code": "def solve(number):\n    return number * 11 - 5",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 2.88484625343699e-05
+   },
+   {
+    "id": "sum-7-6",
+    "task": "Return the sum of values plus 2 for elements of nums that are nonpositive.",
+    "code": "def solve(nums):\n    return sum(x + 2 for x in nums if x <= 0)",
+    "passed": true,
+    "n": 19,
+    "wrong": 0,
+    "loss": 1.7762133211363107e-05
+   },
+   {
+    "id": "loop-8-2",
+    "task": "Use a loop to sum values times 2 for elements of a that are positive.",
+    "code": "def solve(a):\n    total = 0\n    for x in a:\n        if x > 0:\n            total += x * 2\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 1.6570073057664558e-05
+   },
+   {
+    "id": "minus(2, 9)",
+    "task": "Multiply x by 2 then subtract 9.",
+    "code": "def solve(x):\n    return x * 2 - 9",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 1.4662690773548093e-05
+   },
+   {
+    "id": "sum-6-4",
+    "task": "Return the sum of values times 1 for elements of a that are nonzero.",
+    "code": "def solve(a):\n    return sum(x * 1 for x in a if x != 0)",
+    "passed": true,
+    "n": 19,
+    "wrong": 0,
+    "loss": 1.3112991837260779e-05
+   },
+   {
+    "id": "minus(10, 1)",
+    "task": "Multiply n by 10 then subtract 1.",
+    "code": "def solve(n):\n    return n * 10 - 1",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 1.2040115507261362e-05
+   },
+   {
+    "id": "minus(1, 2)",
+    "task": "Multiply a by 1 then subtract 2.",
+    "code": "def solve(a):\n    return a * 1 - 2",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 9.655929716245737e-06
+   }
+  ],
+  "cpu_replay": {
+   "controlled": [
+    204,
+    204
+   ],
+   "mbpp": [
+    126,
+    126
+   ],
+   "reworded": [
+    204,
+    204
+   ]
+  }
+ },
+ "transformer": {
+  "regrade_equal": 534,
+  "edge": {
+   "77": [
+    [
+     "pass",
+     65
+    ],
+    65
+   ],
+   "412": [
+    [
+     "wrong",
+     3
+    ],
+    6
+   ],
+   "477": [
+    [
+     "pass",
+     6
+    ],
+    6
+   ]
+  },
+  "renamed": {
+   "arr/msg/t": {
+    "total": 167,
+    "by_group": {
+     "list": 40,
+     "sum": 40,
+     "loop": 40,
+     "predicate": 23,
+     "slice": 24
+    }
+   },
+   "numbers/line/num": {
+    "total": 199,
+    "by_group": {
+     "list": 40,
+     "sum": 39,
+     "loop": 40,
+     "predicate": 22,
+     "arithmetic": 22,
+     "string": 12,
+     "slice": 24
+    }
+   },
+   "records/buf/base": {
+    "total": 143,
+    "by_group": {
+     "list": 36,
+     "sum": 38,
+     "loop": 38,
+     "predicate": 21,
+     "arithmetic": 10
+    }
+   },
+   "z/z/z": {
+    "total": 0,
+    "by_group": {}
+   }
+  },
+  "dev": [
+   {
+    "id": "any5",
+    "task": "Check if any elements of nums are nonnegative.",
+    "code": "def solve(nums):\n    return any(x > 0 for x in nums)",
+    "passed": false,
+    "n": 15,
+    "wrong": 1,
+    "loss": 5.545742511749268
+   },
+   {
+    "id": "(6, 1, True)",
+    "task": "Return every 1 elements of data starting at index -6.",
+    "code": "def solve(data):\n    return data[-6::1]",
+    "passed": true,
+    "n": 13,
+    "wrong": 0,
+    "loss": 0.003756552003324032
+   },
+   {
+    "id": "upper-swapcase",
+    "task": "Apply upper then swapcase to word.",
+    "code": "def solve(word):\n    return word.upper().swapcase()",
+    "passed": true,
+    "n": 14,
+    "wrong": 0,
+    "loss": 0.002531744772568345
+   },
+   {
+    "id": "(7, 5, False)",
+    "task": "Return every 5 elements of xs starting at index 7.",
+    "code": "def solve(xs):\n    return xs[7::5]",
+    "passed": true,
+    "n": 12,
+    "wrong": 0,
+    "loss": 0.0021277121268212795
+   },
+   {
+    "id": "swapcase-title",
+    "task": "Apply swapcase then title to word.",
+    "code": "def solve(word):\n    return word.swapcase().title()",
+    "passed": true,
+    "n": 14,
+    "wrong": 0,
+    "loss": 0.0016929164994508028
+   },
+   {
+    "id": "rstrip-swapcase",
+    "task": "Apply rstrip then swapcase to a.",
+    "code": "def solve(a):\n    return a.rstrip().swapcase()",
+    "passed": true,
+    "n": 14,
+    "wrong": 0,
+    "loss": 0.000899831356946379
+   },
+   {
+    "id": "lstrip-title",
+    "task": "Apply lstrip then title to word.",
+    "code": "def solve(word):\n    return word.lstrip().title()",
+    "passed": true,
+    "n": 14,
+    "wrong": 0,
+    "loss": 0.0007556769996881485
+   },
+   {
+    "id": "any15",
+    "task": "Check if any elements of xs are divisible by 4.",
+    "code": "def solve(xs):\n    return any(x % 4 == 0 for x in xs)",
+    "passed": true,
+    "n": 17,
+    "wrong": 0,
+    "loss": 0.0006786974845454097
+   },
+   {
+    "id": "(2, 1, True)",
+    "task": "Return every 1 elements of values starting at index -2.",
+    "code": "def solve(values):\n    return values[-2::1]",
+    "passed": true,
+    "n": 13,
+    "wrong": 0,
+    "loss": 0.0006188120460137725
+   },
+   {
+    "id": "all17",
+    "task": "Check if all elements of a are less than 5.",
+    "code": "def solve(a):\n    return all(x < 5 for x in a)",
+    "passed": true,
+    "n": 15,
+    "wrong": 0,
+    "loss": 0.0005838369834236801
+   },
+   {
+    "id": "rstrip-strip",
+    "task": "Apply rstrip then strip to word.",
+    "code": "def solve(word):\n    return word.rstrip().strip()",
+    "passed": true,
+    "n": 14,
+    "wrong": 0,
+    "loss": 0.0005173241952434182
+   },
+   {
+    "id": "(9, 1, True)",
+    "task": "Return every 1 elements of items starting at index -9.",
+    "code": "def solve(items):\n    return items[-9::1]",
+    "passed": true,
+    "n": 13,
+    "wrong": 0,
+    "loss": 0.0004977394128218293
+   },
+   {
+    "id": "lstrip-lower",
+    "task": "Apply lstrip then lower to string.",
+    "code": "def solve(string):\n    return string.lstrip().lower()",
+    "passed": true,
+    "n": 14,
+    "wrong": 0,
+    "loss": 0.0004294729442335665
+   },
+   {
+    "id": "(3, 5, False)",
+    "task": "Return every 5 elements of data starting at index 3.",
+    "code": "def solve(data):\n    return data[3::5]",
+    "passed": true,
+    "n": 12,
+    "wrong": 0,
+    "loss": 0.00042411632603034377
+   },
+   {
+    "id": "(4, 1, True)",
+    "task": "Return every 1 elements of data starting at index -4.",
+    "code": "def solve(data):\n    return data[-4::1]",
+    "passed": true,
+    "n": 13,
+    "wrong": 0,
+    "loss": 0.00035519967786967754
+   },
+   {
+    "id": "(6, 5, True)",
+    "task": "Return every 5 elements of xs starting at index -6.",
+    "code": "def solve(xs):\n    return xs[-6::5]",
+    "passed": true,
+    "n": 13,
+    "wrong": 0,
+    "loss": 0.0003510488022584468
+   },
+   {
+    "id": "any12",
+    "task": "Check if any elements of a are divisible by 3.",
+    "code": "def solve(a):\n    return any(x % 3 == 0 for x in a)",
+    "passed": true,
+    "n": 17,
+    "wrong": 0,
+    "loss": 0.0003351829946041107
+   },
+   {
+    "id": "any24",
+    "task": "Check if any elements of items are divisible by 7.",
+    "code": "def solve(items):\n    return any(x % 7 == 0 for x in items)",
+    "passed": true,
+    "n": 17,
+    "wrong": 0,
+    "loss": 0.00032268022187054157
+   },
+   {
+    "id": "(1, 5, True)",
+    "task": "Return every 5 elements of data starting at index -1.",
+    "code": "def solve(data):\n    return data[-1::5]",
+    "passed": true,
+    "n": 13,
+    "wrong": 0,
+    "loss": 0.0002934709773398936
+   },
+   {
+    "id": "plus(9, 11)",
+    "task": "Multiply n by 9 then add 11.",
+    "code": "def solve(n):\n    return n * 9 + 11",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 0.0002656842698343098
+   },
+   {
+    "id": "all9",
+    "task": "Check if all elements of values are divisible by 2.",
+    "code": "def solve(values):\n    return all(x % 2 == 0 for x in values)",
+    "passed": true,
+    "n": 17,
+    "wrong": 0,
+    "loss": 0.00024830494658090174
+   },
+   {
+    "id": "list-14-22",
+    "task": "Return a list of values times 5 for elements of items that are greater than 7.",
+    "code": "def solve(items):\n    return [x * 5 for x in items if x > 7]",
+    "passed": true,
+    "n": 18,
+    "wrong": 0,
+    "loss": 0.00024613839923404157
+   },
+   {
+    "id": "sum-2-11",
+    "task": "Return the sum of absolute values for elements of data that are less than 3.",
+    "code": "def solve(data):\n    return sum(abs(x) for x in data if x < 3)",
+    "passed": true,
+    "n": 20,
+    "wrong": 0,
+    "loss": 0.00023900473024696112
+   },
+   {
+    "id": "(3, 7, False)",
+    "task": "Return every 7 elements of items starting at index 3.",
+    "code": "def solve(items):\n    return items[3::7]",
+    "passed": true,
+    "n": 12,
+    "wrong": 0,
+    "loss": 0.00023840938229113817
+   },
+   {
+    "id": "count16",
+    "task": "Count elements of xs that are greater than 5.",
+    "code": "def solve(xs):\n    return sum(1 for x in xs if x > 5)",
+    "passed": true,
+    "n": 17,
+    "wrong": 0,
+    "loss": 0.00020728926756419241
+   },
+   {
+    "id": "(1, 7, True)",
+    "task": "Return every 7 elements of xs starting at index -1.",
+    "code": "def solve(xs):\n    return xs[-1::7]",
+    "passed": true,
+    "n": 13,
+    "wrong": 0,
+    "loss": 0.0001970468001672998
+   },
+   {
+    "id": "(4, 5, False)",
+    "task": "Return every 5 elements of values starting at index 4.",
+    "code": "def solve(values):\n    return values[4::5]",
+    "passed": true,
+    "n": 12,
+    "wrong": 0,
+    "loss": 0.00015794794308021665
+   },
+   {
+    "id": "loop-2-1",
+    "task": "Use a loop to sum absolute values for elements of a that are odd.",
+    "code": "def solve(a):\n    total = 0\n    for x in a:\n        if x % 2 != 0:\n            total += abs(x)\n    return total",
+    "passed": true,
+    "n": 31,
+    "wrong": 0,
+    "loss": 0.00013339069846551865
+   },
+   {
+    "id": "(9, 5, True)",
+    "task": "Return every 5 elements of a starting at index -9.",
+    "code": "def solve(a):\n    return a[-9::5]",
+    "passed": true,
+    "n": 13,
+    "wrong": 0,
+    "loss": 0.00013243935245554894
+   },
+   {
+    "id": "any28",
+    "task": "Check if any elements of items are greater than 9.",
+    "code": "def solve(items):\n    return any(x > 9 for x in items)",
+    "passed": true,
+    "n": 15,
+    "wrong": 0,
+    "loss": 0.00012123431952204555
+   },
+   {
+    "id": "sum-2-15",
+    "task": "Return the sum of absolute values for elements of nums that are divisible by 4.",
+    "code": "def solve(nums):\n    return sum(abs(x) for x in nums if x % 4 == 0)",
+    "passed": true,
+    "n": 22,
+    "wrong": 0,
+    "loss": 0.00011920551332877949
+   },
+   {
+    "id": "loop-2-22",
+    "task": "Use a loop to sum absolute values for elements of values that are greater than 7.",
+    "code": "def solve(values):\n    total = 0\n    for x in values:\n        if x > 7:\n            total += abs(x)\n    return total",
+    "passed": true,
+    "n": 29,
+    "wrong": 0,
+    "loss": 0.00011908667511306703
+   },
+   {
+    "id": "loop-13-23",
+    "task": "Use a loop to sum values plus 5 for elements of data that are less than 7.",
+    "code": "def solve(data):\n    total = 0\n    for x in data:\n        if x < 7:\n            total += x + 5\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 0.00011801287473645061
+   },
+   {
+    "id": "minus(11, 5)",
+    "task": "Multiply number by 11 then subtract 5.",
+    "code": "def solve(number):\n    return number * 11 - 5",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 0.00011765469389501959
+   },
+   {
+    "id": "minus(3, 12)",
+    "task": "Multiply val by 3 then subtract 12.",
+    "code": "def solve(val):\n    return val * 3 - 12",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 0.00011729805555660278
+   },
+   {
+    "id": "list-16-30",
+    "task": "Return a list of values times 6 for elements of data that are divisible by 9.",
+    "code": "def solve(data):\n    return [x * 6 for x in data if x % 9 == 0]",
+    "passed": true,
+    "n": 20,
+    "wrong": 0,
+    "loss": 0.00011610540968831629
+   },
+   {
+    "id": "loop-8-2",
+    "task": "Use a loop to sum values times 2 for elements of a that are positive.",
+    "code": "def solve(a):\n    total = 0\n    for x in a:\n        if x > 0:\n            total += x * 2\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 0.00010442337224958465
+   },
+   {
+    "id": "any19",
+    "task": "Check if any elements of items are greater than 6.",
+    "code": "def solve(items):\n    return any(x > 6 for x in items)",
+    "passed": true,
+    "n": 15,
+    "wrong": 0,
+    "loss": 9.78689276962541e-05
+   },
+   {
+    "id": "list-13-30",
+    "task": "Return a list of values plus 5 for elements of a that are divisible by 9.",
+    "code": "def solve(a):\n    return [x + 5 for x in a if x % 9 == 0]",
+    "passed": true,
+    "n": 20,
+    "wrong": 0,
+    "loss": 9.596132440492511e-05
+   },
+   {
+    "id": "all21",
+    "task": "Check if all elements of data are divisible by 6.",
+    "code": "def solve(data):\n    return all(x % 6 == 0 for x in data)",
+    "passed": true,
+    "n": 17,
+    "wrong": 0,
+    "loss": 9.035969560500234e-05
+   },
+   {
+    "id": "list-2-19",
+    "task": "Return a list of absolute values for elements of xs that are greater than 6.",
+    "code": "def solve(xs):\n    return [abs(x) for x in xs if x > 6]",
+    "passed": true,
+    "n": 19,
+    "wrong": 0,
+    "loss": 8.833265746943653e-05
+   },
+   {
+    "id": "count17",
+    "task": "Count elements of items that are less than 5.",
+    "code": "def solve(items):\n    return sum(1 for x in items if x < 5)",
+    "passed": true,
+    "n": 17,
+    "wrong": 0,
+    "loss": 7.20015013939701e-05
+   },
+   {
+    "id": "plus(2, 8)",
+    "task": "Multiply number by 2 then add 8.",
+    "code": "def solve(number):\n    return number * 2 + 8",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 7.116670167306438e-05
+   },
+   {
+    "id": "loop-2-8",
+    "task": "Use a loop to sum absolute values for elements of nums that are less than 2.",
+    "code": "def solve(nums):\n    total = 0\n    for x in nums:\n        if x < 2:\n            total += abs(x)\n    return total",
+    "passed": true,
+    "n": 29,
+    "wrong": 0,
+    "loss": 6.878301064716652e-05
+   },
+   {
+    "id": "minus(12, 4)",
+    "task": "Multiply val by 12 then subtract 4.",
+    "code": "def solve(val):\n    return val * 12 - 4",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 5.9365447668824345e-05
+   },
+   {
+    "id": "sum-19-18",
+    "task": "Return the sum of values plus 8 for elements of items that are divisible by 5.",
+    "code": "def solve(items):\n    return sum(x + 8 for x in items if x % 5 == 0)",
+    "passed": true,
+    "n": 21,
+    "wrong": 0,
+    "loss": 4.744485340779647e-05
+   },
+   {
+    "id": "sum-16-25",
+    "task": "Return the sum of values times 6 for elements of items that are greater than 8.",
+    "code": "def solve(items):\n    return sum(x * 6 for x in items if x > 8)",
+    "passed": true,
+    "n": 19,
+    "wrong": 0,
+    "loss": 4.577571962727234e-05
+   },
+   {
+    "id": "plus(8, 7)",
+    "task": "Multiply number by 8 then add 7.",
+    "code": "def solve(number):\n    return number * 8 + 7",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 4.5537501137005165e-05
+   },
+   {
+    "id": "minus(1, 2)",
+    "task": "Multiply a by 1 then subtract 2.",
+    "code": "def solve(a):\n    return a * 1 - 2",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 4.4702537707053125e-05
+   },
+   {
+    "id": "minus(4, 8)",
+    "task": "Multiply val by 4 then subtract 8.",
+    "code": "def solve(val):\n    return val * 4 - 8",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 4.339172301115468e-05
+   },
+   {
+    "id": "loop-19-11",
+    "task": "Use a loop to sum values plus 8 for elements of xs that are less than 3.",
+    "code": "def solve(xs):\n    total = 0\n    for x in xs:\n        if x < 3:\n            total += x + 8\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 3.5524157283362e-05
+   },
+   {
+    "id": "list-8-23",
+    "task": "Return a list of values times 2 for elements of values that are less than 7.",
+    "code": "def solve(values):\n    return [x * 2 for x in values if x < 7]",
+    "passed": true,
+    "n": 18,
+    "wrong": 0,
+    "loss": 3.266299972892739e-05
+   },
+   {
+    "id": "list-9-27",
+    "task": "Return a list of values plus 3 for elements of xs that are divisible by 8.",
+    "code": "def solve(xs):\n    return [x + 3 for x in xs if x % 8 == 0]",
+    "passed": true,
+    "n": 20,
+    "wrong": 0,
+    "loss": 3.13519049086608e-05
+   },
+   {
+    "id": "loop-6-29",
+    "task": "Use a loop to sum values times 1 for elements of nums that are less than 9.",
+    "code": "def solve(nums):\n    total = 0\n    for x in nums:\n        if x < 9:\n            total += x * 1\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 3.123264468740672e-05
+   },
+   {
+    "id": "sum-19-25",
+    "task": "Return the sum of values plus 8 for elements of values that are greater than 8.",
+    "code": "def solve(values):\n    return sum(x + 8 for x in values if x > 8)",
+    "passed": true,
+    "n": 19,
+    "wrong": 0,
+    "loss": 3.0040555429877713e-05
+   },
+   {
+    "id": "list-4-0",
+    "task": "Return a list of negatives for elements of items that are even.",
+    "code": "def solve(items):\n    return [-x for x in items if x % 2 == 0]",
+    "passed": true,
+    "n": 19,
+    "wrong": 0,
+    "loss": 2.74180401902413e-05
+   },
+   {
+    "id": "loop-1-17",
+    "task": "Use a loop to sum squares for elements of xs that are less than 5.",
+    "code": "def solve(xs):\n    total = 0\n    for x in xs:\n        if x < 5:\n            total += x * x\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 2.694123213586863e-05
+   },
+   {
+    "id": "sum-11-24",
+    "task": "Return the sum of values plus 4 for elements of a that are divisible by 7.",
+    "code": "def solve(a):\n    return sum(x + 4 for x in a if x % 7 == 0)",
+    "passed": true,
+    "n": 21,
+    "wrong": 0,
+    "loss": 2.6821937353815883e-05
+   },
+   {
+    "id": "minus(10, 1)",
+    "task": "Multiply n by 10 then subtract 1.",
+    "code": "def solve(n):\n    return n * 10 - 1",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 2.6583511498756707e-05
+   },
+   {
+    "id": "loop-12-17",
+    "task": "Use a loop to sum values times 4 for elements of items that are less than 5.",
+    "code": "def solve(items):\n    total = 0\n    for x in items:\n        if x < 5:\n            total += x * 4\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 2.6464349502930418e-05
+   },
+   {
+    "id": "list-18-20",
+    "task": "Return a list of values times 7 for elements of data that are less than 6.",
+    "code": "def solve(data):\n    return [x * 7 for x in data if x < 6]",
+    "passed": true,
+    "n": 18,
+    "wrong": 0,
+    "loss": 2.109995693899691e-05
+   },
+   {
+    "id": "sum-7-30",
+    "task": "Return the sum of values plus 2 for elements of a that are divisible by 9.",
+    "code": "def solve(a):\n    return sum(x + 2 for x in a if x % 9 == 0)",
+    "passed": true,
+    "n": 21,
+    "wrong": 0,
+    "loss": 2.098070217471104e-05
+   },
+   {
+    "id": "loop-5-26",
+    "task": "Use a loop to sum values plus 1 for elements of nums that are less than 8.",
+    "code": "def solve(nums):\n    total = 0\n    for x in nums:\n        if x < 8:\n            total += x + 1\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 2.026554284384474e-05
+   },
+   {
+    "id": "sum-7-6",
+    "task": "Return the sum of values plus 2 for elements of nums that are nonpositive.",
+    "code": "def solve(nums):\n    return sum(x + 2 for x in nums if x <= 0)",
+    "passed": true,
+    "n": 19,
+    "wrong": 0,
+    "loss": 2.0027075152029283e-05
+   },
+   {
+    "id": "minus(6, 5)",
+    "task": "Multiply a by 6 then subtract 5.",
+    "code": "def solve(a):\n    return a * 6 - 5",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 1.8477334378985688e-05
+   },
+   {
+    "id": "list-5-29",
+    "task": "Return a list of values plus 1 for elements of nums that are less than 9.",
+    "code": "def solve(nums):\n    return [x + 1 for x in nums if x < 9]",
+    "passed": true,
+    "n": 18,
+    "wrong": 0,
+    "loss": 1.835812690842431e-05
+   },
+   {
+    "id": "sum-15-10",
+    "task": "Return the sum of values plus 6 for elements of nums that are greater than 3.",
+    "code": "def solve(nums):\n    return sum(x + 6 for x in nums if x > 3)",
+    "passed": true,
+    "n": 19,
+    "wrong": 0,
+    "loss": 1.7881337043945678e-05
+   },
+   {
+    "id": "count9",
+    "task": "Count elements of nums that are divisible by 2.",
+    "code": "def solve(nums):\n    return sum(1 for x in nums if x % 2 == 0)",
+    "passed": true,
+    "n": 19,
+    "wrong": 0,
+    "loss": 1.5497158528887667e-05
+   },
+   {
+    "id": "loop-10-17",
+    "task": "Use a loop to sum values times 3 for elements of items that are less than 5.",
+    "code": "def solve(items):\n    total = 0\n    for x in items:\n        if x < 5:\n            total += x * 3\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 1.3947469597042073e-05
+   },
+   {
+    "id": "list-20-19",
+    "task": "Return a list of values times 8 for elements of values that are greater than 6.",
+    "code": "def solve(values):\n    return [x * 8 for x in values if x > 6]",
+    "passed": true,
+    "n": 18,
+    "wrong": 0,
+    "loss": 1.3589833542937413e-05
+   },
+   {
+    "id": "sum-16-21",
+    "task": "Return the sum of values times 6 for elements of values that are divisible by 6.",
+    "code": "def solve(values):\n    return sum(x * 6 for x in values if x % 6 == 0)",
+    "passed": true,
+    "n": 21,
+    "wrong": 0,
+    "loss": 1.3351417692319956e-05
+   },
+   {
+    "id": "sum-15-1",
+    "task": "Return the sum of values plus 6 for elements of values that are odd.",
+    "code": "def solve(values):\n    return sum(x + 6 for x in values if x % 2 != 0)",
+    "passed": true,
+    "n": 21,
+    "wrong": 0,
+    "loss": 1.251696448889561e-05
+   },
+   {
+    "id": "loop-16-8",
+    "task": "Use a loop to sum values times 6 for elements of data that are less than 2.",
+    "code": "def solve(data):\n    total = 0\n    for x in data:\n        if x < 2:\n            total += x * 6\n    return total",
+    "passed": true,
+    "n": 28,
+    "wrong": 0,
+    "loss": 1.2159337529737968e-05
+   },
+   {
+    "id": "list-7-17",
+    "task": "Return a list of values plus 2 for elements of items that are less than 5.",
+    "code": "def solve(items):\n    return [x + 2 for x in items if x < 5]",
+    "passed": true,
+    "n": 18,
+    "wrong": 0,
+    "loss": 1.1801696018665098e-05
+   },
+   {
+    "id": "minus(9, 7)",
+    "task": "Multiply x by 9 then subtract 7.",
+    "code": "def solve(x):\n    return x * 9 - 7",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 1.1205647751921788e-05
+   },
+   {
+    "id": "list-6-20",
+    "task": "Return a list of values times 1 for elements of nums that are less than 6.",
+    "code": "def solve(nums):\n    return [x * 1 for x in nums if x < 6]",
+    "passed": true,
+    "n": 18,
+    "wrong": 0,
+    "loss": 5.364410299080191e-06
+   },
+   {
+    "id": "minus(2, 9)",
+    "task": "Multiply x by 2 then subtract 9.",
+    "code": "def solve(x):\n    return x * 2 - 9",
+    "passed": true,
+    "n": 10,
+    "wrong": 0,
+    "loss": 5.245201464276761e-06
+   },
+   {
+    "id": "sum-6-4",
+    "task": "Return the sum of values times 1 for elements of a that are nonzero.",
+    "code": "def solve(a):\n    return sum(x * 1 for x in a if x != 0)",
+    "passed": true,
+    "n": 19,
+    "wrong": 0,
+    "loss": 3.933904281439027e-06
+   }
+  ],
+  "cpu_replay": {
+   "controlled": [
+    204,
+    204
+   ],
+   "mbpp": [
+    126,
+    126
+   ],
+   "reworded": [
+    204,
+    204
+   ]
+  }
+ }
+}

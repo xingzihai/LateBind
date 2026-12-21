@@ -1,0 +1,563 @@
+{
+  "harness": "04876f903079a0a36f28466823363d6f4896ac7c4346bb0e4f6c33d5a7d553c2",
+  "dev": "e01f986613ea5a4c9aaaec5d273b4ff65bd562684752ce76b6dec692f09d54e9",
+  "extra": "351e316ce7d35cae72ba45b6de53ed17199dc2116ce0afb8d9e90c35db1ab3c3",
+  "sources": {
+    "span-dev-snapshot-5001746": {
+      "sha256": "542e1d51e2352297019ab94e13de679c61322e387353032cdba8e1f441705961",
+      "results": {
+        "iid": {
+          "n": 32,
+          "late": {
+            "ok": 32,
+            "reasons": {
+              "pass": 32
+            },
+            "passed": 512,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 32,
+            "reasons": {
+              "pass": 32
+            },
+            "passed": 512,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 32,
+          "neither": 0
+        },
+        "rename": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 21,
+              "syntax": 11
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 30
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 31,
+              "syntax": 1
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "rewrite": {
+          "n": 32,
+          "late": {
+            "ok": 20,
+            "reasons": {
+              "pass": 20,
+              "syntax": 3,
+              "wrong": 9
+            },
+            "passed": 366,
+            "cases": 512,
+            "eos": 30
+          },
+          "transformer": {
+            "ok": 19,
+            "reasons": {
+              "pass": 19,
+              "NameError": 4,
+              "wrong": 8,
+              "TypeError": 1
+            },
+            "passed": 356,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 15,
+          "neither": 8
+        },
+        "composition": {
+          "n": 32,
+          "late": {
+            "ok": 32,
+            "reasons": {
+              "pass": 32
+            },
+            "passed": 512,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 30,
+            "reasons": {
+              "pass": 30,
+              "wrong": 2
+            },
+            "passed": 490,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 30,
+          "neither": 0
+        },
+        "family": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 9,
+              "syntax": 12,
+              "NameError": 8,
+              "AttributeError": 1,
+              "IndexError": 1,
+              "UnboundLocalError": 1
+            },
+            "passed": 9,
+            "cases": 512,
+            "eos": 31
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 11,
+              "syntax": 13,
+              "ZeroDivisionError": 3,
+              "IndexError": 4,
+              "NameError": 1
+            },
+            "passed": 10,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        }
+      }
+    },
+    "span-regression-snapshot-5001746": {
+      "sha256": "bf147484fe39975a55cc27e78d05ec77ab9b9a0f13bc283f0203294364ac374f",
+      "results": {
+        "A": {
+          "n": 32,
+          "late": {
+            "ok": 7,
+            "reasons": {
+              "pass": 7,
+              "wrong": 20,
+              "NameError": 2,
+              "syntax": 2,
+              "TypeError": 1
+            },
+            "passed": 335,
+            "cases": 1024,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 13,
+            "reasons": {
+              "pass": 13,
+              "wrong": 19
+            },
+            "passed": 571,
+            "cases": 1024,
+            "eos": 32
+          },
+          "both": 5,
+          "neither": 17
+        },
+        "B": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 32
+            },
+            "passed": 188,
+            "cases": 1024,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 32
+            },
+            "passed": 252,
+            "cases": 1024,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "C": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 22,
+              "NameError": 3,
+              "UnboundLocalError": 2,
+              "IndexError": 1,
+              "syntax": 3,
+              "TimeoutError": 1
+            },
+            "passed": 74,
+            "cases": 1024,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 22,
+              "TypeError": 3,
+              "NameError": 3,
+              "IndexError": 1,
+              "AttributeError": 1,
+              "syntax": 2
+            },
+            "passed": 68,
+            "cases": 1024,
+            "eos": 30
+          },
+          "both": 0,
+          "neither": 32
+        }
+      }
+    },
+    "candidate-names-snapshot-5001746": {
+      "sha256": "560197d23004e0df4065e83bb076821c2a923b4d0d05a9ea895a807cb39c5674",
+      "results": {
+        "name_seq": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "name_z": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "name_q": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "name_buffer": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "syntax": 4,
+              "NameError": 28
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 31
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 25,
+              "syntax": 7
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 25
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "name_raw_items": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "syntax": 17,
+              "NameError": 15
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 29,
+              "TypeError": 1,
+              "syntax": 2
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "name_input_vals": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        }
+      }
+    },
+    "span-names-snapshot-5001746": {
+      "sha256": "7c12f3a1d8873ec83f825dcb9e90f798a472cdb5d5025db936b997b02bcdbe47",
+      "results": {
+        "name_seq": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "name_z": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "name_q": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "name_buffer": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 25,
+              "syntax": 7
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 25
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "name_raw_items": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 29,
+              "TypeError": 1,
+              "syntax": 2
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "name_input_vals": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 26,
+              "syntax": 6
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 32
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        }
+      }
+    }
+  },
+  "traffic": {
+    "late30": {
+      "correct": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "correct_per_s": 769.6121341051669
+    },
+    "span31": {
+      "correct": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "correct_per_s": 765.2386237655703
+    },
+    "transformer": {
+      "correct": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "correct_per_s": 648.4801833190861
+    }
+  }
+}

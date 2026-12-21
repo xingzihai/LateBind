@@ -1,0 +1,66 @@
+{
+  "stats": {
+    "oci": {
+      "rows": 12827,
+      "inputs": 1707404,
+      "answers": 987542
+    },
+    "mix": {
+      "rows": 66736,
+      "inputs": 3319008,
+      "answers": 1432468
+    },
+    "mbpp": {
+      "rows": 466,
+      "inputs": 31104,
+      "answers": 16370
+    },
+    "pairs": {
+      "rows": 560,
+      "inputs": 42964,
+      "answers": 16584
+    },
+    "strides": {
+      "rows": 8192,
+      "inputs": 534528,
+      "answers": 210944
+    },
+    "educational": {
+      "rows": 14812,
+      "inputs": 1746350,
+      "answers": 988522
+    },
+    "wording": {
+      "rows": 33344,
+      "inputs": 2064508,
+      "answers": 795536
+    },
+    "parts": {
+      "rows": 720,
+      "inputs": 39210,
+      "answers": 17250
+    },
+    "newdata": {
+      "rows": 6350,
+      "inputs": 409077,
+      "answers": 247678
+    }
+  },
+  "parent": "eac8749ad34a6f1bb631354e140c875a8dd0902562ee863e64236d7e23ed45ef",
+  "sources": {
+    "wording": 33344,
+    "parts": 720,
+    "spp": 4681,
+    "bigcode": 48,
+    "tiny": 1621
+  },
+  "hashes": {
+    "additions.jsonl": "3acf7037a5e90e831eea46874078942c2f0e782b0b7e448400b20273f482cff8",
+    "approved.jsonl": "3c243146b780bccb663570be73f7e7e09c20718ab3918b8b9f62dcf2016a7594",
+    "batches.jsonl": "86aa1e6c084861349c1742918f6bf3d184517ffecea6f2b79fd24413ede6923b",
+    "external.jsonl": "d48581563929a9485df92692159a86e909836c143cb2cc5726150ba0f039412f",
+    "parts.jsonl": "bdce476ca5dd666b6b3864806d390821ed45c5f1f716aa948a6acb45a4dd8d29",
+    "tiny-verified.jsonl": "2baa480d9069c6d1daccaa1fa0f2db4352c68b719aceeea95b5ec62539784d60",
+    "vocab.json": "8add83bc60dd0005ff014d2ca72d0a7d90620f78618efeef18579fdf92a2388e"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "iid": {
+    "rows": 32,
+    "bases": 32,
+    "late": {
+      "token_loss": 1.9801462221749222,
+      "mean_task_loss": 1.9476187092407864
+    },
+    "transformer": {
+      "token_loss": 1.8113222580921802,
+      "mean_task_loss": 1.7803532217774733
+    }
+  },
+  "shift": {
+    "rows": 64,
+    "bases": 32,
+    "late": {
+      "token_loss": 2.088130482830972,
+      "mean_task_loss": 2.039560523118539
+    },
+    "transformer": {
+      "token_loss": 1.9457612989390698,
+      "mean_task_loss": 1.8895966199561258
+    }
+  },
+  "composition": {
+    "rows": 32,
+    "bases": 32,
+    "late": {
+      "token_loss": 2.073498847822076,
+      "mean_task_loss": 2.073381387552195
+    },
+    "transformer": {
+      "token_loss": 2.2157887497993363,
+      "mean_task_loss": 2.2268493262100675
+    }
+  },
+  "family": {
+    "rows": 32,
+    "bases": 32,
+    "late": {
+      "token_loss": 1.5795292480319154,
+      "mean_task_loss": 1.581346650673793
+    },
+    "transformer": {
+      "token_loss": 1.8559796342662735,
+      "mean_task_loss": 1.8554508719077476
+    }
+  }
+}

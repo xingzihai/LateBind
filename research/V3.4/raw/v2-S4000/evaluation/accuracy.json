@@ -1,0 +1,502 @@
+{
+ "controlled": {
+  "late": {
+   "n": 204,
+   "passed": 202,
+   "syntax": 204,
+   "eos": 204,
+   "tests": 1812,
+   "correct": 1806,
+   "exact": 202,
+   "reasons": {
+    "pass": 202,
+    "wrong": 2
+   }
+  },
+  "transformer": {
+   "n": 204,
+   "passed": 203,
+   "syntax": 204,
+   "eos": 204,
+   "tests": 1812,
+   "correct": 1811,
+   "exact": 203,
+   "reasons": {
+    "pass": 203,
+    "wrong": 1
+   }
+  },
+  "no_read": {
+   "n": 204,
+   "passed": 109,
+   "syntax": 204,
+   "eos": 204,
+   "tests": 1812,
+   "correct": 1279,
+   "exact": 107,
+   "reasons": {
+    "pass": 109,
+    "wrong": 72,
+    "NameError": 23
+   }
+  },
+  "delta_pp": [
+   -0.49,
+   -2.45,
+   0.98
+  ],
+  "late_only": 1,
+  "transformer_only": 2
+ },
+ "reworded": {
+  "late": {
+   "n": 204,
+   "passed": 154,
+   "syntax": 194,
+   "eos": 204,
+   "tests": 1812,
+   "correct": 1491,
+   "exact": 152,
+   "reasons": {
+    "pass": 154,
+    "restricted": 1,
+    "TypeError": 4,
+    "wrong": 33,
+    "syntax": 10,
+    "NameError": 1,
+    "UnboundLocalError": 1
+   }
+  },
+  "transformer": {
+   "n": 204,
+   "passed": 128,
+   "syntax": 201,
+   "eos": 204,
+   "tests": 1812,
+   "correct": 1405,
+   "exact": 128,
+   "reasons": {
+    "pass": 128,
+    "wrong": 72,
+    "syntax": 3,
+    "NameError": 1
+   }
+  },
+  "no_read": {
+   "n": 204,
+   "passed": 89,
+   "syntax": 190,
+   "eos": 203,
+   "tests": 1812,
+   "correct": 1101,
+   "exact": 86,
+   "reasons": {
+    "pass": 89,
+    "wrong": 78,
+    "NameError": 18,
+    "syntax": 14,
+    "AttributeError": 3,
+    "TypeError": 2
+   }
+  },
+  "delta_pp": [
+   12.75,
+   5.88,
+   20.1
+  ],
+  "late_only": 42,
+  "transformer_only": 16
+ },
+ "mbpp": {
+  "late": {
+   "n": 126,
+   "passed": 3,
+   "syntax": 90,
+   "eos": 122,
+   "tests": 378,
+   "correct": 18,
+   "exact": 2,
+   "reasons": {
+    "NameError": 26,
+    "wrong": 40,
+    "syntax": 36,
+    "TypeError": 15,
+    "UnboundLocalError": 3,
+    "restricted": 1,
+    "IndexError": 1,
+    "pass": 3,
+    "ValueError": 1
+   }
+  },
+  "transformer": {
+   "n": 126,
+   "passed": 3,
+   "syntax": 92,
+   "eos": 123,
+   "tests": 378,
+   "correct": 23,
+   "exact": 3,
+   "reasons": {
+    "NameError": 29,
+    "syntax": 34,
+    "wrong": 43,
+    "pass": 3,
+    "TypeError": 13,
+    "UnboundLocalError": 1,
+    "ValueError": 3
+   }
+  },
+  "no_read": {
+   "n": 126,
+   "passed": 2,
+   "syntax": 91,
+   "eos": 121,
+   "tests": 378,
+   "correct": 14,
+   "exact": 2,
+   "reasons": {
+    "syntax": 35,
+    "NameError": 47,
+    "wrong": 32,
+    "restricted": 2,
+    "TypeError": 7,
+    "UnboundLocalError": 1,
+    "pass": 2
+   }
+  },
+  "delta_pp": [
+   0,
+   -2.38,
+   2.38
+  ],
+  "late_only": 1,
+  "transformer_only": 1
+ },
+ "list": {
+  "late": {
+   "n": 40,
+   "passed": 40,
+   "syntax": 40,
+   "eos": 40,
+   "tests": 360,
+   "correct": 360,
+   "exact": 40,
+   "reasons": {
+    "pass": 40
+   }
+  },
+  "transformer": {
+   "n": 40,
+   "passed": 40,
+   "syntax": 40,
+   "eos": 40,
+   "tests": 360,
+   "correct": 360,
+   "exact": 40,
+   "reasons": {
+    "pass": 40
+   }
+  },
+  "no_read": {
+   "n": 40,
+   "passed": 14,
+   "syntax": 40,
+   "eos": 40,
+   "tests": 360,
+   "correct": 199,
+   "exact": 14,
+   "reasons": {
+    "pass": 14,
+    "wrong": 17,
+    "NameError": 9
+   }
+  },
+  "delta_pp": [
+   0,
+   0,
+   0
+  ],
+  "late_only": 0,
+  "transformer_only": 0
+ },
+ "sum": {
+  "late": {
+   "n": 40,
+   "passed": 40,
+   "syntax": 40,
+   "eos": 40,
+   "tests": 360,
+   "correct": 360,
+   "exact": 40,
+   "reasons": {
+    "pass": 40
+   }
+  },
+  "transformer": {
+   "n": 40,
+   "passed": 40,
+   "syntax": 40,
+   "eos": 40,
+   "tests": 360,
+   "correct": 360,
+   "exact": 40,
+   "reasons": {
+    "pass": 40
+   }
+  },
+  "no_read": {
+   "n": 40,
+   "passed": 17,
+   "syntax": 40,
+   "eos": 40,
+   "tests": 360,
+   "correct": 244,
+   "exact": 16,
+   "reasons": {
+    "pass": 17,
+    "wrong": 22,
+    "NameError": 1
+   }
+  },
+  "delta_pp": [
+   0,
+   0,
+   0
+  ],
+  "late_only": 0,
+  "transformer_only": 0
+ },
+ "loop": {
+  "late": {
+   "n": 40,
+   "passed": 40,
+   "syntax": 40,
+   "eos": 40,
+   "tests": 360,
+   "correct": 360,
+   "exact": 40,
+   "reasons": {
+    "pass": 40
+   }
+  },
+  "transformer": {
+   "n": 40,
+   "passed": 40,
+   "syntax": 40,
+   "eos": 40,
+   "tests": 360,
+   "correct": 360,
+   "exact": 40,
+   "reasons": {
+    "pass": 40
+   }
+  },
+  "no_read": {
+   "n": 40,
+   "passed": 11,
+   "syntax": 40,
+   "eos": 40,
+   "tests": 360,
+   "correct": 199,
+   "exact": 11,
+   "reasons": {
+    "wrong": 23,
+    "NameError": 6,
+    "pass": 11
+   }
+  },
+  "delta_pp": [
+   0,
+   0,
+   0
+  ],
+  "late_only": 0,
+  "transformer_only": 0
+ },
+ "slice": {
+  "late": {
+   "n": 24,
+   "passed": 24,
+   "syntax": 24,
+   "eos": 24,
+   "tests": 240,
+   "correct": 240,
+   "exact": 24,
+   "reasons": {
+    "pass": 24
+   }
+  },
+  "transformer": {
+   "n": 24,
+   "passed": 24,
+   "syntax": 24,
+   "eos": 24,
+   "tests": 240,
+   "correct": 240,
+   "exact": 24,
+   "reasons": {
+    "pass": 24
+   }
+  },
+  "no_read": {
+   "n": 24,
+   "passed": 16,
+   "syntax": 24,
+   "eos": 24,
+   "tests": 240,
+   "correct": 201,
+   "exact": 16,
+   "reasons": {
+    "pass": 16,
+    "wrong": 6,
+    "NameError": 2
+   }
+  },
+  "delta_pp": [
+   0,
+   0,
+   0
+  ],
+  "late_only": 0,
+  "transformer_only": 0
+ },
+ "string": {
+  "late": {
+   "n": 12,
+   "passed": 12,
+   "syntax": 12,
+   "eos": 12,
+   "tests": 108,
+   "correct": 108,
+   "exact": 12,
+   "reasons": {
+    "pass": 12
+   }
+  },
+  "transformer": {
+   "n": 12,
+   "passed": 12,
+   "syntax": 12,
+   "eos": 12,
+   "tests": 108,
+   "correct": 108,
+   "exact": 12,
+   "reasons": {
+    "pass": 12
+   }
+  },
+  "no_read": {
+   "n": 12,
+   "passed": 12,
+   "syntax": 12,
+   "eos": 12,
+   "tests": 108,
+   "correct": 108,
+   "exact": 12,
+   "reasons": {
+    "pass": 12
+   }
+  },
+  "delta_pp": [
+   0,
+   0,
+   0
+  ],
+  "late_only": 0,
+  "transformer_only": 0
+ },
+ "predicate": {
+  "late": {
+   "n": 24,
+   "passed": 22,
+   "syntax": 24,
+   "eos": 24,
+   "tests": 216,
+   "correct": 210,
+   "exact": 22,
+   "reasons": {
+    "pass": 22,
+    "wrong": 2
+   }
+  },
+  "transformer": {
+   "n": 24,
+   "passed": 23,
+   "syntax": 24,
+   "eos": 24,
+   "tests": 216,
+   "correct": 215,
+   "exact": 23,
+   "reasons": {
+    "pass": 23,
+    "wrong": 1
+   }
+  },
+  "no_read": {
+   "n": 24,
+   "passed": 15,
+   "syntax": 24,
+   "eos": 24,
+   "tests": 216,
+   "correct": 160,
+   "exact": 14,
+   "reasons": {
+    "NameError": 5,
+    "pass": 15,
+    "wrong": 4
+   }
+  },
+  "delta_pp": [
+   -4.17,
+   -20.83,
+   8.33
+  ],
+  "late_only": 1,
+  "transformer_only": 2
+ },
+ "arithmetic": {
+  "late": {
+   "n": 24,
+   "passed": 24,
+   "syntax": 24,
+   "eos": 24,
+   "tests": 168,
+   "correct": 168,
+   "exact": 24,
+   "reasons": {
+    "pass": 24
+   }
+  },
+  "transformer": {
+   "n": 24,
+   "passed": 24,
+   "syntax": 24,
+   "eos": 24,
+   "tests": 168,
+   "correct": 168,
+   "exact": 24,
+   "reasons": {
+    "pass": 24
+   }
+  },
+  "no_read": {
+   "n": 24,
+   "passed": 24,
+   "syntax": 24,
+   "eos": 24,
+   "tests": 168,
+   "correct": 168,
+   "exact": 24,
+   "reasons": {
+    "pass": 24
+   }
+  },
+  "delta_pp": [
+   0,
+   0,
+   0
+  ],
+  "late_only": 0,
+  "transformer_only": 0
+ }
+}

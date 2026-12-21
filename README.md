@@ -1,10 +1,34 @@
 # LateBind
 
+[研究进度与复现入口](research/LATEST.md) · [V2 至 V3.4 研究报告](research/V3.4/REPORT.md) · [权重与断点](research/V3.4/DOWNLOADS.md)
+
 ## 本地接手项目 · V100 SXM2 16 GB
 
-[项目交接与研究目标](HANDOFF.md) · [新会话开场白](handoff/NEXT_SESSION.md) · [V100 操作手册](handoff/V100.md) · [Coder V3 与长期路线](handoff/ROADMAP.md) · [下载本分支完整项目](https://github.com/xingzihai/LateBind/archive/refs/heads/coder-v2.zip)
+[项目交接与研究目标](HANDOFF.md) · [V100 操作手册](handoff/V100.md) · [Coder V3 与长期路线](handoff/ROADMAP.md) · [V2 归档分支](https://github.com/xingzihai/LateBind/archive/refs/heads/coder-v2.zip)
 
-在完整的 `coder-v2` 分支根目录，用已有 CUDA 版 PyTorch 运行 `python -u handoff/preflight.py --device cuda --bench` 可以校验归档、用 V2 两套权重生成同题代码，并用新模型短测。V100 性能有待本地验证。现有正式数据来自 S4000。
+## LateBind-Coder V3.4 · 可核验的内部计划与 H3
+
+[三种子消融与长训结果](LateBind-Coder-V3/V34.md) · [1,542 条成对生成记录](LateBind-Coder-V3/results-v34/review.html) · [训练与复现](LateBind-Coder-V3/REPRODUCE34.md) · [本地推理](LateBind-Coder-V3/generate34.py)
+
+V100 上两版均为 7,137,920 参数，各训练 100,003,536 个有效输入 token。LateBind 与 Transformer 在四种新题面上分别通过 82/128 与 88/128，独立命题的 H3 均为 0/64。排除训练后发现的一条结构重叠题，两版仍为 0/63。128 路混合长度新题面每秒答对 361.4 与 310.1 题。三种子短训中，监督计划与原九槽版在新题面上通过总数持平。
+
+## LateBind-Coder V3.3 · 内部计划与改写
+
+[正式结果](LateBind-Coder-V3/V33.md) · [1,350 条提示的逐题查看器](LateBind-Coder-V3/results-v33/review.html) · [数据、训练与复测](LateBind-Coder-V3/REPRODUCE33.md) · [本地推理入口](LateBind-Coder-V3/generate33.py)
+
+V100 扩容后三种子短训，再用独立种子为两模型各训练 100,000,169 个有效输入，每版 7,137,920 参数。LateBind 和 Transformer 在三种新改写上分别通过 77/96 和 86/96，在 H2 跨族盲测中均为 0/64。128 路固定解码 21,124 / 17,399 token/s，独立的新名字组合题每秒答对 721 / 613 题。内部计划没有显示稳定的改写收益。
+
+## LateBind-Coder V3.2 · 1 亿 token
+
+[正式结果](LateBind-Coder-V3/V32.md) · [1,062 条提示的代码对照和曲线](LateBind-Coder-V3/results-v32/review.html) · [训练数据与复现](LateBind-Coder-V3/REPRODUCE32.md)
+
+三种子验证后，在 V100 上从头配对训练各 100,001,208 个有效输入，每版 7,137,920 参数。终点两版在新名与双参数换序测试均通过 32/32。跨族 H1 均为 0/48。128 路固定解码为 21,390 / 17,617 token/s，另测新名组合题的正确请求吞吐为 735 / 613 个/秒。
+
+## LateBind-Coder V3 · 500 万输入对照
+
+[生成代码、隔离单测和性能](LateBind-Coder-V3/FORMAL.md) · [训练加速与恢复](LateBind-Coder-V3/TRAINING.md) · [数据与复现](LateBind-Coder-V3/README.md) · [V100 自检](LateBind-Coder-V3/V100-R0.md)
+
+V100 SXM2 16 GB 上，LateBind V3.0、V3.1 和 Transformer 各有 7,137,920 个训练参数。未见组合开发集通过 32、32、30 题，共 32 题。三者在改名和跨族开发集均为 0/32。128 路固定解码约为 22,070、22,005、17,964 token/s。确定性配对训练采用共享临时显存的 CUDA Graphs 后，V3.1 同一轨迹的循环耗时从 213.7 秒降到 71.7 秒。单种子，H1 仍封存。
 
 ## LateBind-Coder V2 · Python 代码生成
 

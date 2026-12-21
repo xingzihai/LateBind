@@ -1,0 +1,23 @@
+{
+  "arm": "candidate",
+  "seed": 2702,
+  "tokens": 5500,
+  "batch_tokens": 2048,
+  "lr": 0.00065,
+  "interval": 1000000,
+  "precision": "fp32",
+  "device": "cpu",
+  "torch": "2.14.1+cpu",
+  "hardware": "CPU",
+  "python": "3.12.3",
+  "cuda": null,
+  "params": 7137920,
+  "data_id": "05018fc35fe09bf99824e1d647fc316da9aae1a1a6720abb4066f0accc5d78f4",
+  "pack_id": "2e4e7ffe457944eb705c81901830fb05084aeff66c7a59611f5294f33a8b10a7",
+  "code": {
+    "pair.py": "7cd5a432190a5aed5e975f11fbf3e820ef3a315e5f38181228492a7d54860a79",
+    "model.py": "7902a83c8399a772ecf8f49689c08b45530165265d331e52a89c7f195cef4d1d",
+    "dataset.py": "ab663675c228d6b55c65a68992efbb4b8ffb93c718c57f1e7dc8cfb126979ee5",
+    "train.py": "5c451e95d225c6e0bb719c2af88978f813db88dd489f52382fbeaa67580a7067"
+  }
+}

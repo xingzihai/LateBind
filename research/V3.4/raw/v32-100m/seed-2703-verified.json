@@ -1,0 +1,18 @@
+{
+  "steps": 1317,
+  "seen": 5000677,
+  "answers": 2471039,
+  "sources": {
+    "oci": 1269417,
+    "mix": 1232272,
+    "educational": 1260880,
+    "strides": 619080,
+    "mbpp": 303261,
+    "pairs": 315767
+  },
+  "snapshots": [
+    5000677
+  ],
+  "local_lr_max_ulp": 1.0,
+  "local_lr_roundoff": 2
+}

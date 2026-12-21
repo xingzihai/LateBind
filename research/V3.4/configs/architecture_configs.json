@@ -1,0 +1,17 @@
+{
+  "experiments": "training_runs.json",
+  "common": {"vocab":2444,"position_limit":2048,"width":320,"layers":5,"heads":5,"head_width":64,"ffn":1344,"activation":"GELU(tanh)","norm":"pre-LayerNorm eps=1e-5","bias_linear":false,"dropout":0,"rope_base":10000,"tied_output":true,"trainable":7137920},
+  "parameters_each": {"embedding":782080,"ffn_total":4300800,"block_norms":6400,"final_norm":640,"mixer_plus_binding_total":2048000},
+  "transformer":{"all_versions":true,"full_causal_layers_1based":[1,2,3,4,5],"attention_total":2048000,"kv_bytes_per_token_fp32":12800},
+  "late":{"local_layers_1based":[1,4],"window_including_self":64,"recurrent_layers_1based":[2,3,5],"decay":[0.15,0.48,0.72,0.86,0.94],"learnable_decay":false,"local_total":819200,"recurrence_total":921600,"binding_total":307200,"extract_after_layer":2,"read_after_layer":5,"slot_is_key_and_value":true},
+  "versions":{
+    "2":{"slots":9,"binding":"tail","codec":"Codec","steady_tensor_KiB_fp32":335},
+    "3.0":{"slots":9,"binding":"tail","codec":"Codec","steady_tensor_KiB_fp32":335},
+    "3.1":{"slots":9,"binding":"argument overlap x5 + fixed sin/cos","codec":"Codec","steady_tensor_KiB_fp32":335},
+    "3.2":{"slots":9,"binding":"tail","codec":"BindCodec","steady_tensor_KiB_fp32":335},
+    "3.3":{"slots":9,"binding":"4 latent cues, 2 sequential cross-attention refinements + 5 tail","cue_ids":[289,267,297,316],"codec":"BindCodec","steady_tensor_KiB_fp32":335},
+    "3.4":{"slots":17,"binding":"9 tail-design slots + 8 parallel predicted fields","codec":"BindCodec","steady_tensor_KiB_fp32":345,"aux_weight":0.2,"prototype_width":112,"query_ids_inclusive":[2436,2443],"class_ids_inclusive":[2324,2435],"fields":["return","operation","comparison","number1","number2","number3","argument1","argument2"]}
+  },
+  "ablations":{"base":"V3.2 with version-specific data","noloss":"V3.4 aux_weight=0","off":"inference intervention only, see experiment index","rotate":"V3.4 simultaneous permutation of 8 keys and values"},
+  "inference":"FP32, single greedy, upper bound 128 tokens on task sets, no repair"
+}

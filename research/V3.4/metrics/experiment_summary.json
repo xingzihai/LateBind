@@ -1,0 +1,1055 @@
+{
+  "V2": {
+    "experiment": "V2",
+    "version": "2",
+    "device": "MTT S4000",
+    "seed": 2702,
+    "budget_tokens": 50000000,
+    "role": "S4000 主实验",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "fp32",
+    "padded_batch": 2048,
+    "steps": 26806,
+    "first_logged_step": 1,
+    "seen": 50000613,
+    "supervised": 25493009,
+    "elapsed_s": 2006.2492502629757,
+    "progress_tokens_s": 24922.43323876433,
+    "alloc_peak_MiB": null,
+    "source_nonpad_logged": {
+      "oci": 25244587,
+      "mix": 18521375,
+      "mbpp": 6234651
+    },
+    "status": "complete",
+    "raw": "raw/v2-S4000",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        6.128003389835357,
+        0.011157383423849296
+      ],
+      "transformer": [
+        6.220758335590363,
+        0.009870800894975672
+      ]
+    }
+  },
+  "R0-bench": {
+    "experiment": "R0-bench",
+    "version": "2",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2702,
+    "budget_tokens": null,
+    "role": "短测 16 步",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "fp32",
+    "padded_batch": 2048,
+    "steps": 16,
+    "first_logged_step": 1,
+    "seen": 29826,
+    "supervised": 14345,
+    "elapsed_s": 0.8397983310005657,
+    "progress_tokens_s": 35515.66953516595,
+    "alloc_peak_MiB": 536.1,
+    "source_nonpad_logged": {
+      "oci": 15024,
+      "mix": 11011,
+      "mbpp": 3791
+    },
+    "status": "complete",
+    "raw": "raw/v100-r0/bench",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        4.889034286141396,
+        4.889034286141396
+      ],
+      "transformer": [
+        5.056054413318634,
+        5.056054413318634
+      ]
+    }
+  },
+  "R0": {
+    "experiment": "R0",
+    "version": "2",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2702,
+    "budget_tokens": 1000000,
+    "role": "换卡稳定性",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "fp32",
+    "padded_batch": 2048,
+    "steps": 536,
+    "first_logged_step": 1,
+    "seen": 1000394,
+    "supervised": 513181,
+    "elapsed_s": 27.660733411014007,
+    "progress_tokens_s": 36166.57538088491,
+    "alloc_peak_MiB": 549.6,
+    "source_nonpad_logged": {
+      "oci": 505277,
+      "mix": 370518,
+      "mbpp": 124599
+    },
+    "status": "complete",
+    "raw": "raw/v100-r0/stability/full",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        3.354162268638611,
+        1.2382806616462767
+      ],
+      "transformer": [
+        3.399125855565071,
+        1.258169801030308
+      ]
+    }
+  },
+  "R0-resume": {
+    "experiment": "R0-resume",
+    "version": "2",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2702,
+    "budget_tokens": 1000000,
+    "role": "恢复片段",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "fp32",
+    "padded_batch": 2048,
+    "steps": 536,
+    "first_logged_step": 251,
+    "seen": 1000394,
+    "supervised": 513181,
+    "elapsed_s": 14.537657953993403,
+    "progress_tokens_s": 36692.15506982495,
+    "alloc_peak_MiB": 546.9,
+    "source_nonpad_logged": {
+      "oci": 269727,
+      "mbpp": 66681,
+      "mix": 197010
+    },
+    "status": "completed_with_strict_mismatch",
+    "raw": "raw/v100-r0/stability/replay",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        1.4565585961192846,
+        1.2382806616462767
+      ],
+      "transformer": [
+        1.4583932825364172,
+        1.2581698172912001
+      ]
+    }
+  },
+  "P0": {
+    "experiment": "P0",
+    "version": "3.0",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2702,
+    "budget_tokens": 1000000,
+    "role": "百万旧数据",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "fp32",
+    "padded_batch": 2048,
+    "steps": 536,
+    "first_logged_step": 1,
+    "seen": 1000394,
+    "supervised": 513181,
+    "elapsed_s": 45.2628790079998,
+    "progress_tokens_s": 22101.864086533016,
+    "alloc_peak_MiB": 609.62353515625,
+    "source_nonpad_logged": {
+      "oci": 505277,
+      "mix": 370518,
+      "mbpp": 124599
+    },
+    "status": "complete",
+    "raw": "raw/v100-pilot/control",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        3.3541622918844225,
+        1.2382806365564465
+      ],
+      "transformer": [
+        3.3991258585453035,
+        1.2581698230654002
+      ]
+    }
+  },
+  "P1": {
+    "experiment": "P1",
+    "version": "3.0",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2702,
+    "budget_tokens": 1000000,
+    "role": "百万扩充",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "fp32",
+    "padded_batch": 2048,
+    "steps": 535,
+    "first_logged_step": 1,
+    "seen": 1000498,
+    "supervised": 513648,
+    "elapsed_s": 43.51436555498731,
+    "progress_tokens_s": 22992.360964925756,
+    "alloc_peak_MiB": 609.23779296875,
+    "source_nonpad_logged": {
+      "oci": 505277,
+      "mix": 370622,
+      "mbpp": 124599
+    },
+    "status": "complete",
+    "raw": "raw/v100-pilot/candidate",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        3.418276839256287,
+        1.2676021344773472
+      ],
+      "transformer": [
+        3.4273063188791273,
+        1.2662116306461393
+      ]
+    }
+  },
+  "P0-resume": {
+    "experiment": "P0-resume",
+    "version": "3.0",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2702,
+    "budget_tokens": 1000000,
+    "role": "恢复片段",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "fp32",
+    "padded_batch": 2048,
+    "steps": 536,
+    "first_logged_step": 251,
+    "seen": 1000394,
+    "supervised": 513181,
+    "elapsed_s": 44.418605789998765,
+    "progress_tokens_s": 22521.95858486957,
+    "alloc_peak_MiB": 606.80859375,
+    "source_nonpad_logged": {
+      "oci": 269727,
+      "mbpp": 66681,
+      "mix": 197010
+    },
+    "status": "complete",
+    "raw": "raw/v100-pilot/replay",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        1.4565585224330426,
+        1.2382806365564465
+      ],
+      "transformer": [
+        1.4583932207897305,
+        1.2581698230654002
+      ]
+    }
+  },
+  "C0": {
+    "experiment": "C0",
+    "version": "3.0",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2702,
+    "budget_tokens": 5000000,
+    "role": "五百万旧数据",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "fp32",
+    "padded_batch": 2048,
+    "steps": 2682,
+    "first_logged_step": 1,
+    "seen": 5001242,
+    "supervised": 2547171,
+    "elapsed_s": 207.34310809204726,
+    "progress_tokens_s": 24120.608811264487,
+    "alloc_peak_MiB": 609.62353515625,
+    "source_nonpad_logged": {
+      "oci": 2525199,
+      "mix": 1853218,
+      "mbpp": 622825
+    },
+    "status": "complete",
+    "raw": "raw/formal-s2702-5m/control",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        4.196683973670006,
+        0.4221867199380358
+      ],
+      "transformer": [
+        4.292526579499245,
+        0.4404015624673048
+      ]
+    }
+  },
+  "V30": {
+    "experiment": "V30",
+    "version": "3.0",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2702,
+    "budget_tokens": 5000000,
+    "role": "五百万扩充",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "fp32",
+    "padded_batch": 2048,
+    "steps": 2678,
+    "first_logged_step": 1,
+    "seen": 5001746,
+    "supervised": 2549155,
+    "elapsed_s": 208.83981051004594,
+    "progress_tokens_s": 23950.1558049891,
+    "alloc_peak_MiB": 609.23779296875,
+    "source_nonpad_logged": {
+      "oci": 2521501,
+      "mix": 1857420,
+      "mbpp": 622825
+    },
+    "status": "complete",
+    "raw": "raw/formal-s2702-5m/candidate",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        4.242789487242699,
+        0.4170063835039036
+      ],
+      "transformer": [
+        4.327158957719803,
+        0.4307004048058298
+      ]
+    }
+  },
+  "V31": {
+    "experiment": "V31",
+    "version": "3.1",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2702,
+    "budget_tokens": 5000000,
+    "role": "跨度槽",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "fp32",
+    "padded_batch": 2048,
+    "steps": 2678,
+    "first_logged_step": 1,
+    "seen": 5001746,
+    "supervised": 2549155,
+    "elapsed_s": 213.74273174202426,
+    "progress_tokens_s": 23400.776995948723,
+    "alloc_peak_MiB": 610.55419921875,
+    "source_nonpad_logged": {
+      "oci": 2521501,
+      "mix": 1857420,
+      "mbpp": 622825
+    },
+    "status": "complete",
+    "raw": "raw/formal-s2702-5m/span",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        4.251871191263199,
+        0.41863097591325643
+      ],
+      "transformer": [
+        4.327158957719803,
+        0.4307004048058298
+      ]
+    }
+  },
+  "G1": {
+    "experiment": "G1",
+    "version": "3.1",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2702,
+    "budget_tokens": 5000000,
+    "role": "分配独立的图重放",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "fp32",
+    "padded_batch": 2048,
+    "steps": 2678,
+    "first_logged_step": 1,
+    "seen": 5001746,
+    "supervised": 2549155,
+    "elapsed_s": 73.76695652698618,
+    "progress_tokens_s": 67804.69515737999,
+    "alloc_peak_MiB": 1722.93994140625,
+    "source_nonpad_logged": {
+      "oci": 2521501,
+      "mix": 1857420,
+      "mbpp": 622825
+    },
+    "status": "complete",
+    "raw": "raw/formal-s2702-5m/replay",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        4.251871191263199,
+        0.41863097591325643
+      ],
+      "transformer": [
+        4.327158957719803,
+        0.4307004048058298
+      ]
+    }
+  },
+  "G2": {
+    "experiment": "G2",
+    "version": "3.1",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2702,
+    "budget_tokens": 5000000,
+    "role": "共享池重放",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "fp32",
+    "padded_batch": 2048,
+    "steps": 2678,
+    "first_logged_step": 1,
+    "seen": 5001746,
+    "supervised": 2549155,
+    "elapsed_s": 71.72577550998903,
+    "progress_tokens_s": 69734.28958329522,
+    "alloc_peak_MiB": 627.42529296875,
+    "source_nonpad_logged": {
+      "oci": 2521501,
+      "mix": 1857420,
+      "mbpp": 622825
+    },
+    "status": "complete",
+    "raw": "raw/formal-s2702-5m/shared",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        4.251871191263199,
+        0.41863097591325643
+      ],
+      "transformer": [
+        4.327158957719803,
+        0.4307004048058298
+      ]
+    }
+  },
+  "V32-2702": {
+    "experiment": "V32-2702",
+    "version": "3.2",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2702,
+    "budget_tokens": 5000000,
+    "role": "短训验证",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "amp",
+    "padded_batch": 4096,
+    "steps": 1318,
+    "first_logged_step": 1,
+    "seen": 5002783,
+    "supervised": 2461167,
+    "elapsed_s": 39.55990242896587,
+    "progress_tokens_s": 126460.95396678604,
+    "alloc_peak_MiB": 797.330078125,
+    "source_nonpad_logged": {
+      "oci": 1268824,
+      "mix": 1233355,
+      "educational": 1261448,
+      "strides": 618309,
+      "mbpp": 303904,
+      "pairs": 316943
+    },
+    "status": "complete",
+    "raw": "raw/v32-100m/seed-2702",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        3.6230878585577013,
+        0.641267473200569
+      ],
+      "transformer": [
+        3.67979374229908,
+        0.6422891307366081
+      ]
+    }
+  },
+  "V32-2703": {
+    "experiment": "V32-2703",
+    "version": "3.2",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2703,
+    "budget_tokens": 5000000,
+    "role": "短训验证",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "amp",
+    "padded_batch": 4096,
+    "steps": 1317,
+    "first_logged_step": 1,
+    "seen": 5000677,
+    "supervised": 2471039,
+    "elapsed_s": 39.51346916500006,
+    "progress_tokens_s": 126556.26310912386,
+    "alloc_peak_MiB": 797.2041015625,
+    "source_nonpad_logged": {
+      "oci": 1269417,
+      "mix": 1232272,
+      "educational": 1260880,
+      "strides": 619080,
+      "mbpp": 303261,
+      "pairs": 315767
+    },
+    "status": "complete",
+    "raw": "raw/v32-100m/seed-2703",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        3.6582085371017454,
+        0.6181710189615842
+      ],
+      "transformer": [
+        3.694245153069496,
+        0.6135391841421369
+      ]
+    }
+  },
+  "V32-2704": {
+    "experiment": "V32-2704",
+    "version": "3.2",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2704,
+    "budget_tokens": 5000000,
+    "role": "短训验证",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "amp",
+    "padded_batch": 4096,
+    "steps": 1316,
+    "first_logged_step": 1,
+    "seen": 5000712,
+    "supervised": 2474054,
+    "elapsed_s": 39.47785995999584,
+    "progress_tokens_s": 126671.30399336183,
+    "alloc_peak_MiB": 797.19873046875,
+    "source_nonpad_logged": {
+      "oci": 1264882,
+      "mix": 1231281,
+      "educational": 1261015,
+      "strides": 620508,
+      "mbpp": 304212,
+      "pairs": 318814
+    },
+    "status": "complete",
+    "raw": "raw/v32-100m/seed-2704",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        3.5923834085464477,
+        0.672287483549444
+      ],
+      "transformer": [
+        3.630778684616089,
+        0.6874928047077264
+      ]
+    }
+  },
+  "V32": {
+    "experiment": "V32",
+    "version": "3.2",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2705,
+    "budget_tokens": 100000000,
+    "role": "一亿终点",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "amp",
+    "padded_batch": 4096,
+    "steps": 26332,
+    "first_logged_step": 1,
+    "seen": 100001208,
+    "supervised": 49556080,
+    "elapsed_s": 728.3237893530204,
+    "progress_tokens_s": 137303.22895100323,
+    "alloc_peak_MiB": 797.7734375,
+    "source_nonpad_logged": {
+      "oci": 25342706,
+      "mix": 24586770,
+      "educational": 25238564,
+      "strides": 12352605,
+      "mbpp": 6109161,
+      "pairs": 6371402
+    },
+    "status": "complete",
+    "raw": "raw/v32-100m/long",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        6.114074203968048,
+        0.022494497830302863
+      ],
+      "transformer": [
+        6.125863242149353,
+        0.019298418227613183
+      ]
+    }
+  },
+  "V33-2702": {
+    "experiment": "V33-2702",
+    "version": "3.3",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2702,
+    "budget_tokens": 5000000,
+    "role": "短训验证",
+    "arms": [
+      "late",
+      "transformer",
+      "base"
+    ],
+    "precision": "amp",
+    "padded_batch": 4096,
+    "steps": 1328,
+    "first_logged_step": 1,
+    "seen": 5000996,
+    "supervised": 2384821,
+    "elapsed_s": 58.270777122968866,
+    "progress_tokens_s": 85823.39633889547,
+    "alloc_peak_MiB": 919.07861328125,
+    "source_nonpad_logged": {
+      "oci": 796146,
+      "mix": 929612,
+      "wording": 772655,
+      "strides": 310906,
+      "educational": 792638,
+      "newdata": 462274,
+      "pairs": 321972,
+      "parts": 307317,
+      "mbpp": 307476
+    },
+    "status": "complete",
+    "raw": "raw/v33-100m/seed-2702",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        3.566335986852646,
+        0.5928022688918282
+      ],
+      "transformer": [
+        3.6144246369600297,
+        0.5833694207551889
+      ],
+      "base": [
+        3.569309192895889,
+        0.5962668191152625
+      ]
+    }
+  },
+  "V33-2703": {
+    "experiment": "V33-2703",
+    "version": "3.3",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2703,
+    "budget_tokens": 5000000,
+    "role": "短训验证",
+    "arms": [
+      "late",
+      "transformer",
+      "base"
+    ],
+    "precision": "amp",
+    "padded_batch": 4096,
+    "steps": 1327,
+    "first_logged_step": 1,
+    "seen": 5001789,
+    "supervised": 2386454,
+    "elapsed_s": 58.15719176998755,
+    "progress_tokens_s": 86004.6513212354,
+    "alloc_peak_MiB": 957.8193359375,
+    "source_nonpad_logged": {
+      "oci": 795774,
+      "mix": 933648,
+      "wording": 772878,
+      "strides": 311083,
+      "educational": 791777,
+      "newdata": 458281,
+      "pairs": 322438,
+      "parts": 307257,
+      "mbpp": 308653
+    },
+    "status": "complete",
+    "raw": "raw/v33-100m/seed-2703",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        3.5929529815912247,
+        0.5937804102769587
+      ],
+      "transformer": [
+        3.647375584244728,
+        0.5832894592150114
+      ],
+      "base": [
+        3.589301760196686,
+        0.5965739975043107
+      ]
+    }
+  },
+  "V33-2704": {
+    "experiment": "V33-2704",
+    "version": "3.3",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2704,
+    "budget_tokens": 5000000,
+    "role": "短训验证",
+    "arms": [
+      "late",
+      "transformer",
+      "base"
+    ],
+    "precision": "amp",
+    "padded_batch": 4096,
+    "steps": 1326,
+    "first_logged_step": 1,
+    "seen": 5000141,
+    "supervised": 2403671,
+    "elapsed_s": 58.224057613993864,
+    "progress_tokens_s": 85877.57715460629,
+    "alloc_peak_MiB": 918.02001953125,
+    "source_nonpad_logged": {
+      "oci": 797606,
+      "mix": 933187,
+      "wording": 768281,
+      "strides": 312793,
+      "educational": 793251,
+      "newdata": 456820,
+      "pairs": 322118,
+      "parts": 307422,
+      "mbpp": 308663
+    },
+    "status": "complete",
+    "raw": "raw/v33-100m/seed-2704",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        3.558218794465065,
+        0.5938961738278158
+      ],
+      "transformer": [
+        3.606053750514984,
+        0.5888289453857578
+      ],
+      "base": [
+        3.5567013800144194,
+        0.5889355250960215
+      ]
+    }
+  },
+  "V33": {
+    "experiment": "V33",
+    "version": "3.3",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2705,
+    "budget_tokens": 100000000,
+    "role": "一亿终点",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "amp",
+    "padded_batch": 4096,
+    "steps": 26548,
+    "first_logged_step": 1,
+    "seen": 100000169,
+    "supervised": 47979128,
+    "elapsed_s": 759.6565814120295,
+    "progress_tokens_s": 131638.65284247565,
+    "alloc_peak_MiB": 797.20556640625,
+    "source_nonpad_logged": {
+      "oci": 15963932,
+      "mix": 18592375,
+      "wording": 15392571,
+      "strides": 6226446,
+      "educational": 15900847,
+      "newdata": 9209093,
+      "pairs": 6417190,
+      "parts": 6141933,
+      "mbpp": 6155782
+    },
+    "status": "complete",
+    "raw": "raw/v33-100m/long",
+    "objective": "code_ce",
+    "window_mean": {
+      "late": [
+        6.018782987594604,
+        0.04563921748846042
+      ],
+      "transformer": [
+        6.046599297523499,
+        0.04180258997326746
+      ]
+    }
+  },
+  "V34-2702": {
+    "experiment": "V34-2702",
+    "version": "3.4",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2702,
+    "budget_tokens": 5000000,
+    "role": "短训验证",
+    "arms": [
+      "late",
+      "transformer",
+      "base",
+      "noloss"
+    ],
+    "precision": "amp",
+    "padded_batch": 4096,
+    "steps": 1326,
+    "first_logged_step": 1,
+    "seen": 5001002,
+    "supervised": 2281265,
+    "elapsed_s": 76.91225193798891,
+    "progress_tokens_s": 65022.17623314548,
+    "alloc_peak_MiB": 1063.708984375,
+    "source_nonpad_logged": {
+      "oci": 638435,
+      "mix": 776790,
+      "phrases": 612272,
+      "strides": 310906,
+      "educational": 635893,
+      "external34": 474361,
+      "wording": 308389,
+      "pairs": 321972,
+      "compose": 309840,
+      "mbpp": 156014,
+      "newdata": 303942,
+      "parts": 152188
+    },
+    "status": "complete",
+    "raw": "raw/v34-100m/seed-2702",
+    "objective": "code_ce+0.2_plan_ce (late only)",
+    "window_mean": {
+      "late": [
+        3.970737874507904,
+        0.7181990480516106
+      ],
+      "transformer": [
+        3.607159908413887,
+        0.6131570073799231
+      ],
+      "base": [
+        3.5515961849689486,
+        0.622933428096585
+      ],
+      "noloss": [
+        3.548286526799202,
+        0.6236482881568373
+      ]
+    }
+  },
+  "V34-2703": {
+    "experiment": "V34-2703",
+    "version": "3.4",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2703,
+    "budget_tokens": 5000000,
+    "role": "短训验证",
+    "arms": [
+      "late",
+      "transformer",
+      "base",
+      "noloss"
+    ],
+    "precision": "amp",
+    "padded_batch": 4096,
+    "steps": 1327,
+    "first_logged_step": 1,
+    "seen": 5002921,
+    "supervised": 2289384,
+    "elapsed_s": 76.84519986794476,
+    "progress_tokens_s": 65103.88428421436,
+    "alloc_peak_MiB": 1100.20068359375,
+    "source_nonpad_logged": {
+      "oci": 638449,
+      "mix": 779318,
+      "phrases": 615124,
+      "strides": 311083,
+      "educational": 635097,
+      "external34": 471788,
+      "wording": 308593,
+      "pairs": 322438,
+      "compose": 308816,
+      "mbpp": 156158,
+      "newdata": 304241,
+      "parts": 151816
+    },
+    "status": "complete",
+    "raw": "raw/v34-100m/seed-2703",
+    "objective": "code_ce+0.2_plan_ce (late only)",
+    "window_mean": {
+      "late": [
+        4.010756431818009,
+        0.7272718419274316
+      ],
+      "transformer": [
+        3.6189516699314117,
+        0.6106662493525072
+      ],
+      "base": [
+        3.619490570425987,
+        0.6279094161605463
+      ],
+      "noloss": [
+        3.6077225971221925,
+        0.6298458879860118
+      ]
+    }
+  },
+  "V34-2704": {
+    "experiment": "V34-2704",
+    "version": "3.4",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2704,
+    "budget_tokens": 5000000,
+    "role": "短训验证",
+    "arms": [
+      "late",
+      "transformer",
+      "base",
+      "noloss"
+    ],
+    "precision": "amp",
+    "padded_batch": 4096,
+    "steps": 1325,
+    "first_logged_step": 1,
+    "seen": 5000310,
+    "supervised": 2294715,
+    "elapsed_s": 76.91974778602162,
+    "progress_tokens_s": 65006.843416986485,
+    "alloc_peak_MiB": 1066.43798828125,
+    "source_nonpad_logged": {
+      "oci": 640203,
+      "mix": 775037,
+      "phrases": 612390,
+      "strides": 312793,
+      "educational": 636399,
+      "external34": 473121,
+      "wording": 308978,
+      "pairs": 322118,
+      "compose": 309194,
+      "mbpp": 155955,
+      "newdata": 302301,
+      "parts": 151821
+    },
+    "status": "complete",
+    "raw": "raw/v34-100m/seed-2704",
+    "objective": "code_ce+0.2_plan_ce (late only)",
+    "window_mean": {
+      "late": [
+        3.985388226509094,
+        0.7147431548777967
+      ],
+      "transformer": [
+        3.574297824501991,
+        0.613834021599032
+      ],
+      "base": [
+        3.571914417743683,
+        0.6250061642751098
+      ],
+      "noloss": [
+        3.5640155512094496,
+        0.6214777340251021
+      ]
+    }
+  },
+  "V34": {
+    "experiment": "V34",
+    "version": "3.4",
+    "device": "Tesla V100-SXM2-16GB",
+    "seed": 2705,
+    "budget_tokens": 100000000,
+    "role": "一亿终点",
+    "arms": [
+      "late",
+      "transformer"
+    ],
+    "precision": "amp",
+    "padded_batch": 4096,
+    "steps": 26542,
+    "first_logged_step": 1,
+    "seen": 100003536,
+    "supervised": 45774025,
+    "elapsed_s": 768.5686533908483,
+    "progress_tokens_s": 130116.5947359346,
+    "alloc_peak_MiB": 797.00341796875,
+    "source_nonpad_logged": {
+      "oci": 12766639,
+      "mix": 15490733,
+      "phrases": 12277334,
+      "strides": 6222806,
+      "educational": 12716393,
+      "external34": 9494478,
+      "wording": 6160700,
+      "pairs": 6417190,
+      "compose": 6175796,
+      "mbpp": 3077347,
+      "newdata": 6135281,
+      "parts": 3068839
+    },
+    "status": "complete",
+    "raw": "raw/v34-100m/long",
+    "objective": "code_ce+0.2_plan_ce (late only)",
+    "window_mean": {
+      "late": [
+        6.536702837944031,
+        0.0962201878541964
+      ],
+      "transformer": [
+        6.0210201048851015,
+        0.05584676660686455
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+ "gpu": "Tesla V100-SXM2-16GB",
+ "torch": "2.12.1+cu126",
+ "precision": "FP32",
+ "suite": "ecf0359ac79b6747fc9de72c7181499000ed0c3ae0f1e62a9ab353af3ba5236c",
+ "training_vocab": "8add83bc60dd0005ff014d2ca72d0a7d90620f78618efeef18579fdf92a2388e",
+ "speed_code": "37f700e1fab488b43c0ef6b557b8ce69b7ec1b0e36b394e41b14f014ecd1400d"
+}

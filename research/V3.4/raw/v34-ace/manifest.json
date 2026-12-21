@@ -1,0 +1,19 @@
+{
+  "dataset": "TIGER-Lab/AceCode-87K",
+  "split": "train",
+  "license": "MIT",
+  "url": "https://huggingface.co/datasets/TIGER-Lab/AceCode-87K/resolve/main/data/train-00000-of-00011.parquet",
+  "sha256": "40cf40aa0121caf4f52f3dbd254af228b72c670315c2033d07a745b23258cb33",
+  "vocab_sha256": "8add83bc60dd0005ff014d2ca72d0a7d90620f78618efeef18579fdf92a2388e",
+  "counts": {
+    "rows": 7923,
+    "multiple_perfect": 3772,
+    "short_with_perfect": 1318,
+    "candidates": 1051,
+    "model_consensus": 760,
+    "literal_cases": 19936
+  },
+  "static_only": true,
+  "candidates_sha256": "a8e14fbe24208336f7d1ab9993617df42f07f21c5cedc358804258680de77529",
+  "provenance_sha256": "2d1ea4e4b804bed006a33bfda4de94bdafa19b71019aac032be092edc5f749a1"
+}

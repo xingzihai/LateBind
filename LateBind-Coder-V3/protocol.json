@@ -1,0 +1,31 @@
+{
+  "version": "r1-v1",
+  "baseline_git": "f5224320bfd6cdacc54037c6b1c5b8d16f2036d2",
+  "pack_sha256": "2e4e7ffe457944eb705c81901830fb05084aeff66c7a59611f5294f33a8b10a7",
+  "dev_sha256": "e01f986613ea5a4c9aaaec5d273b4ff65bd562684752ce76b6dec692f09d54e9",
+  "arms": ["control", "candidate"],
+  "models": ["late", "transformer"],
+  "trainable_parameters_each": 7137920,
+  "seed": 2702,
+  "input_tokens_per_model": 5000000,
+  "batch_tokens": 2048,
+  "precision": "fp32",
+  "peak_lr": 0.00065,
+  "snapshot_interval": 1000000,
+  "r1_checkpoint": "final",
+  "r1_primary": "paired change in pass@1 on composition dev for each architecture",
+  "r1_diagnostics": ["iid", "shift", "family", "v2-regression", "perf"],
+  "holdout": {
+    "name": "holdout-v1",
+    "sha256": "a0eaf33ddd85e5795ac76acbe81cf059769895d375a254c1976b665cc7e06506",
+    "authoring_sha256": "90918b0d82d6d9a2b4da6630958fdf24fc8831eca1d4399f27abcd5a9fc046ec",
+    "families": 6,
+    "tasks": 48,
+    "cases_each": 32,
+    "release": "after selection and final protocol freeze only",
+    "harness_sha256": "04876f903079a0a36f28466823363d6f4896ac7c4346bb0e4f6c33d5a7d553c2",
+    "decode": "single greedy, 128 tokens, raw, no repairs, no retries",
+    "score": "all cases pass under the V2 harness, report EOS separately",
+    "uncertainty": "pair by task, resample families, report each seed separately"
+  }
+}

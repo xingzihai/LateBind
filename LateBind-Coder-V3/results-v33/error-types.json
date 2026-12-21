@@ -1,0 +1,482 @@
+{
+  "seed-2702": {
+    "new-short": {
+      "late": {
+        "pass": 31,
+        "wrong_same_outer": 1
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-prose": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-reverse": {
+      "late": {
+        "pass": 26,
+        "wrong_same_outer": 5,
+        "unparsed": 1
+      },
+      "transformer": {
+        "pass": 30,
+        "wrong_same_outer": 2
+      }
+    }
+  },
+  "seed-2703": {
+    "new-short": {
+      "late": {
+        "pass": 30,
+        "wrong_same_outer": 2
+      },
+      "transformer": {
+        "pass": 30,
+        "wrong_same_outer": 2
+      }
+    },
+    "new-prose": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-reverse": {
+      "late": {
+        "pass": 10,
+        "wrong_same_outer": 12,
+        "unparsed": 10
+      },
+      "transformer": {
+        "pass": 26,
+        "wrong_same_outer": 4,
+        "unparsed": 2
+      }
+    }
+  },
+  "seed-2704": {
+    "new-short": {
+      "late": {
+        "pass": 30,
+        "wrong_same_outer": 2
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-prose": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-reverse": {
+      "late": {
+        "pass": 28,
+        "wrong_same_outer": 4
+      },
+      "transformer": {
+        "wrong_same_outer": 16,
+        "pass": 16
+      }
+    }
+  },
+  "prior": {
+    "new-short": {
+      "late": {
+        "other": 21,
+        "unparsed": 2,
+        "pass": 6,
+        "wrong_same_outer": 3
+      },
+      "transformer": {
+        "wrong_same_outer": 26,
+        "unparsed": 1,
+        "pass": 5
+      }
+    },
+    "new-prose": {
+      "late": {
+        "wrong_same_outer": 22,
+        "other": 9,
+        "unparsed": 1
+      },
+      "transformer": {
+        "wrong_same_outer": 32
+      }
+    },
+    "new-reverse": {
+      "late": {
+        "wrong_same_outer": 24,
+        "pass": 3,
+        "unparsed": 3,
+        "other": 2
+      },
+      "transformer": {
+        "wrong_same_outer": 24,
+        "pass": 8
+      }
+    }
+  },
+  "snapshot-10002246": {
+    "new-short": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-prose": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-reverse": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 31,
+        "wrong_same_outer": 1
+      }
+    }
+  },
+  "snapshot-20003197": {
+    "new-short": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-prose": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-reverse": {
+      "late": {
+        "list_to_sum": 12,
+        "pass": 8,
+        "wrong_same_outer": 6,
+        "unparsed": 6
+      },
+      "transformer": {
+        "pass": 32
+      }
+    }
+  },
+  "snapshot-30001917": {
+    "new-short": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-prose": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-reverse": {
+      "late": {
+        "list_to_sum": 6,
+        "pass": 26
+      },
+      "transformer": {
+        "pass": 31,
+        "wrong_same_outer": 1
+      }
+    }
+  },
+  "snapshot-40000032": {
+    "new-short": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-prose": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-reverse": {
+      "late": {
+        "wrong_same_outer": 12,
+        "pass": 19,
+        "unparsed": 1
+      },
+      "transformer": {
+        "pass": 25,
+        "wrong_same_outer": 7
+      }
+    }
+  },
+  "snapshot-50002639": {
+    "new-short": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-prose": {
+      "late": {
+        "pass": 30,
+        "wrong_same_outer": 2
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-reverse": {
+      "late": {
+        "wrong_same_outer": 17,
+        "pass": 14,
+        "unparsed": 1
+      },
+      "transformer": {
+        "pass": 31,
+        "list_to_sum": 1
+      }
+    }
+  },
+  "snapshot-60001737": {
+    "new-short": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-prose": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-reverse": {
+      "late": {
+        "wrong_same_outer": 10,
+        "pass": 22
+      },
+      "transformer": {
+        "pass": 32
+      }
+    }
+  },
+  "snapshot-70000583": {
+    "new-short": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-prose": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-reverse": {
+      "late": {
+        "wrong_same_outer": 16,
+        "pass": 11,
+        "unparsed": 3,
+        "other": 2
+      },
+      "transformer": {
+        "pass": 32
+      }
+    }
+  },
+  "snapshot-80003443": {
+    "new-short": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-prose": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-reverse": {
+      "late": {
+        "wrong_same_outer": 7,
+        "pass": 14,
+        "unparsed": 9,
+        "other": 2
+      },
+      "transformer": {
+        "pass": 29,
+        "list_to_sum": 2,
+        "unparsed": 1
+      }
+    }
+  },
+  "snapshot-90002502": {
+    "new-short": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-prose": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-reverse": {
+      "late": {
+        "wrong_same_outer": 16,
+        "unparsed": 4,
+        "pass": 11,
+        "other": 1
+      },
+      "transformer": {
+        "pass": 29,
+        "list_to_sum": 3
+      }
+    }
+  },
+  "long": {
+    "new-short": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-prose": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-reverse": {
+      "late": {
+        "wrong_same_outer": 14,
+        "pass": 13,
+        "other": 1,
+        "unparsed": 3,
+        "list_to_sum": 1
+      },
+      "transformer": {
+        "list_to_sum": 10,
+        "pass": 22
+      }
+    }
+  },
+  "cpuon": {
+    "new-short": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-prose": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-reverse": {
+      "late": {
+        "wrong_same_outer": 14,
+        "pass": 13,
+        "other": 1,
+        "unparsed": 3,
+        "list_to_sum": 1
+      },
+      "transformer": {
+        "list_to_sum": 10,
+        "pass": 22
+      }
+    }
+  },
+  "off": {
+    "new-short": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-prose": {
+      "late": {
+        "pass": 32
+      },
+      "transformer": {
+        "pass": 32
+      }
+    },
+    "new-reverse": {
+      "late": {
+        "wrong_same_outer": 10,
+        "pass": 13,
+        "list_to_sum": 2,
+        "unparsed": 7
+      },
+      "transformer": {
+        "list_to_sum": 10,
+        "pass": 22
+      }
+    }
+  }
+}

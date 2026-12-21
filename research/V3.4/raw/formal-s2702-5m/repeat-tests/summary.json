@@ -1,0 +1,179 @@
+{
+  "harness": "04876f903079a0a36f28466823363d6f4896ac7c4346bb0e4f6c33d5a7d553c2",
+  "dev": "e01f986613ea5a4c9aaaec5d273b4ff65bd562684752ce76b6dec692f09d54e9",
+  "extra": "351e316ce7d35cae72ba45b6de53ed17199dc2116ce0afb8d9e90c35db1ab3c3",
+  "sources": {
+    "span-dev-snapshot-5001746": {
+      "sha256": "542e1d51e2352297019ab94e13de679c61322e387353032cdba8e1f441705961",
+      "results": {
+        "iid": {
+          "n": 32,
+          "late": {
+            "ok": 32,
+            "reasons": {
+              "pass": 32
+            },
+            "passed": 512,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 32,
+            "reasons": {
+              "pass": 32
+            },
+            "passed": 512,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 32,
+          "neither": 0
+        },
+        "rename": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 21,
+              "syntax": 11
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 30
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "NameError": 31,
+              "syntax": 1
+            },
+            "passed": 0,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        },
+        "rewrite": {
+          "n": 32,
+          "late": {
+            "ok": 20,
+            "reasons": {
+              "pass": 20,
+              "syntax": 3,
+              "wrong": 9
+            },
+            "passed": 366,
+            "cases": 512,
+            "eos": 30
+          },
+          "transformer": {
+            "ok": 19,
+            "reasons": {
+              "pass": 19,
+              "NameError": 4,
+              "wrong": 8,
+              "TypeError": 1
+            },
+            "passed": 356,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 15,
+          "neither": 8
+        },
+        "composition": {
+          "n": 32,
+          "late": {
+            "ok": 32,
+            "reasons": {
+              "pass": 32
+            },
+            "passed": 512,
+            "cases": 512,
+            "eos": 32
+          },
+          "transformer": {
+            "ok": 30,
+            "reasons": {
+              "pass": 30,
+              "wrong": 2
+            },
+            "passed": 490,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 30,
+          "neither": 0
+        },
+        "family": {
+          "n": 32,
+          "late": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 9,
+              "syntax": 12,
+              "NameError": 8,
+              "AttributeError": 1,
+              "IndexError": 1,
+              "UnboundLocalError": 1
+            },
+            "passed": 9,
+            "cases": 512,
+            "eos": 31
+          },
+          "transformer": {
+            "ok": 0,
+            "reasons": {
+              "wrong": 11,
+              "syntax": 13,
+              "ZeroDivisionError": 3,
+              "IndexError": 4,
+              "NameError": 1
+            },
+            "passed": 10,
+            "cases": 512,
+            "eos": 32
+          },
+          "both": 0,
+          "neither": 32
+        }
+      }
+    }
+  },
+  "traffic": {
+    "late30": {
+      "correct": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "correct_per_s": 756.6478988721313
+    },
+    "span31": {
+      "correct": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "correct_per_s": 756.0884091350804
+    },
+    "transformer": {
+      "correct": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "correct_per_s": 632.8429644270971
+    }
+  }
+}

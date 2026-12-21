@@ -1,5 +1,23 @@
 # LateBind 项目交接 · 从一首五绝到本地 V100
 
+[研究进度与复现入口](research/LATEST.md) · [V2 至 V3.4 研究报告](research/V3.4/REPORT.md) · [权重与断点](research/V3.4/DOWNLOADS.md)
+
+**V3.4 最新进度**　[三种子四臂消融与长训结果](LateBind-Coder-V3/V34.md) · [按题查看两版代码与计划](LateBind-Coder-V3/results-v34/review.html) · [复现与本地推理](LateBind-Coder-V3/REPRODUCE34.md)。V100 已空闲，终点权重与本地匹配。两版各 7,137,920 参数，种子 2705 各训练 100,003,536 个有效输入 token。本机 `runs/v34-100m/` 保留数据、断点、快照、推理包与记录。
+
+新题面下 LateBind 与 Transformer 通过 82/128 与 88/128。128 路混合长度每秒答对 361.4 与 310.1 题。三种子短训中，监督计划和原九槽版均通过 205/384。终点去掉计划槽后从 82 降至 64，无法据此推断无计划版重训成绩。优先验证常量角色、算式与条件顺序，再决定是否扩展训练。
+
+H3 仅在训练终点后解封，八族各八题，双方均为 0/64。H3-058 和一条 OpenCoder 记录的规范化代码重合，排除该题或整个等差数列族仍全零。[H3 冻结文件](LateBind-Coder-V3/h3/SHA256SUMS)和[重叠审查](LateBind-Coder-V3/results-v34/overlap.json)均保留。H1、H2、H3 今后均作回归。
+
+## 早期实验记录
+
+**V100 本地更新**　`coder-v3-v100` 已完成 [V3.3 三种子验证和一亿输入训练](LateBind-Coder-V3/V33.md)。[逐题生成与计时](LateBind-Coder-V3/results-v33/review.html) · [训练、来源与推理](LateBind-Coder-V3/REPRODUCE33.md)。根逻辑卷已扩至 176 GiB，实验结束时可用 139 GiB。GPT 与卷组元数据备份在两端的 `runs/storage-before-aYHHlIML/`。V100 已空闲。
+
+本地 `runs/v33-100m/` 保留终点权重、断点、快照和判分记录。用 `LateBind-Coder-V3/generate33.py` 和对应的 BindCodec 推理。新改写通过 77 / 86 条，共 96 条。H2 两版均为 0/64，今后 H1 和 H2 仅作回归。三种子短训中无计划版在新改写上比计划版多过 7 条。下一步拆分同义改写与算法选择，验证计划能否改善角色和操作预测。
+
+[V3.2 一亿输入及三种子实验](LateBind-Coder-V3/V32.md) · [V3.2 实际代码与曲线](LateBind-Coder-V3/results-v32/review.html) · [训练与判分复现](LateBind-Coder-V3/REPRODUCE32.md)。旧权重与记录保存在 `runs/v32-100m/`。
+
+过往记录见 [自检](LateBind-Coder-V3/V100-R0.md)、[百万短试](LateBind-Coder-V3/PILOT.md)、[V3.0 与 V3.1 正式对照](LateBind-Coder-V3/FORMAL.md) 和 [等价训练加速](LateBind-Coder-V3/TRAINING.md)。下文保留换卡前的历史记录。
+
 2026-12-21 · [xingzihai/LateBind](https://github.com/xingzihai/LateBind/tree/coder-v2) · 工作分支 `coder-v2` · [交接前的 V2 基线 af47539](https://github.com/xingzihai/LateBind/tree/af475397db4cd6cc1bbd2b6261145aed7afadcb6)
 
 **我们希望用约 714 万参数，做一个能在有限硬件上长期运行、读回很久以前的信息、同时服务许多人的小模型。** 今天有依据的进展是短代码解码和会话状态开销。最需要攻克的是陌生问题的正确率、长输入的首字延迟，以及模型究竟能在多远处、以何种代价找回有效信息。
