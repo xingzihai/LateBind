@@ -1,0 +1,10 @@
+{
+ "initialization": "v3.pt",
+ "planner": {"steps":1600, "batch":256,"seed":4128,"works":35244},
+ "language_model": [
+  {"from":0,"through":600,"lr":0.000255,"steps":1600,"budget":512,"threads":6},
+  {"from":600,"through":1100,"lr":0.000255,"steps":1100,"budget":384,"threads":2,"OMP_WAIT_POLICY":"PASSIVE"}
+ ],
+ "checkpoint_rule": "minimum validation non-punctuation cross entropy among updated snapshots",
+ "frozen": ["phone","tone","style","metre"]
+}

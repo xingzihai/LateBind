@@ -1,0 +1,46 @@
+{
+  "v4.pt": {
+    "sha256": "b204269585686c7593072ed3a497dac115b628507efd688db2c9f2fe89a98cd2",
+    "bytes": 28570058,
+    "parts": [
+      "v4.pt.part00",
+      "v4.pt.part01",
+      "v4.pt.part02",
+      "v4.pt.part03"
+    ]
+  },
+  "v3.pt": {
+    "sha256": "d26dc9f812c4cf54d0612032192556059012d8820858d26591a72992b647b713",
+    "bytes": 28570058,
+    "parts": [
+      "v3.pt.part00",
+      "v3.pt.part01",
+      "v3.pt.part02",
+      "v3.pt.part03"
+    ]
+  },
+  "main.pt": {
+    "sha256": "c72e01f2ce06dc6acfbca8f5d2104569f21d2b4bfee06d1f71de89ea5bfaada8",
+    "bytes": 28570208,
+    "parts": [
+      "main.pt.part00",
+      "main.pt.part01",
+      "main.pt.part02",
+      "main.pt.part03"
+    ]
+  },
+  "last.pt": {
+    "sha256": "e6c97d1c46630b1eb3c075db84e3fa774c1fb58e46fb35d1293224661ea47c69",
+    "bytes": 56279042,
+    "parts": [
+      "last.pt.part00",
+      "last.pt.part01",
+      "last.pt.part02",
+      "last.pt.part03",
+      "last.pt.part04",
+      "last.pt.part05",
+      "last.pt.part06",
+      "last.pt.part07"
+    ]
+  }
+}

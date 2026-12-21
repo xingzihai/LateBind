@@ -1,0 +1,437 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>诗词曲 · LateBind Poetry V4</title>
+<style>
+:root{color-scheme:light;--ink:#183e37;--sub:#526760;--line:#d1d5c9;--red:#a2472f}*{box-sizing:border-box}
+body{margin:0;background:#f2f1e9;color:var(--ink);font:15px/1.65 system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:32px 28px}
+header,.row,nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header{padding-bottom:15px;border-bottom:1px solid #adb9ac}header b{font:600 14px monospace;letter-spacing:.06em}small,summary{font-size:13px;color:var(--sub)}h1,h2,.poem{font-family:STKaiti,KaiTi,"Songti SC",serif;font-weight:500}
+h1{font-size:38px;letter-spacing:.12em;margin:17px 0 0}p{margin:0;color:var(--sub)}.panel{display:grid;grid-template-columns:385px 1fr;margin:24px 0 15px;box-shadow:0 10px 35px #26473509;background:#fffdf6;border-radius:16px;border:1px solid #d6d6c9;overflow:hidden}
+form,article{padding:28px 30px}form{display:grid;gap:15px;align-content:start}input,button,select{color:inherit;font:inherit;min-width:0}input:not([type=checkbox]),select{width:100%;background:#fffefb;border:1px solid var(--line);border-radius:7px;padding:7px 9px;margin-top:5px;height:41px}input[type=checkbox],input[type=range]{accent-color:#226352}
+label{display:block;font-size:14px;min-width:0}.two{display:grid;grid-template-columns:1fr 1fr;gap:13px}.bar{display:flex;gap:5px;border-radius:8px;background:#f0f2ea;padding:4px}
+button{background:transparent;border:0;padding:7px 12px;cursor:pointer;border-radius:6px}button:hover{background:#d9e6d9}button:disabled{opacity:.58;cursor:wait}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #ae5a46;outline-offset:1px}
+.bar button{flex:1;letter-spacing:.2em}.bar button[aria-pressed=true]{background:#255b4e;color:white}#go{background:#1f5949;color:white;font-size:17px;padding:11px;letter-spacing:.12em}
+article{display:flex;flex-direction:column;background:linear-gradient(145deg,#e0e8dd,#f2f1df);position:relative;min-width:0}article .text{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 0;flex:1;text-align:center}h2{font-size:24px;letter-spacing:.1em;margin:0 0 20px;color:var(--red)}
+.poem{white-space:pre-wrap;line-height:2.04;letter-spacing:.10em;font-size:clamp(19px,2.3vw,26px);overflow-wrap:anywhere;max-width:100%}.poem b{font-weight:500;color:var(--red)}.poem.long{font-size:21px;line-height:1.8}
+.foot{border-top:1px solid #c3cdbc;padding-top:11px;font-size:13px;min-height:38px;color:var(--sub)}#msg{font-size:13px;color:var(--sub);min-height:24px}.stamp{color:var(--red);border:1px solid var(--red);border-radius:3px;padding:0 5px;font-family:serif;font-size:15px}
+details{border-top:1px solid var(--line);padding-top:12px;margin-top:15px}summary{cursor:pointer;font-weight:600}details p{font-size:13px;margin:8px 0}
+@media(max-width:800px){main{padding:18px 14px}.panel{grid-template-columns:1fr;margin-top:18px}form,article{padding:20px}form{gap:12px}h1{font-size:29px}article{min-height:340px}.poem,.poem.long{font-size:clamp(18px,5.5vw,24px);letter-spacing:.06em}header b{font-size:12px}header small{font-size:11px}}
+main{max-width:1180px}.panel{grid-template-columns:320px 1fr 1fr}form,article{padding:22px 24px}article.first{background:#faf8ef;border-left:1px solid #e3e4d7}article .stamp{font:600 14px/1.7 monospace;padding:0 8px}article.first .stamp{color:#596b61;border-color:#596b61}
+#out,#old{font-size:clamp(17px,2.05vw,24px);letter-spacing:.07em}#out.long,#old.long{font-size:19px}.foot{min-height:64px;text-align:center;overflow-wrap:anywhere}#msg{margin-bottom:22px}small{text-align:right}#prompt{font-size:16px}h2{margin:0 0 16px}article .text{padding:24px 0}
+@media(max-width:970px){.panel{grid-template-columns:1fr 1fr}form{grid-column:span 2;grid-template-columns:1fr 1fr;align-items:end}.bar,#go{grid-column:span 2}article{min-height:360px}#out,#old{font-size:22px}}@media(max-width:600px){.panel{display:flex;flex-direction:column}form{grid-template-columns:1fr}form>*{grid-column:span 2}form,article{padding:18px 20px}article{min-height:290px}article .text{padding:10px 0}.foot{min-height:40px}#out,#old{font-size:20px}h1{margin-top:13px}small{font-size:12px}p{font-size:14px}}
+#trace{border-block:1px solid #c9d2c7;margin-top:19px;padding:14px 0;display:grid;grid-template-columns:1fr 2.6fr;gap:10px;align-items:center}
+#trace b{font-size:16px;font-weight:550;color:#225c4e}#trace small{font-size:12px}#trajectory{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;text-align:center}
+#trajectory span{border-left:1px solid #c4ccc0;font:500 19px/1.6 STKaiti,KaiTi,serif}#trajectory em{color:#a2472f;font:500 14px system-ui;margin-right:10px}
+#prelude{grid-column:1/-1;color:#5d6c63;font-size:13px}#prelude:empty{display:none}.panel{margin-top:18px}.bar button{padding-block:5px}
+@media(max-width:670px){#trace{grid-template-columns:1fr}#trajectory span{font-size:15px;display:flex;flex-direction:column}#trajectory em{font-size:12px;margin:0}#trajectory span:first-child{border:0}#trace br{display:none}#trace small{margin-left:6px}}
+</style></head>
+<body><main><header><b>LateBind / Poetry V4</b><small>两版各 714 万参数　·　离线运行</small></header>
+<h1>落笔之前</h1><p>两版共用题目和随机数。V4 先构思四段，再逐句写作。赭色字标出韵脚。</p>
+<section id="trace"><div><b>V4 构思 · <span id="phase">动笔前</span></b><br><small>每段显示一个预测意象</small></div><div id="trajectory"></div><div id="prelude"></div></section>
+<div class="panel"><form id="form">
+<div class="bar"><button type="button" aria-pressed="true">诗</button><button type="button" aria-pressed="false">词</button><button type="button" aria-pressed="false">曲</button></div>
+<div class="two"><label>体裁<select id="kind"></select></label><label>韵部<select id="rhyme"></select></label></div>
+<div class="two"><label>主题<select id="theme"></select></label><label>情绪<select id="mood"></select></label></div>
+<label><span class="row"><span>首句</span><small id="hint"></small></span><input id="prompt" placeholder="可留空，不带标点" autocomplete="off"></label>
+<label><span class="row"><span>意象提示（可选）</span><small>每段一字，提示用</small></span><input id="plan" maxlength="4" autocomplete="off" placeholder="例如　雨舟烟归"></label>
+<div class="row"><label><input id="assist" type="checkbox"> 额外格律辅助</label><label>温度 <output id="temp">0.80</output></label></div>
+<input type="range" style="margin:0;padding:0;height:12px" aria-label="采样温度" id="temperature" min=".45" max="1.15" step=".05" value=".80">
+<button type="submit" id="go" disabled>正在加载…</button>
+</form><article class="first"><div class="row"><span class="stamp">V3</span><button id="copyOld" type="button" disabled>复制作品</button></div>
+<div class="text"><h2 id="oldTitle"></h2><div class="poem" id="old"></div></div><div class="foot" id="oldMarks"></div></article><article><div class="row"><span class="stamp">V4</span><button id="copy" type="button" disabled>复制作品</button></div>
+<div class="text"><h2 id="title">五言四句</h2><div class="poem" id="out" aria-live="polite"></div></div>
+<div class="foot" id="marks"></div></article></div>
+<div id="msg" role="status"></div>
+<details><summary>如何使用与理解结果</summary>
+<p>构思栏从四个 128 维向量各读出一个相对突出的意象，解读时排除直接用作主题的十个标签，并将每个标签的全篇平均分扣去 38%，用于观察模型倾向。它不是必须写出的字，也不保证四段情节完整。无完整首句时，先按已有条件构思，在首句完成后更新后三段。若只给体裁，初始构思是该体裁的共同先验。额外提示可引导方向，留空也能生成。</p>
+<p>首句会原样保留。清空首句即可从零生成。四个意象字分别提示全篇四个阶段，不保证按字出现。更低的温度让模型集中在高概率候选上。点击「再写一组」会重新采样。</p>
+<p>关闭辅助后，模型仍收到体裁、句中位置及所选主题等提示，标点和韵脚均由模型生成。开启后固定句长和标点，采用常见韵位，并根据训练集双字搭配、重复用字和部分平仄偏好调整分数。如梦令会复用叠句。直接采样时两版均 用学到的字音向量和位置权重为韵脚打分，不限选字。韵位结果由同一份简化韵表核对，只检查指定位置能否共享候选韵部，诗的韵脚还须用字不同。自填首句优先于选韵。多音字、变体、衬字及完整声律仍需人工复核。</p>
+<p>两版模型均以有符号 8 位权重打包，在浏览器还原为浮点值计算。元曲训练仅有 73 首正文字数符合所选句式的小令，可能复现旧句。模型不会检索整篇原文。结果仅供创作参考。</p>
+<p>语料来自 chinese-poetry/chinese-poetry。诗韵参考 LingDong-/cope 的平水韵表，词曲韵字索引参考维基文库《词林正韵》和《中原音韵》正文。各索引均经过简化和词表过滤。</p></details>
+</main><script>
+const vocab=@@VOCAB@@, desc=@@PARAMS@@, models={V3:{},V4:{}};let weights;
+const el=id=>document.getElementById(id);
+function unpack(){
+ const raw=atob(document.getElementById('blob').textContent.trim());
+ for(const version of Object.keys(desc))for(const [name,[off,n,s]] of Object.entries(desc[version])){
+  let w=new Float32Array(n);
+  for(let i=0;i<n;i++){let b=raw.charCodeAt(off+i);w[i]=(b>=128?b-256:b)*s[Math.floor(i/(n/s.length))]}
+  models[version][name]=w;
+ }
+}
+const fields=@@FIELDS@@,labels=Object.keys(fields);
+const lookup=Object.create(null);
+for(let [j,chars] of Object.values(fields).entries())for(let ch of new Set(chars))(lookup[ch]??=[]).push(j);
+function makePlan(control,opening){
+ const {topic,mood,plan,name}=control;
+ const E=models.V4['emb.weight'],matrix=models.V4['scene.weight'],f=Object.keys(meta).indexOf(name);
+ const W=vec(354*256);
+ W.set(E.subarray(7660*256,7899*256));
+ W.set(E.subarray(8016*256,8131*256),239*256);
+ const A=W.subarray(0,128*256),B=W.subarray(128*256,192*256),C=W.subarray(192*256,226*256),D=W.subarray(226*256);
+ function forecast(withTags,op){
+  let last=vec(128),stage=[];
+  const base=vec(256);base[204+f]=base[255]=1;
+  for(let ch of op){
+   for(let j of (lookup[ch]||[]))base[j]=Math.min(2,base[j]+1);
+   let z=mv(matrix.subarray(0,30*256),E.subarray(idx[ch]*256,(idx[ch]+1)*256)),r=.16*5.48/Math.max(1e-12,Math.hypot(...z));
+   for(let j=0;j<30;j++)base[225+j]+=z[j]*r
+  }
+  if(withTags){
+   if(topic)base[Object.keys(themes).indexOf(topic)]+=2.4;
+   if(mood)base[221+Object.keys(moods).indexOf(mood)]=1;
+   for(let c of plan)for(let j of (lookup[c]||[]))base[136+j]=Math.min(1.1,base[136+j]+.55)
+  }
+  for(let s=0;s<4;s++){
+    let x=base.slice();x[217+s]=1;
+    if(withTags&&plan)for(let j of (lookup[plan[s]]||[]))x[68+j]=1;
+    last=plus(mv(A,x),mv(B,last));
+    for(let i=0;i<128;i++)last[i]=Math.tanh(last[i]);
+    stage.push({score:mv(C,last),state:last});
+  }
+  return stage
+ }
+ const base=forecast(false,''),pre=forecast(true,''),post=opening?forecast(true,opening):pre;
+ let trajectory=[];
+ for(let s=0;s<4;s++){
+  const p=(s?post:pre)[s],shift=vec(256),delta=vec(68);
+  for(let i=0;i<128;i++)for(let j=0;j<256;j++)shift[j]+=p.state[i]*D[i*256+j];
+  let rank=vec(68);
+  for(let j=0;j<68;j++){
+   let echo=Math.min(2.5,Math.max(-2.5,post[0].score[j]-base[0].score[j]));
+   delta[j]=p.score[j]-base[s].score[j]+echo*[0,.08,.05,.23][s];
+   let labelScore=s===0&&opening?1.22*post[0].score[j]-base[0].score[j]:delta[j]+.22*p.score[j];
+   rank[j]=labelScore
+  }
+  let bonus=[];
+  for(let [ch,ids] of Object.entries(lookup)){
+   if(!idx[ch])continue;
+   const change=ids.reduce((a,j)=>a+Math.max(-2.2,Math.min(2.2,delta[j])),0)/(ids.length**.62);
+   bonus.push([idx[ch],change])
+  }
+  trajectory.push({rank,bonus,shift})
+ }
+ for(let row of trajectory){
+  let best=-Infinity;
+  for(let j=10;j<labels.length;j++){
+   let amount=row.rank[j]-.38*trajectory.reduce((v,k)=>v+k.rank[j],0)/4;
+   if(amount>best){best=amount;row.choice=labels[j]}
+  }
+ }
+ return trajectory
+}
+function paintPlan(p,revision){
+ el('phase').textContent=revision?'首句后':'动笔前';
+ el('trajectory').replaceChildren();
+ for(let i=0;i<4;i++){
+  let node=document.createElement('span'),mark=document.createElement('em');
+  mark.textContent='起承转合'[i];node.append(mark,p[i].choice);el('trajectory').append(node)
+ }
+}
+function planLogits(l,stage,place,t,width){
+ if(place[2]>1){
+  let coef=t<width?.30:[.37,.42,.42,.55][place[6]];
+  for(let [i,v] of stage.bonus)l[i]+=coef*v
+ }
+}
+function memory(raw,s,tag){
+ const weights3=weights,f=tag[0]-7900,ls=meta[Object.keys(meta)[f]][2],line=ls[s.t][0],groups=[vec(256),vec(256),vec(256)],counts=[0,0,0];
+ for(let i=0;i<s.t;i++){
+  let a=ls[i][0];if(a>=line||!ls[i][2])continue;
+  const entry=s.raw[i+1];
+  for(let k=0;k<3;k++){
+   if(k===0&&a!==0||k===2&&a!==line-1)continue;
+   counts[k]++;plus(groups[k],entry)
+  }
+ }
+ const m=weights3.mix,ctx=vec(256);
+ for(let k=0;k<3;k++)if(counts[k]){
+  const scale=counts[k]**(-.66);
+  for(let j=0;j<256;j++){groups[k][j]*=scale;ctx[j]+=m[k*256+j]*groups[k][j]}
+ }
+ const mat=weights3['scene.weight'],z=mv(mat,groups[1]);
+ for(let j=0;j<256;j++){
+   let acc=0;for(let i=0;i<32;i++)acc+=mat[i*256+j]*z[i];
+   ctx[j]+=acc*weights3.style[f*8+7]
+ }
+ plus(raw,ctx)
+}
+function sound(l,s,name){
+ const f=Object.keys(meta).indexOf(name),t=s.length,place=meta[name][2],a=place[t],w=weights.style.subarray(f*8),T=weights.tone,P=weights.phone;
+ const tune=weights===models.V4&&f<4;
+ if(tune&&a[2]===1&&a[4]>=0){
+   for(let i=0;i<l.length;i++)l[i]+=weights['emb.weight'][8131*256+i]
+ }
+ const ptr=f*256+2*t,pitch=a[2]?w[2]*(weights.metre[ptr]+(t>=2?weights.metre[ptr+1]*T[idx[s[1]]]:0)):0;
+ if(pitch)for(let j=0;j<l.length;j++)l[j]+=pitch*T[j];
+ if(a[2]===1&&a[4]>=0){
+  const old=place.findIndex(q=>q[2]===1&&q[4]===a[4]);
+  if(old<t){
+   const b=idx[s[old]];let mag=0;
+   for(let i=0;i<12;i++)mag+=P[12*b+i]**2;
+   const scale=w[0]/Math.max(.01,Math.sqrt(mag));
+   for(let j=0;j<l.length;j++){
+    let norm=0,product=0;
+    for(let k=0;k<12;k++){let v=P[12*j+k];norm+=v*v;product+=v*P[12*b+k]}
+    l[j]+=scale*product/Math.max(.01,Math.sqrt(norm))
+    if(tune){
+       const offset=8163*256, e=weights['emb.weight'],cos=product/Math.max(.01,Math.sqrt(norm))/Math.max(.01,Math.sqrt(mag));
+       l[j]+=Math.max(-3,-Math.log1p(Math.exp(-e[offset]*cos-e[offset+1])))
+    }
+   }
+   l[b]+=w[1]
+  }
+ }
+ for(let i=Math.max(0,t-64);i<t;i++){
+  const id=idx[s[i]],lag=t-i-1;
+  if(id>3)l[id]+=w[3]+(lag===0?w[4]:0)+(i&&s[i-1]===s[t-1]&&idx[s[t-1]]>3?w[5]:0)+(lag<6?w[6]:0)
+ }
+ return l
+}
+const vec=n=>new Float32Array(n), sig=x=>1/(1+Math.exp(-x));
+function mv(w,x){
+ const n=x.length,y=vec(w.length/n);
+ for(let i=0;i<y.length;i++){
+  let s=0,j=0,off=i*n;
+  for(;j<n;j++)s+=w[off+j]*x[j];
+  y[i]=s;
+ }
+ return y
+}
+function plus(a,b){for(let j=0;j<a.length;j++)a[j]+=b[j];return a}
+function norm(x,k){
+ let s=0,y=vec(256),g=weights[k];
+ for(let j=0;j<256;j++)s+=x[j]*x[j];
+ let r=1/Math.sqrt(1e-6+s/256);
+ for(let j=0;j<256;j++)y[j]=x[j]*r*g[j];
+ return y
+}
+function attn(x,c){
+ let qkv=mv(weights['qkv.weight'],norm(x,'norm.weight'));
+ c.k.push(qkv.slice(256,320));c.v.push(qkv.slice(320));
+ if(c.k.length>64){c.k.shift();c.v.shift()}const y=vec(256),N=c.k.length;
+ for(let h=0;h<4;h++){
+  let s=vec(N),peak=-Infinity,tot=0;
+  for(let t=0;t<N;t++){
+   let val=0;
+   for(let j=0;j<64;j++)val+=qkv[h*64+j]*c.k[t][j];
+   s[t]=val/8-(N-t-1)*.5*Math.pow(.25,h);
+   peak=Math.max(s[t],peak);
+  }
+  for(let t=0;t<N;t++){s[t]=Math.exp(s[t]-peak);tot+=s[t]}
+  for(let t=0;t<N;t++)for(let j=0;j<64;j++)y[h*64+j]+=c.v[t][j]*s[t]/tot;
+ }
+ return plus(x,mv(weights['proj.weight'],y))
+}
+function fresh(){return {raw:[],s:Array.from({length:8},()=>vec(256)),k:[],v:[],sum:vec(256),z:vec(weights.phone?32:128),m:null,t:-1}}
+function run(id,c,tag,draft=null){
+ c.t++;
+ let x=weights['emb.weight'].slice(id*256,id*256+256);
+ for(let j=0;j<256;j++)x[j]*=8;
+ if(weights.phone){c.raw.push(x.slice());memory(x,c,tag)}
+ if(draft)plus(x,draft.shift);
+ const gains=[2.3,4,1.6,2.3,1.6,2.1,3.2];
+ for(let i=0;i<7;i++)if(tag[i])for(let j=0;j<256;j++)x[j]+=gains[i]*weights['emb.weight'][256*tag[i]+j];
+ for(let i=0;i<8;i++){
+  const p='blocks.'+i+'.', b=weights[p+'b'],fv=mv(weights[p+'fv.weight'],norm(x,p+'norm1.weight')),s=c.s[i];
+  for(let j=0;j<256;j++){
+   const f=Math.max(.15,sig(fv[j]+b[j]));s[j]=f*s[j]+(1-f)*Math.tanh(fv[256+j]);
+  }
+  plus(x,mv(weights[p+'wo.weight'],s));
+  let a=mv(weights[p+'w12.weight'],norm(x,p+'norm2.weight'));
+  for(let j=0;j<512;j++)a[j]=a[j]*sig(a[j])*a[j+512];
+  plus(x,mv(weights[p+'w3.weight'],a.subarray(0,512)));
+  if(i===3)attn(x,c);
+ }
+ let h=norm(x,'final.weight');
+ if(c.t>=1&&c.t<=5)plus(c.sum,h);
+ if(c.t===5){for(let j=0;j<256;j++)c.sum[j]/=5;c.m=mv(weights['val.weight'],c.sum)}
+ if(c.t>=5){
+  let a=mv(weights['read.weight'],h),b=weights['bias'],s=0,r=0;
+  for(let j=0;j<16;j++){s+=a[j+64]*c.m[j];r+=a[j+64]*a[j+64]}
+  s/=Math.max(1e-12,Math.sqrt(r));
+  for(let j=0;j<32;j++){
+   let f=Math.max(.15,sig(a[j]+b[j]));
+   c.z[j]=f*c.z[j]+(1-f)*Math.tanh(a[j+32])*s
+  }
+  plus(h,mv(weights['out.weight'],c.z))
+ }
+ return h
+}
+const book=@@BOOK@@,meta=@@META@@,plans=@@PLANS@@,themes=@@THEMES@@,moods=@@MOODS@@,pairs=@@PAIRS@@;
+const idx=Object.fromEntries(vocab.map((v,i)=>[v,i])),temps=el('temperature');
+let active='诗',busy=false,poem='';
+const indexes={};
+for(const type of ['诗','词','曲']){
+ indexes[type]=[{}, {}, {}];
+ book[type].forEach(([p,z],i)=>[p,z,p+z].forEach((s,t)=>{for(let c of s)(indexes[type][t][c]??=[]).push(i+1)}));
+}
+function fill(id,opts){el(id).replaceChildren(...opts.map(([s,v])=>new Option(s,v)))}
+function config(){
+ const name=el('kind').value,[g,l,s]=meta[name];
+ el('hint').textContent='最多 '+l[0]+' 字';el('prompt').maxLength=l[0];
+ if(el('prompt').value.length>l[0])el('prompt').value='';
+ const tone=s.find(k=>k[4]===0)[5];
+ const opts=book.labels[g].map((str,i)=>[str,i+1]).filter(([_,n])=>tone===2||book[g][n-1][tone].length);
+ fill('rhyme',[['自动',0],...opts]); controls()
+}
+function selectType(type){
+ active=type;
+ document.querySelectorAll('.bar button').forEach(b=>b.setAttribute('aria-pressed',String(b.textContent===active)));
+ fill('kind',Object.keys(meta).filter(n=>meta[n][0]===type).map(n=>[n,n]));config()
+}
+function controls(){
+ el('rhyme').disabled=busy||(!el('assist').checked&&active!=='诗');
+ if(el('rhyme').disabled&&!busy)el('rhyme').value='0';
+}
+function groupList(name,tone,ch){
+ const g=meta[name][0];
+ let ls=indexes[g][tone][ch]||[];
+ if(name==='西江月')ls=ls.filter(i=>book[g][i-1][0]&&book[g][i-1][1]);
+ return ls
+}
+function draw(h,state,control,place){
+ const [line,j,left,punct,gid,tone,stage,tt,pp,qq,hint]=place;
+ const {guide,name,genre,topic,mood,plan,temp,rhyme,prompt}=control;
+ const s=state.text,t=s.length,mark=gid>=0&&left===1, prev=s.at(-1);
+ let ch=prompt[t];
+ if(!ch&&guide){
+  if(!left)ch=punct;
+  else if(name==='如梦令'&&line===5)ch=s[t-3];
+ }
+ if(!ch){
+  const l=mv(weights['emb.weight'],h);if(weights.phone)sound(l,s,name);if(state.draft)planLogits(l,state.draft[stage],place,t,meta[name][1][0]);
+  if(guide){
+   l[idx['，']]=l[idx['。']]=-Infinity;
+   const freq={};for(const c of s)freq[c]=(freq[c]||0)+1;
+   for(const c of Object.keys(freq))l[idx[c]]-=Math.min(3,1.18*freq[c]);
+   for(let k=0;k<t-1;k++)if(s[k]===prev&&!('，。'.includes(prev)))l[idx[s[k+1]]]-=9;
+   if(j&&prev){
+    if(t>=2&&prev===s[t-2])l[idx[prev]]=-Infinity;
+    for(const [c,amt] of Object.entries(pairs[prev]||{}))l[idx[c]]+=amt*(j%2?.91:.29);
+   }
+   for(const c of themes[topic]||'')if(!s.includes(c))l[idx[c]]+=.57;
+   for(const c of moods[mood]||'')if(!s.includes(c))l[idx[c]]+=.24;
+   if(plan&&!s.includes(plan[stage]))l[idx[plan[stage]]]+=.72;
+   if(hint)for(const c of book[hint])l[idx[c]]+=.74;
+  }
+  let top=[];
+  const grp=state.r[gid]||(gid===0?rhyme:0);
+  for(let k=2;k<vocab.length;k++){
+   if(!Number.isFinite(l[k])||(top.length>=32&&l[k]<=l[top[31]]))continue;
+   if(guide&&mark){
+    const gs=groupList(name,tone,vocab[k]);
+    if(!gs.length||(grp&&!gs.includes(grp)))continue;
+    if(genre!=='曲'&&state.used[gid]?.includes(vocab[k]))continue;
+   }
+   let pos=top.length;
+   while(pos&&l[k]>l[top[pos-1]])pos--;
+   top.splice(pos,0,k);if(top.length>32)top.pop()
+  }
+  if(!top.length)throw Error('此韵部可用的字太少，请选择其他韵部。');
+  const ps=top.map(k=>Math.exp((l[k]-l[top[0]])/temp));
+  let u=control.dice[t]*ps.reduce((a,b)=>a+b,0);ch=vocab[top.at(-1)];
+  for(let k=0;k<top.length;k++){u-=ps[k];if(u<0){ch=vocab[top[k]];break}}
+ }
+ if(guide&&mark){
+  const gs=groupList(name,tone,ch);
+  if(!state.r[gid]){
+   const forced=gid===0?rhyme:0;
+   if(gs.length)state.r[gid]=gs.includes(forced)?forced:gs.reduce((a,b)=>book[genre][a-1].join('').length>=book[genre][b-1].join('').length?a:b);
+   if(!gs.length||(forced&&forced!==state.r[gid]))state.note='首句优先，未完全按指定韵部生成。';
+  }
+  (state.used[gid]??=[]).push(ch)
+ }
+ state.text+=ch;return idx[ch]
+}
+function display(state,control){
+ const box=el(state.box),{guide,places,name}=control;
+ box.replaceChildren();poem='';
+ let count=0;
+ for(let i=0;i<state.text.length;i++){
+  const c=state.text[i],p=places[i];
+  poem+=c;
+  if(p[2]===1&&p[4]>=0){let tag=document.createElement('b');tag.textContent=c;box.append(tag)}
+  else box.append(c);
+  if('，。'.includes(c)){
+   count++;
+   if(name==='山坡羊'&&[1,4,8,10].includes(count))continue;
+   if(name==='如梦令'&&count===5)continue;
+   if(name==='蝶恋花'&&[2,7].includes(count))continue;
+   if(name==='鹧鸪天'&&count===5)continue;
+   box.append('\n');poem+='\n';
+  }
+ }
+}
+async function generate(){
+ if(busy)return;
+ let name=el('kind').value,[genre,lens,places]=meta[name],prompt=el('prompt').value.trim(),plan=el('plan').value.trim(),topic=el('theme').value,mood=el('mood').value;
+ if(prompt.length>lens[0]||plan&&plan.length!==4||!/^[一-鿿]*$/.test(prompt+plan)){el('msg').textContent='首句请用不带标点的汉字。意象可留空，或填四个字。';return}
+ for(let c of prompt+plan)if(!idx[c]){el('msg').textContent='词表里没有「'+c+'」，请换一个字。';return}
+ let guide=el('assist').checked,temp=Number(temps.value),rhyme=Number(el('rhyme').value);
+ const control={name,genre,topic,mood,plan,prompt,guide,temp,rhyme,places};
+ control.dice=Array.from(places,()=>Math.random());
+ busy=true;document.querySelectorAll('form button, form input, form select,article button').forEach(x=>x.disabled=true);
+ el('go').textContent='正在写作…';el('msg').textContent='正在本机逐字生成…';
+ const states=['V3','V4'].map((v,i)=>{
+  weights=models[v];const box=i?'out':'old',foot=i?'marks':'oldMarks';
+  el(box).className='poem'+(lens.length>=8?' long':'');el(box).textContent='';
+  el(i?'title':'oldTitle').textContent=name+(topic?' · '+topic:'');
+  el(foot).textContent=guide?'开启辅助':'直接采样';
+  return {text:'',r:{},used:{},note:'',v,box,foot,token:0,st:fresh()}
+ });
+ try{
+  const supplied=prompt.length===lens[0];
+  states[1].draft=makePlan(control,supplied?prompt:'');
+  paintPlan(states[1].draft,false);el('prelude').textContent='';
+  await new Promise(r=>setTimeout(r,130));
+  const tb=topic?7940+Object.keys(themes).indexOf(topic):0,mb=mood?7960+Object.keys(moods).indexOf(mood):0,rb=genre==='诗'&&rhyme?7979+rhyme:0;
+  for(const p of places){
+   const tags=[p[7],p[8],p[9],tb,mb,rb,idx[plan[p[6]]]||0];
+   for(const state of states){
+    weights=models[state.v];
+    if(state.draft&&!supplied&&state.text.length===lens[0]){
+      const initial=state.draft.map(k=>k.choice).join(' · ');
+      state.draft=makePlan(control,state.text);
+      paintPlan(state.draft,true);el('prelude').textContent='动笔前　'+initial;
+    }
+    let h=run(state.token,state.st,tags,state.draft?.[p[6]]);
+    state.token=draw(h,state,control,p);
+    display(state,control)
+   }
+   if(states[0].text.length%2===0)await new Promise(r=>setTimeout(r,0))
+  }
+  for(const state of states){
+   const sets={},ends=[],s=state.text;
+   let ok=true;
+   places.forEach((p,j)=>{
+    if(!p[2]?s[j]!==p[3]:'，。'.includes(s[j]))ok=false;
+    if(p[2]!==1||p[4]<0)return;
+    const k=p[4],gs=groupList(name,p[5],s[j]);
+    sets[k]=k in sets?sets[k].filter(v=>gs.includes(v)):gs;ends.push(s[j])
+   });
+   const match=Object.values(sets).every(gs=>gs.length)&&(genre!=='诗'||ends.length===new Set(ends).size);
+   el(state.foot).textContent=(guide?'开启辅助':'直接采样')+'　·　'+(!ok?'句式有偏差':match?'韵位通过':'韵位未通过')+'　'+ends.join('、');
+  }
+  el('msg').textContent='已完成　'+(states.find(s=>s.note)?.note||'两版共用随机数。韵位标记仅供参考，未校验完整格律。');
+  el('copy').disabled=el('copyOld').disabled=false
+ }catch(e){el('msg').textContent='生成失败。'+e.message;console.error(e)}
+ finally{
+  busy=false;document.querySelectorAll('form button, form input, form select').forEach(x=>x.disabled=false);el('go').textContent='再写一组';controls();
+ }
+}
+for(let [button,box] of [['copy','out'],['copyOld','old']])el(button).onclick=async()=>{
+ try{await navigator.clipboard.writeText(el(box).textContent.trim());el('msg').textContent='已复制作品。'}
+ catch{const r=document.createRange();r.selectNodeContents(el(box));const s=getSelection();s.removeAllRanges();s.addRange(r);el('msg').textContent='文字已选中，请手动复制。'}
+};
+document.querySelectorAll('.bar button').forEach(e=>e.onclick=()=>selectType(e.textContent));
+el('form').onsubmit=e=>{e.preventDefault();generate()};
+el('kind').onchange=config;el('theme').onchange=()=>el('plan').value='';
+el('assist').onchange=controls;temps.oninput=()=>el('temp').textContent=Number(temps.value).toFixed(2);
+window.addEventListener('DOMContentLoaded',()=>{
+ unpack();fill('theme',[['不限',''],...Object.keys(themes).map(k=>[k,k])]);fill('mood',[['不限',''],...Object.keys(moods).map(k=>[k,k])]);
+ selectType('诗');el('theme').value='山居';el('mood').value='清幽';el('plan').value='';el('prompt').value='山中一夜雨';generate()
+});
+</script>
+<script type="application/octet-stream" id="blob">@@B64@@</script>
+<!-- @@LICENSE@@ -->
+</body></html>

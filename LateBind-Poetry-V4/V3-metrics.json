@@ -1,0 +1,268 @@
+{
+  "test": {
+    "五言四句": {
+      "n": 165,
+      "characters": 3300,
+      "char_loss": 5.486401584509648,
+      "hit": 0.11484848484848485,
+      "tail_loss": 5.4586826208866,
+      "tail_count": 660,
+      "matched": 138,
+      "gap": 0.818160950053822
+    },
+    "七言四句": {
+      "n": 504,
+      "characters": 14112,
+      "char_loss": 5.327774023523136,
+      "hit": 0.13520408163265307,
+      "tail_loss": 5.355795311549353,
+      "tail_count": 3024,
+      "matched": 423,
+      "gap": 0.5893780617486863
+    },
+    "五言八句": {
+      "n": 685,
+      "characters": 27400,
+      "char_loss": 5.430909400438741,
+      "hit": 0.12200729927007299,
+      "tail_loss": 5.561511456357302,
+      "tail_count": 5480,
+      "matched": 559,
+      "gap": 0.4581560844922588
+    },
+    "七言八句": {
+      "n": 389,
+      "characters": 21784,
+      "char_loss": 5.462167261454974,
+      "hit": 0.12463275798751378,
+      "tail_loss": 5.493294739580195,
+      "tail_count": 4668,
+      "matched": 331,
+      "gap": 0.4209924630865442
+    },
+    "浣溪沙": {
+      "n": 29,
+      "characters": 1218,
+      "char_loss": 4.983626229422433,
+      "hit": 0.1469622331691297,
+      "tail_loss": 5.265579574409572,
+      "tail_count": 174,
+      "matched": 19,
+      "gap": 0.20673627963011293
+    },
+    "菩萨蛮": {
+      "n": 33,
+      "characters": 1452,
+      "char_loss": 4.980506308479415,
+      "hit": 0.15633608815426997,
+      "tail_loss": 5.159953558083736,
+      "tail_count": 264,
+      "matched": 20,
+      "gap": 0.06793785817695386
+    },
+    "西江月": {
+      "n": 18,
+      "characters": 900,
+      "char_loss": 5.487141554090712,
+      "hit": 0.13333333333333333,
+      "tail_loss": 5.481158381760722,
+      "tail_count": 198,
+      "matched": 12,
+      "gap": 0.10710263493085148
+    },
+    "鹧鸪天": {
+      "n": 14,
+      "characters": 770,
+      "char_loss": 5.048939751959466,
+      "hit": 0.15844155844155844,
+      "tail_loss": 5.196403775896345,
+      "tail_count": 168,
+      "matched": 6,
+      "gap": 0.004519371759323846
+    },
+    "如梦令": {
+      "n": 8,
+      "characters": 264,
+      "char_loss": 4.824348565303918,
+      "hit": 0.1590909090909091,
+      "tail_loss": 5.7359349727630615,
+      "tail_count": 40,
+      "matched": 4,
+      "gap": 0.16448445320129396
+    },
+    "蝶恋花": {
+      "n": 18,
+      "characters": 1080,
+      "char_loss": 4.944067100242332,
+      "hit": 0.1648148148148148,
+      "tail_loss": 5.368077860938178,
+      "tail_count": 216,
+      "matched": 11,
+      "gap": 0.05259973031503183
+    },
+    "天净沙": {
+      "n": 4,
+      "characters": 112,
+      "char_loss": 4.433658804212298,
+      "hit": 0.20535714285714285,
+      "tail_loss": 4.548611164093018,
+      "tail_count": 20,
+      "matched": 2,
+      "gap": 0.07372007369995118
+    },
+    "山坡羊": {
+      "n": 4,
+      "characters": 172,
+      "char_loss": 5.355647242346476,
+      "hit": 0.1511627906976744,
+      "tail_loss": 6.940601706504822,
+      "tail_count": 8,
+      "matched": 3,
+      "gap": 0.37713396549224854
+    },
+    "总体": {
+      "n": 1871,
+      "characters": 72564,
+      "char_loss": 5.391713052762986,
+      "hit": 0.1276390496665013,
+      "tail_loss": 5.475240027489035,
+      "tail_count": 14920,
+      "matched": 1528,
+      "gap": 0.462229177140039
+    }
+  },
+  "paired": {
+    "n": 128,
+    "form_ok": 128,
+    "rhyme_ok": 125,
+    "dup_pair": 0,
+    "whole_match": 0,
+    "any_line_match": 1
+  },
+  "echo": {
+    "思乡": 13,
+    "送别": 17,
+    "江南": 11,
+    "春景": 9,
+    "秋夜": 13,
+    "山居": 10,
+    "边塞": 3,
+    "怀古": 10,
+    "相思": 21,
+    "咏梅": 12
+  },
+  "forms": {
+    "五言四句": {
+      "n": 32,
+      "form_ok": 32,
+      "rhyme_ok": 30,
+      "dup_pair": 0,
+      "whole_match": 0,
+      "any_line_match": 0
+    },
+    "七言四句": {
+      "n": 32,
+      "form_ok": 32,
+      "rhyme_ok": 30,
+      "dup_pair": 0,
+      "whole_match": 0,
+      "any_line_match": 0
+    },
+    "五言八句": {
+      "n": 32,
+      "form_ok": 32,
+      "rhyme_ok": 25,
+      "dup_pair": 0,
+      "whole_match": 0,
+      "any_line_match": 0
+    },
+    "七言八句": {
+      "n": 32,
+      "form_ok": 32,
+      "rhyme_ok": 25,
+      "dup_pair": 0,
+      "whole_match": 0,
+      "any_line_match": 0
+    },
+    "浣溪沙": {
+      "n": 32,
+      "form_ok": 32,
+      "rhyme_ok": 24,
+      "dup_pair": 0,
+      "whole_match": 0,
+      "any_line_match": 0
+    },
+    "菩萨蛮": {
+      "n": 32,
+      "form_ok": 32,
+      "rhyme_ok": 21,
+      "dup_pair": 6,
+      "whole_match": 0,
+      "any_line_match": 0
+    },
+    "西江月": {
+      "n": 32,
+      "form_ok": 31,
+      "rhyme_ok": 5,
+      "dup_pair": 0,
+      "whole_match": 0,
+      "any_line_match": 0
+    },
+    "鹧鸪天": {
+      "n": 32,
+      "form_ok": 32,
+      "rhyme_ok": 12,
+      "dup_pair": 2,
+      "whole_match": 0,
+      "any_line_match": 0
+    },
+    "如梦令": {
+      "n": 32,
+      "form_ok": 31,
+      "rhyme_ok": 22,
+      "dup_pair": 14,
+      "whole_match": 0,
+      "any_line_match": 0
+    },
+    "蝶恋花": {
+      "n": 32,
+      "form_ok": 30,
+      "rhyme_ok": 19,
+      "dup_pair": 1,
+      "whole_match": 0,
+      "any_line_match": 0
+    },
+    "天净沙": {
+      "n": 32,
+      "form_ok": 30,
+      "rhyme_ok": 5,
+      "dup_pair": 2,
+      "whole_match": 0,
+      "any_line_match": 1
+    },
+    "山坡羊": {
+      "n": 32,
+      "form_ok": 30,
+      "rhyme_ok": 4,
+      "dup_pair": 21,
+      "whole_match": 0,
+      "any_line_match": 0
+    }
+  },
+  "free": {
+    "n": 384,
+    "form_ok": 376,
+    "rhyme_ok": 222,
+    "dup_pair": 46,
+    "whole_match": 0,
+    "any_line_match": 1
+  },
+  "tone": {
+    "within_all": 1152,
+    "within_n": 997,
+    "within_ok": 973,
+    "between_all": 1600,
+    "between_n": 1370,
+    "between_ok": 1318
+  }
+}

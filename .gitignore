@@ -12,3 +12,10 @@ venv/
 *.tmp
 *.swp
 runs/
+
+# Reassembled from checkpoints/ by restore.py
+/LateBind-Poetry-V4/v3.pt
+/LateBind-Poetry-V4/v4.pt
+/LateBind-Poetry-V4/main.pt
+/LateBind-Poetry-V4/last.pt
+/LateBind-Poetry-V4.html
