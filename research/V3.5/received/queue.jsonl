@@ -1,0 +1,72 @@
+{"time": 1797867970.5449727, "job": "A11", "state": "queued"}
+{"time": 1797867970.5453115, "job": "A12", "state": "queued"}
+{"time": 1797867970.545668, "job": "A13", "state": "queued"}
+{"time": 1797867970.546091, "job": "F11", "state": "queued"}
+{"time": 1797867970.5463686, "job": "M11", "state": "queued"}
+{"time": 1797867970.5466347, "job": "M12", "state": "queued"}
+{"time": 1797867970.5468938, "job": "F12", "state": "queued"}
+{"time": 1797867970.547188, "job": "F13", "state": "queued"}
+{"time": 1797867970.547514, "job": "M13", "state": "queued"}
+{"time": 1797867970.5477898, "job": "B11", "state": "queued"}
+{"time": 1797867970.548096, "job": "B12", "state": "queued"}
+{"time": 1797867970.5483842, "job": "B13", "state": "queued"}
+{"time": 1797867970.548666, "job": "A14", "state": "queued"}
+{"time": 1797867970.5489457, "job": "F14", "state": "queued"}
+{"time": 1797867970.5492618, "job": "M14", "state": "queued"}
+{"time": 1797867970.549532, "job": "A15", "state": "queued"}
+{"time": 1797867970.5498557, "job": "F15", "state": "queued"}
+{"time": 1797867970.5501857, "job": "M15", "state": "queued"}
+{"time": 1797867971.0693138, "job": "A11", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "A/data", "--out", "A/seed-2711", "--seed", "2711", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797869442.8095958, "job": "A11", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "A/data", "--out", "A/seed-2711", "--seed", "2711", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1471.7398309707642}
+{"time": 1797869442.810772, "job": "A11", "state": "verify", "wall": 1471.7398309707642}
+{"time": 1797869444.1529505, "job": "A12", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "A/data", "--out", "A/seed-2712", "--seed", "2712", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797870922.558793, "job": "A12", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "A/data", "--out", "A/seed-2712", "--seed", "2712", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1478.404245853424}
+{"time": 1797870922.5594778, "job": "A12", "state": "verify", "wall": 1478.404245853424}
+{"time": 1797870924.2452977, "job": "A13", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "A/data", "--out", "A/seed-2713", "--seed", "2713", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797872410.6206427, "job": "A13", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "A/data", "--out", "A/seed-2713", "--seed", "2713", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1486.374862909317}
+{"time": 1797872410.6215322, "job": "A13", "state": "verify", "wall": 1486.374862909317}
+{"time": 1797872412.3086565, "job": "F11", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "F/data", "--out", "F/seed-2711", "--seed", "2711", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797873895.1498787, "job": "F11", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "F/data", "--out", "F/seed-2711", "--seed", "2711", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1482.8404741287231}
+{"time": 1797873895.1509042, "job": "F11", "state": "verify", "wall": 1482.8404741287231}
+{"time": 1797873896.9410186, "job": "M11", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "M/data", "--out", "M/seed-2711", "--seed", "2711", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797875375.4715202, "job": "M11", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "M/data", "--out", "M/seed-2711", "--seed", "2711", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1478.5297243595123}
+{"time": 1797875375.4726515, "job": "M11", "state": "verify", "wall": 1478.5297243595123}
+{"time": 1797875377.2925909, "job": "M12", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "M/data", "--out", "M/seed-2712", "--seed", "2712", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797876854.3505979, "job": "M12", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "M/data", "--out", "M/seed-2712", "--seed", "2712", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1477.0563151836395}
+{"time": 1797876854.3513997, "job": "M12", "state": "verify", "wall": 1477.0563151836395}
+{"time": 1797876856.1837535, "job": "F12", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "F/data", "--out", "F/seed-2712", "--seed", "2712", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797878335.2435963, "job": "F12", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "F/data", "--out", "F/seed-2712", "--seed", "2712", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1479.0585052967072}
+{"time": 1797878335.2444115, "job": "F12", "state": "verify", "wall": 1479.0585052967072}
+{"time": 1797878335.5659916, "job": "F13", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "F/data", "--out", "F/seed-2713", "--seed", "2713", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797879811.9038193, "job": "F13", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "F/data", "--out", "F/seed-2713", "--seed", "2713", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1476.3373336791992}
+{"time": 1797879811.9043763, "job": "F13", "state": "verify", "wall": 1476.3373336791992}
+{"time": 1797879812.6467178, "job": "M13", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "M/data", "--out", "M/seed-2713", "--seed", "2713", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797881292.1701941, "job": "M13", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "M/data", "--out", "M/seed-2713", "--seed", "2713", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1479.5228593349457}
+{"time": 1797881292.1709363, "job": "M13", "state": "verify", "wall": 1479.5228593349457}
+{"time": 1797881421.6699252, "job": "B11", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "Bsrc/train35.py", "--pilot", "--precision", "amp", "--data", "B/data", "--out", "B/seed-2711", "--seed", "2711", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797882919.1723604, "job": "B11", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "Bsrc/train35.py", "--pilot", "--precision", "amp", "--data", "B/data", "--out", "B/seed-2711", "--seed", "2711", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1497.5014262199402}
+{"time": 1797882919.173358, "job": "B11", "state": "verify", "wall": 1497.5014262199402}
+{"time": 1797882919.9313526, "job": "B12", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "Bsrc/train35.py", "--pilot", "--precision", "amp", "--data", "B/data", "--out", "B/seed-2712", "--seed", "2712", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797884417.1504326, "job": "B12", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "Bsrc/train35.py", "--pilot", "--precision", "amp", "--data", "B/data", "--out", "B/seed-2712", "--seed", "2712", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1497.218418598175}
+{"time": 1797884417.1511452, "job": "B12", "state": "verify", "wall": 1497.218418598175}
+{"time": 1797884418.5003986, "job": "B13", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "Bsrc/train35.py", "--pilot", "--precision", "amp", "--data", "B/data", "--out", "B/seed-2713", "--seed", "2713", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797885914.935398, "job": "B13", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "Bsrc/train35.py", "--pilot", "--precision", "amp", "--data", "B/data", "--out", "B/seed-2713", "--seed", "2713", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1496.4344992637634}
+{"time": 1797885914.9362473, "job": "B13", "state": "verify", "wall": 1496.4344992637634}
+{"time": 1797885916.5914593, "job": "A14", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "A/data", "--out", "A/seed-2714", "--seed", "2714", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797887391.2955978, "job": "A14", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "A/data", "--out", "A/seed-2714", "--seed", "2714", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1474.7036592960358}
+{"time": 1797887391.2965317, "job": "A14", "state": "verify", "wall": 1474.7036592960358}
+{"time": 1797887392.5859563, "job": "F14", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "F/data", "--out", "F/seed-2714", "--seed", "2714", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797888871.0390718, "job": "F14", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "F/data", "--out", "F/seed-2714", "--seed", "2714", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1478.452588558197}
+{"time": 1797888871.0399394, "job": "F14", "state": "verify", "wall": 1478.452588558197}
+{"time": 1797888872.403648, "job": "M14", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "M/data", "--out", "M/seed-2714", "--seed", "2714", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797890351.7113307, "job": "M14", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "M/data", "--out", "M/seed-2714", "--seed", "2714", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1479.3071632385254}
+{"time": 1797890351.7126975, "job": "M14", "state": "verify", "wall": 1479.3071632385254}
+{"time": 1797890353.3467078, "job": "A15", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "A/data", "--out", "A/seed-2715", "--seed", "2715", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797891831.0324967, "job": "A15", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "A/data", "--out", "A/seed-2715", "--seed", "2715", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1477.685292482376}
+{"time": 1797891831.033394, "job": "A15", "state": "verify", "wall": 1477.685292482376}
+{"time": 1797891831.3811839, "job": "F15", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "F/data", "--out", "F/seed-2715", "--seed", "2715", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797893321.3512764, "job": "F15", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "F/data", "--out", "F/seed-2715", "--seed", "2715", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1489.9694991111755}
+{"time": 1797893321.3527915, "job": "F15", "state": "verify", "wall": 1489.9694991111755}
+{"time": 1797893321.6873999, "job": "M15", "state": "running", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "M/data", "--out", "M/seed-2715", "--seed", "2715", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"]}
+{"time": 1797894799.9835172, "job": "M15", "state": "exit", "cmd": ["./.venv/bin/python", "-Bu", "LateBind-Coder-V3/train34.py", "--pilot", "--precision", "amp", "--data", "M/data", "--out", "M/seed-2715", "--seed", "2715", "--tokens", "100000000", "--interval", "20000000", "--batch-tokens", "4096"], "code": 0, "wall": 1478.2954552173615}
+{"time": 1797894799.9842968, "job": "M15", "state": "verify", "wall": 1478.2954552173615}

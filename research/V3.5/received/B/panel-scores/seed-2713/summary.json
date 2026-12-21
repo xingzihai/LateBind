@@ -1,0 +1,609 @@
+{
+  "source_sha256": "ae2c9b045e4a88bce2c6d7af13cf7070e2beb9b485b6dac1bac3cd9f8fec9020",
+  "arms": [
+    "late",
+    "S",
+    "R",
+    "R0"
+  ],
+  "metrics": {
+    "bridge": {
+      "late": {
+        "all": {
+          "n": 128,
+          "ok": 52,
+          "passed": 1805,
+          "cases": 3072
+        },
+        "bridge-words-filter": {
+          "n": 32,
+          "ok": 25,
+          "passed": 646,
+          "cases": 768
+        },
+        "bridge-words-action": {
+          "n": 32,
+          "ok": 14,
+          "passed": 469,
+          "cases": 768
+        },
+        "bridge-symbols-filter": {
+          "n": 32,
+          "ok": 3,
+          "passed": 279,
+          "cases": 768
+        },
+        "bridge-symbols-action": {
+          "n": 32,
+          "ok": 10,
+          "passed": 411,
+          "cases": 768
+        },
+        "rule_all": {
+          "ok": 3,
+          "n": 32
+        },
+        "cluster_all": {
+          "ok": 0,
+          "n": 16
+        },
+        "order_pairs": {
+          "filter_only": 13,
+          "action_only": 9,
+          "both": 15,
+          "n": 64
+        }
+      },
+      "S": {
+        "all": {
+          "n": 128,
+          "ok": 77,
+          "passed": 2240,
+          "cases": 3072
+        },
+        "bridge-words-filter": {
+          "n": 32,
+          "ok": 32,
+          "passed": 768,
+          "cases": 768
+        },
+        "bridge-words-action": {
+          "n": 32,
+          "ok": 12,
+          "passed": 440,
+          "cases": 768
+        },
+        "bridge-symbols-filter": {
+          "n": 32,
+          "ok": 19,
+          "passed": 560,
+          "cases": 768
+        },
+        "bridge-symbols-action": {
+          "n": 32,
+          "ok": 14,
+          "passed": 472,
+          "cases": 768
+        },
+        "rule_all": {
+          "ok": 8,
+          "n": 32
+        },
+        "cluster_all": {
+          "ok": 4,
+          "n": 16
+        },
+        "order_pairs": {
+          "filter_only": 28,
+          "action_only": 3,
+          "both": 23,
+          "n": 64
+        }
+      },
+      "R": {
+        "all": {
+          "n": 128,
+          "ok": 68,
+          "passed": 2108,
+          "cases": 3072
+        },
+        "bridge-words-filter": {
+          "n": 32,
+          "ok": 25,
+          "passed": 638,
+          "cases": 768
+        },
+        "bridge-words-action": {
+          "n": 32,
+          "ok": 14,
+          "passed": 464,
+          "cases": 768
+        },
+        "bridge-symbols-filter": {
+          "n": 32,
+          "ok": 19,
+          "passed": 572,
+          "cases": 768
+        },
+        "bridge-symbols-action": {
+          "n": 32,
+          "ok": 10,
+          "passed": 434,
+          "cases": 768
+        },
+        "rule_all": {
+          "ok": 10,
+          "n": 32
+        },
+        "cluster_all": {
+          "ok": 3,
+          "n": 16
+        },
+        "order_pairs": {
+          "filter_only": 20,
+          "action_only": 0,
+          "both": 24,
+          "n": 64
+        }
+      },
+      "R0": {
+        "all": {
+          "n": 128,
+          "ok": 68,
+          "passed": 2061,
+          "cases": 3072
+        },
+        "bridge-words-filter": {
+          "n": 32,
+          "ok": 24,
+          "passed": 641,
+          "cases": 768
+        },
+        "bridge-words-action": {
+          "n": 32,
+          "ok": 24,
+          "passed": 639,
+          "cases": 768
+        },
+        "bridge-symbols-filter": {
+          "n": 32,
+          "ok": 7,
+          "passed": 335,
+          "cases": 768
+        },
+        "bridge-symbols-action": {
+          "n": 32,
+          "ok": 13,
+          "passed": 446,
+          "cases": 768
+        },
+        "rule_all": {
+          "ok": 6,
+          "n": 32
+        },
+        "cluster_all": {
+          "ok": 3,
+          "n": 16
+        },
+        "order_pairs": {
+          "filter_only": 1,
+          "action_only": 7,
+          "both": 30,
+          "n": 64
+        }
+      }
+    },
+    "swap": {
+      "late": {
+        "all": {
+          "n": 256,
+          "ok": 12,
+          "passed": 1844,
+          "cases": 6144
+        },
+        "swap-words-filter": {
+          "n": 64,
+          "ok": 10,
+          "passed": 685,
+          "cases": 1536
+        },
+        "swap-words-action": {
+          "n": 64,
+          "ok": 2,
+          "passed": 371,
+          "cases": 1536
+        },
+        "swap-symbols-filter": {
+          "n": 64,
+          "ok": 0,
+          "passed": 405,
+          "cases": 1536
+        },
+        "swap-symbols-action": {
+          "n": 64,
+          "ok": 0,
+          "passed": 383,
+          "cases": 1536
+        },
+        "rule_all": {
+          "ok": 0,
+          "n": 64
+        },
+        "cluster_all": {
+          "ok": 0,
+          "n": 16
+        },
+        "order_pairs": {
+          "filter_only": 9,
+          "action_only": 1,
+          "both": 1,
+          "n": 128
+        },
+        "semantic_pairs": {
+          "both": 0,
+          "neither": 116,
+          "n": 128
+        }
+      },
+      "S": {
+        "all": {
+          "n": 256,
+          "ok": 4,
+          "passed": 1786,
+          "cases": 6144
+        },
+        "swap-words-filter": {
+          "n": 64,
+          "ok": 4,
+          "passed": 532,
+          "cases": 1536
+        },
+        "swap-words-action": {
+          "n": 64,
+          "ok": 0,
+          "passed": 415,
+          "cases": 1536
+        },
+        "swap-symbols-filter": {
+          "n": 64,
+          "ok": 0,
+          "passed": 394,
+          "cases": 1536
+        },
+        "swap-symbols-action": {
+          "n": 64,
+          "ok": 0,
+          "passed": 445,
+          "cases": 1536
+        },
+        "rule_all": {
+          "ok": 0,
+          "n": 64
+        },
+        "cluster_all": {
+          "ok": 0,
+          "n": 16
+        },
+        "order_pairs": {
+          "filter_only": 4,
+          "action_only": 0,
+          "both": 0,
+          "n": 128
+        },
+        "semantic_pairs": {
+          "both": 1,
+          "neither": 125,
+          "n": 128
+        }
+      },
+      "R": {
+        "all": {
+          "n": 256,
+          "ok": 1,
+          "passed": 2201,
+          "cases": 6144
+        },
+        "swap-words-filter": {
+          "n": 64,
+          "ok": 0,
+          "passed": 635,
+          "cases": 1536
+        },
+        "swap-words-action": {
+          "n": 64,
+          "ok": 0,
+          "passed": 483,
+          "cases": 1536
+        },
+        "swap-symbols-filter": {
+          "n": 64,
+          "ok": 1,
+          "passed": 546,
+          "cases": 1536
+        },
+        "swap-symbols-action": {
+          "n": 64,
+          "ok": 0,
+          "passed": 537,
+          "cases": 1536
+        },
+        "rule_all": {
+          "ok": 0,
+          "n": 64
+        },
+        "cluster_all": {
+          "ok": 0,
+          "n": 16
+        },
+        "order_pairs": {
+          "filter_only": 1,
+          "action_only": 0,
+          "both": 0,
+          "n": 128
+        },
+        "semantic_pairs": {
+          "both": 0,
+          "neither": 127,
+          "n": 128
+        }
+      },
+      "R0": {
+        "all": {
+          "n": 256,
+          "ok": 0,
+          "passed": 2149,
+          "cases": 6144
+        },
+        "swap-words-filter": {
+          "n": 64,
+          "ok": 0,
+          "passed": 553,
+          "cases": 1536
+        },
+        "swap-words-action": {
+          "n": 64,
+          "ok": 0,
+          "passed": 504,
+          "cases": 1536
+        },
+        "swap-symbols-filter": {
+          "n": 64,
+          "ok": 0,
+          "passed": 569,
+          "cases": 1536
+        },
+        "swap-symbols-action": {
+          "n": 64,
+          "ok": 0,
+          "passed": 523,
+          "cases": 1536
+        },
+        "rule_all": {
+          "ok": 0,
+          "n": 64
+        },
+        "cluster_all": {
+          "ok": 0,
+          "n": 16
+        },
+        "order_pairs": {
+          "filter_only": 0,
+          "action_only": 0,
+          "both": 0,
+          "n": 128
+        },
+        "semantic_pairs": {
+          "both": 0,
+          "neither": 128,
+          "n": 128
+        }
+      }
+    },
+    "scope": {
+      "late": {
+        "all": {
+          "n": 64,
+          "ok": 0,
+          "passed": 165,
+          "cases": 1536
+        },
+        "scope-before-filter": {
+          "n": 16,
+          "ok": 0,
+          "passed": 57,
+          "cases": 384
+        },
+        "scope-before-action": {
+          "n": 16,
+          "ok": 0,
+          "passed": 88,
+          "cases": 384
+        },
+        "scope-after-filter": {
+          "n": 16,
+          "ok": 0,
+          "passed": 11,
+          "cases": 384
+        },
+        "scope-after-action": {
+          "n": 16,
+          "ok": 0,
+          "passed": 9,
+          "cases": 384
+        },
+        "rule_all": {
+          "ok": 0,
+          "n": 32
+        },
+        "cluster_all": {
+          "ok": 0,
+          "n": 16
+        },
+        "order_pairs": {
+          "filter_only": 0,
+          "action_only": 0,
+          "both": 0,
+          "n": 32
+        },
+        "semantic_pairs": {
+          "both": 0,
+          "neither": 32,
+          "n": 32
+        }
+      },
+      "S": {
+        "all": {
+          "n": 64,
+          "ok": 1,
+          "passed": 228,
+          "cases": 1536
+        },
+        "scope-before-filter": {
+          "n": 16,
+          "ok": 1,
+          "passed": 115,
+          "cases": 384
+        },
+        "scope-before-action": {
+          "n": 16,
+          "ok": 0,
+          "passed": 51,
+          "cases": 384
+        },
+        "scope-after-filter": {
+          "n": 16,
+          "ok": 0,
+          "passed": 38,
+          "cases": 384
+        },
+        "scope-after-action": {
+          "n": 16,
+          "ok": 0,
+          "passed": 24,
+          "cases": 384
+        },
+        "rule_all": {
+          "ok": 0,
+          "n": 32
+        },
+        "cluster_all": {
+          "ok": 0,
+          "n": 16
+        },
+        "order_pairs": {
+          "filter_only": 1,
+          "action_only": 0,
+          "both": 0,
+          "n": 32
+        },
+        "semantic_pairs": {
+          "both": 0,
+          "neither": 31,
+          "n": 32
+        }
+      },
+      "R": {
+        "all": {
+          "n": 64,
+          "ok": 3,
+          "passed": 330,
+          "cases": 1536
+        },
+        "scope-before-filter": {
+          "n": 16,
+          "ok": 2,
+          "passed": 140,
+          "cases": 384
+        },
+        "scope-before-action": {
+          "n": 16,
+          "ok": 1,
+          "passed": 105,
+          "cases": 384
+        },
+        "scope-after-filter": {
+          "n": 16,
+          "ok": 0,
+          "passed": 46,
+          "cases": 384
+        },
+        "scope-after-action": {
+          "n": 16,
+          "ok": 0,
+          "passed": 39,
+          "cases": 384
+        },
+        "rule_all": {
+          "ok": 1,
+          "n": 32
+        },
+        "cluster_all": {
+          "ok": 0,
+          "n": 16
+        },
+        "order_pairs": {
+          "filter_only": 1,
+          "action_only": 0,
+          "both": 1,
+          "n": 32
+        },
+        "semantic_pairs": {
+          "both": 0,
+          "neither": 29,
+          "n": 32
+        }
+      },
+      "R0": {
+        "all": {
+          "n": 64,
+          "ok": 0,
+          "passed": 123,
+          "cases": 1536
+        },
+        "scope-before-filter": {
+          "n": 16,
+          "ok": 0,
+          "passed": 44,
+          "cases": 384
+        },
+        "scope-before-action": {
+          "n": 16,
+          "ok": 0,
+          "passed": 34,
+          "cases": 384
+        },
+        "scope-after-filter": {
+          "n": 16,
+          "ok": 0,
+          "passed": 22,
+          "cases": 384
+        },
+        "scope-after-action": {
+          "n": 16,
+          "ok": 0,
+          "passed": 23,
+          "cases": 384
+        },
+        "rule_all": {
+          "ok": 0,
+          "n": 32
+        },
+        "cluster_all": {
+          "ok": 0,
+          "n": 16
+        },
+        "order_pairs": {
+          "filter_only": 0,
+          "action_only": 0,
+          "both": 0,
+          "n": 32
+        },
+        "semantic_pairs": {
+          "both": 0,
+          "neither": 32,
+          "n": 32
+        }
+      }
+    }
+  }
+}

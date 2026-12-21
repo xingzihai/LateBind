@@ -1,0 +1,28 @@
+./.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:362: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+seed-2713 exact native learning rates 26536
+./.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:362: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+M/seed-2713 verified weights, snapshots, joint checkpoint, params and hashes
+seed-2713 26536 100002527 45869663 {'oci': 12769918, 'mix': 15490247, 'phrases': 12270626, 'strides': 6237751, 'educational': 12721300, 'external34': 9484222, 'wording': 6159401, 'pairs': 6416102, 'compose': 6173243, 'mbpp': 3076453, 'newdata': 6133628, 'parts': 3069636}
+./.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:362: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+M/seed-2713-novel34.jsonl 128 7f134983f4cab52d7340181d37c4f8dccd17964727a2bf77f33c2f49483d9b80
+./.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:362: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+M/seed-2713-panel35.jsonl 448 28ad35f6dd06fe08f7674bde1cfbcc502faf9925925706645e10e42ed8913afd
+./.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:362: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+M/seed-2713-dev32.jsonl 256 f5ff20a0a2091b8f1f7150d258cda44cebdc6d6c9b133de332bd59d5f8f40e5c
+./.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:362: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+M/seed-2713-new33.jsonl 96 8a464d4a2c60a41926268e88c9cc821aa49491b42ee741839e445126ff705997
+./.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:362: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+M/seed-2713-extra33.jsonl 128 c37dbc3d4dc1e455a00b398ee1f153b1adec9787831eec93db7de74fa9d170f8
+./.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:362: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+M/seed-2713-reg32.jsonl 96 337251cf2d2cb8578d0d1f9216b85dae807bd983105847fe85845d989d4ff787
+./.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:362: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+M/mid-seed-2713/snapshot-40002223-novel34.jsonl 128 5c871a9fef37765af7890a0c69857c19fa9c1e7cd6927a2a6cfa13d16fc490ca

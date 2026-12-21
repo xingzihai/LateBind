@@ -1,0 +1,77 @@
+{
+  "stats": {
+    "oci": {
+      "rows": 12827,
+      "inputs": 1707404,
+      "answers": 987542
+    },
+    "mix": {
+      "rows": 66736,
+      "inputs": 3319008,
+      "answers": 1432468
+    },
+    "mbpp": {
+      "rows": 466,
+      "inputs": 31104,
+      "answers": 16370
+    },
+    "pairs": {
+      "rows": 560,
+      "inputs": 42964,
+      "answers": 16584
+    },
+    "strides": {
+      "rows": 8192,
+      "inputs": 534528,
+      "answers": 210944
+    },
+    "educational": {
+      "rows": 14812,
+      "inputs": 1746350,
+      "answers": 988522
+    },
+    "wording": {
+      "rows": 33344,
+      "inputs": 2064508,
+      "answers": 795536
+    },
+    "parts": {
+      "rows": 720,
+      "inputs": 39210,
+      "answers": 17250
+    },
+    "newdata": {
+      "rows": 6350,
+      "inputs": 409077,
+      "answers": 247678
+    },
+    "phrases": {
+      "rows": 50016,
+      "inputs": 3480340,
+      "answers": 1193304
+    },
+    "compose": {
+      "rows": 973,
+      "inputs": 68722,
+      "answers": 27633
+    },
+    "external34": {
+      "rows": 4446,
+      "inputs": 466583,
+      "answers": 216814
+    }
+  },
+  "sources": {
+    "phrases": 50016,
+    "compose": 973,
+    "tiny34": 724,
+    "opc34": 3321,
+    "ace34": 401
+  },
+  "parent": "e3783674e5bf7a686d7b477805e40a4c573d751e40068203d54d0de2287ac3ba",
+  "hashes": {
+    "more.jsonl": "8532c73c38ebdc1d8c5f18167512d6d87bd71ec2880d8f991f338a935d48f29a",
+    "parent.jsonl": "ae39c965b2c463529e4ee53899304a7761ef0cd3685e90f8b2c62d08cb9527a8",
+    "vocab.json": "8add83bc60dd0005ff014d2ca72d0a7d90620f78618efeef18579fdf92a2388e"
+  }
+}

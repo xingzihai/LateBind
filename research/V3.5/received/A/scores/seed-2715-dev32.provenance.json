@@ -1,0 +1,16 @@
+{
+  "group": "A",
+  "seed": 2715,
+  "arms": [
+    "late",
+    "transformer",
+    "base",
+    "noloss"
+  ],
+  "pack": "b01ea16eb5d0ee602dba6d4d894cbc95acfdc61de8413f630dc37463e9a4ddc8",
+  "source": "b01ea16eb5d0ee602dba6d4d894cbc95acfdc61de8413f630dc37463e9a4ddc8",
+  "verified": "aac29c61e2e32a058ff1db013becfcacccf883bcf016f5dae3168ff27d593a6b",
+  "settings": "41d567737be6500e01391233f5ed3aa46d3634a75a8e2c315fce26f385c3cce2",
+  "adapter": "331fd37e1bb062f7151681254a69c5712836cf1adfa3999d785db1a98cfd156a",
+  "graded": "cb6b024452facc8a6d6669401f9808ff1b8d9b9f08f324748c542a412ad70672"
+}

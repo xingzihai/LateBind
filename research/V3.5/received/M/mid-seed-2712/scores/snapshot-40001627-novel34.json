@@ -1,0 +1,229 @@
+{
+  "sha256": "cc08d2afd5f3e21f25bc8ff6143e23e80b1fda7ffc3d3e17e8933c2dc6c94d2a",
+  "suite": "136136e4dd370b7c9536976899553170918b9636e9452ae57e0b8b68c4584ba7",
+  "harness": "04876f903079a0a36f28466823363d6f4896ac7c4346bb0e4f6c33d5a7d553c2",
+  "results": {
+    "ask34": {
+      "n": 32,
+      "late": {
+        "ok": 23,
+        "passed": 392,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "wrong": 9,
+          "pass": 23
+        }
+      },
+      "transformer": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "base": {
+        "ok": 29,
+        "passed": 473,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 29,
+          "wrong": 3
+        }
+      },
+      "noloss": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "both_transformer": 23,
+      "both_base": 20,
+      "both_noloss": 23
+    },
+    "neg34": {
+      "n": 32,
+      "late": {
+        "ok": 21,
+        "passed": 414,
+        "cases": 512,
+        "parsed": 31,
+        "reads_all": 31,
+        "eos": 32,
+        "reasons": {
+          "wrong": 10,
+          "syntax": 1,
+          "pass": 21
+        }
+      },
+      "transformer": {
+        "ok": 10,
+        "passed": 245,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "wrong": 18,
+          "pass": 10,
+          "AttributeError": 4
+        }
+      },
+      "base": {
+        "ok": 7,
+        "passed": 234,
+        "cases": 512,
+        "parsed": 30,
+        "reads_all": 29,
+        "eos": 32,
+        "reasons": {
+          "TypeError": 5,
+          "wrong": 16,
+          "syntax": 2,
+          "AttributeError": 2,
+          "pass": 7
+        }
+      },
+      "noloss": {
+        "ok": 0,
+        "passed": 43,
+        "cases": 512,
+        "parsed": 16,
+        "reads_all": 16,
+        "eos": 32,
+        "reasons": {
+          "TypeError": 2,
+          "syntax": 16,
+          "AttributeError": 3,
+          "wrong": 11
+        }
+      },
+      "both_transformer": 10,
+      "both_base": 7,
+      "both_noloss": 0
+    },
+    "implicit34": {
+      "n": 32,
+      "late": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "transformer": {
+        "ok": 32,
+        "passed": 512,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 32
+        }
+      },
+      "base": {
+        "ok": 29,
+        "passed": 497,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 29,
+          "wrong": 3
+        }
+      },
+      "noloss": {
+        "ok": 29,
+        "passed": 497,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 29,
+          "wrong": 3
+        }
+      },
+      "both_transformer": 32,
+      "both_base": 29,
+      "both_noloss": 29
+    },
+    "math34": {
+      "n": 32,
+      "late": {
+        "ok": 23,
+        "passed": 452,
+        "cases": 512,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 23,
+          "wrong": 9
+        }
+      },
+      "transformer": {
+        "ok": 4,
+        "passed": 204,
+        "cases": 512,
+        "parsed": 31,
+        "reads_all": 31,
+        "eos": 32,
+        "reasons": {
+          "wrong": 27,
+          "pass": 4,
+          "syntax": 1
+        }
+      },
+      "base": {
+        "ok": 0,
+        "passed": 56,
+        "cases": 512,
+        "parsed": 29,
+        "reads_all": 29,
+        "eos": 31,
+        "reasons": {
+          "TypeError": 11,
+          "wrong": 18,
+          "syntax": 3
+        }
+      },
+      "noloss": {
+        "ok": 2,
+        "passed": 157,
+        "cases": 512,
+        "parsed": 31,
+        "reads_all": 31,
+        "eos": 31,
+        "reasons": {
+          "wrong": 29,
+          "syntax": 1,
+          "pass": 2
+        }
+      },
+      "both_transformer": 4,
+      "both_base": 0,
+      "both_noloss": 2
+    }
+  }
+}

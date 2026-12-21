@@ -1,5 +1,9 @@
 # LateBind-Coder 架构说明 · V3.4
 
+## V3.5 增量 · 2026-12-22
+
+沿用 V3.4 的 5 层、320 维、5 头和 7,137,920 参数。A/F/M 骨干和上代完全一致。B 改动见 [plan34.py](V3.5/Bsrc/plan34.py) 和 [训练器](V3.5/Bsrc/train35.py)。S 计算八字段 logits 并施加辅助梯度后返回原九槽，推理可关掉计划计算，单路 335 KiB。R 与 R0 只在八个软向量归一化前乘固定正负号，符号由字段编号加一与通道索引按位与的置位数奇偶决定。无持久参数，仍为 345 KiB。R0 没有辅助标签损失。其余层、时间复杂度阶数和位置上限不变。三种子实际开销见 [性能数据](V3.5/benchmarks.csv)。下文为共享基础架构及上代历史。
+
 [总览](LATEST.md) · [研究报告](V3.4/REPORT.md) · [结构配置](V3.4/configs/architecture_configs.json) · [逐次训练配置](V3.4/configs/training_runs.json)
 
 本文说明**已运行的网络**。公式中的行向量右乘权重，省略 batch，投影按数学方向写。源码中 `F.linear` 存放转置的权重。V3.4 正式终点为种子 2705，推理用 FP32。其 LateBind 类为 [plan34.PlanModel](../LateBind-Coder-V3/plan34.py)，父类及 Transformer 均在 [V2 model.py](../LateBind-Coder-V2/model.py)。编号从 1 起，Python 下标减一。

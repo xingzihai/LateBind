@@ -1,5 +1,11 @@
 # LateBind-Coder 实验索引
 
+## V3.5 · 2026-12-22
+
+[18 项逐作业训练表](V3.5/training_runs.csv) · [全部配对](V3.5/paired.csv) · [时间顺序](V3.5/received/queue.jsonl) · [运行记录](V3.5/received/) · [报告](V3.5/REPORT.md)
+
+A11–15 为原数据，F11–15 为筛选先行，M11–15 为运算先行，B11–13 为辅助监督与固定角色编码拆分。编号加 2700 得种子，前 3 个预定。全部已完成约一亿输入、40M 快照评分与终点评测。另有 3791 验收、2705 干预及 2711–2713 性能复测。下文为 V3.4 及更早记录。
+
 截至 2026-12-21，以下日志已封存。没有在训任务。每行编号链接本次参数、步骤或恢复段原件。第一条在 MTT S4000，其余主表在单张 V100。输入为每模型累计非填充 token，恢复行包含恢复前累计数。训练末步不足一整批仍保留越过预算的实际计数。L/T 为 LateBind 和 Transformer，双臂之外的结果见消融表。
 
 [主实验机器索引](V3.4/metrics/experiment_summary.json) · [全部训练设置](V3.4/configs/training_runs.json) · [实际训练表](V3.4/metrics/train.md) · [评测 CSV](V3.4/metrics/evaluation_metrics.csv) · [消融 CSV](V3.4/metrics/ablation_results.csv) · [推理 CSV](V3.4/metrics/inference_benchmarks.csv)

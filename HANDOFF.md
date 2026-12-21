@@ -1,5 +1,7 @@
 # LateBind 项目交接 · 从一首五绝到本地 V100
 
+**最新研究**　[V3.5 完整报告](research/V3.5/REPORT.md) · [实时交接入口](research/LATEST.md) · [模型下载](research/V3.5/DOWNLOADS.md)
+
 [研究进度与复现入口](research/LATEST.md) · [V2 至 V3.4 研究报告](research/V3.4/REPORT.md) · [权重与断点](research/V3.4/DOWNLOADS.md)
 
 **V3.4 最新进度**　[三种子四臂消融与长训结果](LateBind-Coder-V3/V34.md) · [按题查看两版代码与计划](LateBind-Coder-V3/results-v34/review.html) · [复现与本地推理](LateBind-Coder-V3/REPRODUCE34.md)。V100 已空闲，终点权重与本地匹配。两版各 7,137,920 参数，种子 2705 各训练 100,003,536 个有效输入 token。本机 `runs/v34-100m/` 保留数据、断点、快照、推理包与记录。

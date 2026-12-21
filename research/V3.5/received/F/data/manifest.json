@@ -1,0 +1,85 @@
+{
+  "experiment": {
+    "kind": "paired_order",
+    "note": "Same inputs per row in count, altered surface text only in phrases style 10.",
+    "order": "F",
+    "original_manifest": "b01ea16eb5d0ee602dba6d4d894cbc95acfdc61de8413f630dc37463e9a4ddc8",
+    "replaced": 4168,
+    "script": "2cd7a823258f760129af0069e5a6488f6076e31bc0d3b33ab0f430c90515040f"
+  },
+  "hashes": {
+    "more.jsonl": "bbcb8f0af31067b197c851e855149fae69cec328bef1a7d67083afa1ec16c9ed",
+    "parent.jsonl": "ae39c965b2c463529e4ee53899304a7761ef0cd3685e90f8b2c62d08cb9527a8",
+    "vocab.json": "8add83bc60dd0005ff014d2ca72d0a7d90620f78618efeef18579fdf92a2388e"
+  },
+  "parent": "e3783674e5bf7a686d7b477805e40a4c573d751e40068203d54d0de2287ac3ba",
+  "sources": {
+    "ace34": 401,
+    "compose": 973,
+    "opc34": 3321,
+    "phrases": 50016,
+    "tiny34": 724
+  },
+  "stats": {
+    "compose": {
+      "answers": 27633,
+      "inputs": 68722,
+      "rows": 973
+    },
+    "educational": {
+      "answers": 988522,
+      "inputs": 1746350,
+      "rows": 14812
+    },
+    "external34": {
+      "answers": 216814,
+      "inputs": 466583,
+      "rows": 4446
+    },
+    "mbpp": {
+      "answers": 16370,
+      "inputs": 31104,
+      "rows": 466
+    },
+    "mix": {
+      "answers": 1432468,
+      "inputs": 3319008,
+      "rows": 66736
+    },
+    "newdata": {
+      "answers": 247678,
+      "inputs": 409077,
+      "rows": 6350
+    },
+    "oci": {
+      "answers": 987542,
+      "inputs": 1707404,
+      "rows": 12827
+    },
+    "pairs": {
+      "answers": 16584,
+      "inputs": 42964,
+      "rows": 560
+    },
+    "parts": {
+      "answers": 17250,
+      "inputs": 39210,
+      "rows": 720
+    },
+    "phrases": {
+      "answers": 1193304,
+      "inputs": 3480340,
+      "rows": 50016
+    },
+    "strides": {
+      "answers": 210944,
+      "inputs": 534528,
+      "rows": 8192
+    },
+    "wording": {
+      "answers": 795536,
+      "inputs": 2064508,
+      "rows": 33344
+    }
+  }
+}

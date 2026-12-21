@@ -1,0 +1,28 @@
+{
+  "steps": 26536,
+  "seen": 100000756,
+  "answers": 45783985,
+  "sources": {
+    "oci": 12774597,
+    "mix": 15490820,
+    "phrases": 12286653,
+    "strides": 6235824,
+    "educational": 12708590,
+    "external34": 9491857,
+    "wording": 6160066,
+    "pairs": 6410710,
+    "compose": 6165110,
+    "mbpp": 3076843,
+    "newdata": 6131116,
+    "parts": 3068570
+  },
+  "snapshots": [
+    20001199,
+    40001264,
+    60002031,
+    80002474,
+    100000756
+  ],
+  "local_lr_max_ulp": 0,
+  "local_lr_roundoff": 0
+}

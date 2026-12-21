@@ -1,0 +1,22 @@
+{
+  "steps": 26528,
+  "seen": 100002956,
+  "supervised": 45808398,
+  "pair_seconds": 1442.0747558811927,
+  "pair_progress_tokens_s": 69346.58247927813,
+  "process_peak_MiB": 1081.80078125,
+  "buckets": 19,
+  "fallback": 0,
+  "sha256": {
+    "base.pt": "717b850d3c76cd918cad2f78e156bafc93de4bc512b4c167a0c13dff5dafe369",
+    "late.pt": "d650eba6f0bb3588ee26e8e5e2e84c75e15700a88fae037d908ab5cf963524e6",
+    "noloss.pt": "6a19c5ac26845f3c1f5942a33f386b86fc36578c25d36e06d39c9eec508aab29",
+    "pair.pt": "80a1239ae917ceb4bcd7e10462eccd0c375ab64d37b4b3ba54c8bb565845a8fd",
+    "snapshot-100002956.pt": "610bc50146fe820fefe97908a8a50585261c706fee71af8e85b2f97e64f3a697",
+    "snapshot-20000867.pt": "7596ee91f86487e53ff4bcdb315009584ffa5650bf044b5ddd33667f6ad43d5b",
+    "snapshot-40000654.pt": "0c0d6bdcb8a26666f9738c6af6828ee243f3c9615d0fbadd9cbf61bb3229ee37",
+    "snapshot-60003651.pt": "fa4b6b49d0f9dd2da5ee43887b557c4656f32bae5228c8198a146f41641ef586",
+    "snapshot-80003027.pt": "04f33b6035bf33d9a5b4121f935c0dcbfbc912d77bbf7eb7c4b309186ce60d0d",
+    "transformer.pt": "01982573a5cf40d4cde25ad28714de17fe27545328ce97cbc954405fe2ef035c"
+  }
+}

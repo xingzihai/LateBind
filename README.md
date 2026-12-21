@@ -1,5 +1,7 @@
 # LateBind
 
+**最新研究**　[V3.5 完整报告](research/V3.5/REPORT.md) · [实时交接入口](research/LATEST.md) · [模型下载](research/V3.5/DOWNLOADS.md)
+
 [研究进度与复现入口](research/LATEST.md) · [V2 至 V3.4 研究报告](research/V3.4/REPORT.md) · [权重与断点](research/V3.4/DOWNLOADS.md)
 
 ## 本地接手项目 · V100 SXM2 16 GB

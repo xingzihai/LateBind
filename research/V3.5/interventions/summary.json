@@ -1,0 +1,393 @@
+{
+  "native": [
+    {
+      "split": "ask34",
+      "mod": 0,
+      "n": 14,
+      "ok": 14,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.0
+    },
+    {
+      "split": "ask34",
+      "mod": 1,
+      "n": 18,
+      "ok": 18,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.0
+    },
+    {
+      "split": "math34",
+      "mod": 0,
+      "n": 14,
+      "ok": 3,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.0
+    },
+    {
+      "split": "math34",
+      "mod": 1,
+      "n": 18,
+      "ok": 0,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.0
+    }
+  ],
+  "own": [
+    {
+      "split": "ask34",
+      "mod": 0,
+      "n": 14,
+      "ok": 14,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.0
+    },
+    {
+      "split": "ask34",
+      "mod": 1,
+      "n": 18,
+      "ok": 18,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.0
+    },
+    {
+      "split": "math34",
+      "mod": 0,
+      "n": 14,
+      "ok": 3,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.0
+    },
+    {
+      "split": "math34",
+      "mod": 1,
+      "n": 18,
+      "ok": 0,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.0
+    }
+  ],
+  "perm": [
+    {
+      "split": "ask34",
+      "mod": 0,
+      "n": 14,
+      "ok": 14,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 5.7220458984375e-06
+    },
+    {
+      "split": "ask34",
+      "mod": 1,
+      "n": 18,
+      "ok": 18,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 3.814697265625e-06
+    },
+    {
+      "split": "math34",
+      "mod": 0,
+      "n": 14,
+      "ok": 3,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 3.814697265625e-06
+    },
+    {
+      "split": "math34",
+      "mod": 1,
+      "n": 18,
+      "ok": 0,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 1.9073486328125e-06
+    }
+  ],
+  "third": [
+    {
+      "split": "ask34",
+      "mod": 0,
+      "n": 14,
+      "ok": 14,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.008128762245178223
+    },
+    {
+      "split": "ask34",
+      "mod": 1,
+      "n": 18,
+      "ok": 18,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 5.602836608886719e-05
+    },
+    {
+      "split": "math34",
+      "mod": 0,
+      "n": 14,
+      "ok": 3,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.004428982734680176
+    },
+    {
+      "split": "math34",
+      "mod": 1,
+      "n": 18,
+      "ok": 0,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 4.363059997558594e-05
+    }
+  ],
+  "numbers": [
+    {
+      "split": "ask34",
+      "mod": 0,
+      "n": 14,
+      "ok": 14,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.148736834526062
+    },
+    {
+      "split": "ask34",
+      "mod": 1,
+      "n": 18,
+      "ok": 18,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.16953706741333008
+    },
+    {
+      "split": "math34",
+      "mod": 0,
+      "n": 14,
+      "ok": 4,
+      "changed": 5,
+      "gain": [
+        "r1-list-times-2-23-ge-0"
+      ],
+      "loss": [],
+      "first_max": 0.22269809246063232
+    },
+    {
+      "split": "math34",
+      "mod": 1,
+      "n": 18,
+      "ok": 0,
+      "changed": 3,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.18538379669189453
+    }
+  ],
+  "ops": [
+    {
+      "split": "ask34",
+      "mod": 0,
+      "n": 14,
+      "ok": 14,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.1072397232055664
+    },
+    {
+      "split": "ask34",
+      "mod": 1,
+      "n": 18,
+      "ok": 18,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.08862388134002686
+    },
+    {
+      "split": "math34",
+      "mod": 0,
+      "n": 14,
+      "ok": 3,
+      "changed": 3,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.09988343715667725
+    },
+    {
+      "split": "math34",
+      "mod": 1,
+      "n": 18,
+      "ok": 0,
+      "changed": 1,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.08233809471130371
+    }
+  ],
+  "plans": [
+    {
+      "split": "ask34",
+      "mod": 0,
+      "n": 14,
+      "ok": 14,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.14811813831329346
+    },
+    {
+      "split": "ask34",
+      "mod": 1,
+      "n": 18,
+      "ok": 18,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.38106465339660645
+    },
+    {
+      "split": "math34",
+      "mod": 0,
+      "n": 14,
+      "ok": 5,
+      "changed": 6,
+      "gain": [
+        "r1-list-times-2-23-ge-0",
+        "r1-list-times-2-23-gt-0"
+      ],
+      "loss": [],
+      "first_max": 0.22196602821350098
+    },
+    {
+      "split": "math34",
+      "mod": 1,
+      "n": 18,
+      "ok": 0,
+      "changed": 5,
+      "gain": [],
+      "loss": [],
+      "first_max": 0.266002893447876
+    }
+  ],
+  "original": [
+    {
+      "split": "ask34",
+      "mod": 0,
+      "n": 14,
+      "ok": 14,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 2.2863011360168457
+    },
+    {
+      "split": "ask34",
+      "mod": 1,
+      "n": 18,
+      "ok": 18,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 2.7074098587036133
+    },
+    {
+      "split": "math34",
+      "mod": 0,
+      "n": 14,
+      "ok": 5,
+      "changed": 7,
+      "gain": [
+        "r1-list-times-12-17-gt-0",
+        "r1-list-times-4-47-gt-0"
+      ],
+      "loss": [],
+      "first_max": 2.6338727474212646
+    },
+    {
+      "split": "math34",
+      "mod": 1,
+      "n": 18,
+      "ok": 0,
+      "changed": 6,
+      "gain": [],
+      "loss": [],
+      "first_max": 2.7665998935699463
+    }
+  ],
+  "joint": [
+    {
+      "split": "ask34",
+      "mod": 0,
+      "n": 14,
+      "ok": 14,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 2.335789680480957
+    },
+    {
+      "split": "ask34",
+      "mod": 1,
+      "n": 18,
+      "ok": 18,
+      "changed": 0,
+      "gain": [],
+      "loss": [],
+      "first_max": 2.734396457672119
+    },
+    {
+      "split": "math34",
+      "mod": 0,
+      "n": 14,
+      "ok": 7,
+      "changed": 9,
+      "gain": [
+        "r1-list-times-12-17-gt-0",
+        "r1-list-times-2-23-ge-0",
+        "r1-list-times-2-23-gt-0",
+        "r1-list-times-4-47-gt-0"
+      ],
+      "loss": [],
+      "first_max": 2.671351194381714
+    },
+    {
+      "split": "math34",
+      "mod": 1,
+      "n": 18,
+      "ok": 0,
+      "changed": 4,
+      "gain": [],
+      "loss": [],
+      "first_max": 2.878331184387207
+    }
+  ]
+}

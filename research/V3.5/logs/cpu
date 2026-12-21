@@ -1,0 +1,369 @@
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2711 ['late', 'transformer', 'base', 'noloss'] {'ask34': [27, 31, 31, 22], 'neg34': [15, 6, 15, 20], 'implicit34': [30, 32, 28, 28], 'math34': [4, 1, 1, 6]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+received/A/panel-scores/seed-2711
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2711 ['late', 'transformer', 'base', 'noloss'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [32, 32, 32, 29], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2711 ['late', 'transformer', 'base', 'noloss'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 32, 32, 32], 'new-reverse': [32, 32, 31, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2711 ['late', 'transformer', 'base', 'noloss'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 32, 32], 'extra-synonym': [32, 32, 32, 32], 'extra-exclude': [32, 31, 32, 18]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+seed-2711 ['late', 'transformer', 'base', 'noloss'] {'A': [18, 22, 15, 10], 'B': [10, 3, 2, 5], 'C': [1, 1, 1, 1]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40001264 ['late', 'transformer', 'base', 'noloss'] {'ask34': [28, 23, 14, 24], 'neg34': [22, 19, 13, 18], 'implicit34': [29, 32, 27, 29], 'math34': [8, 5, 3, 3]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2712 ['late', 'transformer', 'base', 'noloss'] {'ask34': [32, 32, 28, 28], 'neg34': [3, 18, 10, 0], 'implicit34': [32, 31, 28, 28], 'math34': [3, 0, 0, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+received/A/panel-scores/seed-2712
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2712 ['late', 'transformer', 'base', 'noloss'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [31, 27, 30, 32], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2712 ['late', 'transformer', 'base', 'noloss'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 32, 32, 26], 'new-reverse': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2712 ['late', 'transformer', 'base', 'noloss'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 32, 32], 'extra-synonym': [32, 32, 32, 32], 'extra-exclude': [31, 30, 25, 29]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+seed-2712 ['late', 'transformer', 'base', 'noloss'] {'A': [14, 23, 14, 15], 'B': [5, 6, 3, 3], 'C': [1, 1, 2, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40001627 ['late', 'transformer', 'base', 'noloss'] {'ask34': [25, 32, 28, 31], 'neg34': [20, 15, 14, 0], 'implicit34': [31, 28, 27, 27], 'math34': [5, 0, 0, 10]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2713 ['late', 'transformer', 'base', 'noloss'] {'ask34': [30, 32, 22, 28], 'neg34': [0, 12, 16, 14], 'implicit34': [30, 28, 27, 29], 'math34': [0, 10, 3, 5]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+<unknown>:2: SyntaxWarning: invalid decimal literal
+received/A/panel-scores/seed-2713
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2713 ['late', 'transformer', 'base', 'noloss'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [32, 32, 30, 32], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2713 ['late', 'transformer', 'base', 'noloss'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 32, 32, 32], 'new-reverse': [32, 32, 32, 31]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2713 ['late', 'transformer', 'base', 'noloss'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 32, 32], 'extra-synonym': [32, 30, 32, 32], 'extra-exclude': [27, 21, 27, 26]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+<syntax only>:2: SyntaxWarning: 'int' object is not subscriptable; perhaps you missed a comma?
+seed-2713 ['late', 'transformer', 'base', 'noloss'] {'A': [16, 15, 9, 13], 'B': [4, 3, 3, 3], 'C': [1, 1, 0, 1]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40002223 ['late', 'transformer', 'base', 'noloss'] {'ask34': [28, 32, 32, 27], 'neg34': [8, 25, 16, 19], 'implicit34': [31, 28, 27, 29], 'math34': [0, 6, 0, 7]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2711 ['late', 'transformer', 'base', 'noloss'] {'ask34': [32, 29, 23, 32], 'neg34': [24, 27, 4, 9], 'implicit34': [31, 32, 21, 29], 'math34': [3, 0, 2, 3]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+received/F/panel-scores/seed-2711
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2711 ['late', 'transformer', 'base', 'noloss'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [5, 32, 16, 31], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2711 ['late', 'transformer', 'base', 'noloss'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 32, 32, 32], 'new-reverse': [32, 32, 30, 31]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2711 ['late', 'transformer', 'base', 'noloss'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 32, 32], 'extra-synonym': [32, 32, 32, 32], 'extra-exclude': [31, 32, 31, 26]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+seed-2711 ['late', 'transformer', 'base', 'noloss'] {'A': [17, 11, 17, 15], 'B': [3, 3, 3, 2], 'C': [0, 0, 0, 1]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40001264 ['late', 'transformer', 'base', 'noloss'] {'ask34': [25, 32, 26, 19], 'neg34': [17, 27, 16, 16], 'implicit34': [32, 32, 27, 27], 'math34': [5, 3, 3, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2711 ['late', 'transformer', 'base', 'noloss'] {'ask34': [32, 27, 26, 8], 'neg34': [16, 15, 8, 8], 'implicit34': [30, 32, 29, 22], 'math34': [0, 6, 1, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+received/M/panel-scores/seed-2711
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2711 ['late', 'transformer', 'base', 'noloss'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [32, 32, 32, 22], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2711 ['late', 'transformer', 'base', 'noloss'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 32, 32, 32], 'new-reverse': [32, 31, 32, 31]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2711 ['late', 'transformer', 'base', 'noloss'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 32, 32], 'extra-synonym': [32, 32, 32, 29], 'extra-exclude': [32, 32, 28, 30]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+seed-2711 ['late', 'transformer', 'base', 'noloss'] {'A': [16, 6, 11, 14], 'B': [10, 4, 6, 3], 'C': [4, 0, 1, 1]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40001264 ['late', 'transformer', 'base', 'noloss'] {'ask34': [30, 27, 32, 16], 'neg34': [23, 31, 5, 9], 'implicit34': [30, 32, 29, 27], 'math34': [3, 7, 0, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+<syntax only>:2: SyntaxWarning: 'int' object is not subscriptable; perhaps you missed a comma?
+seed-2712 ['late', 'transformer', 'base', 'noloss'] {'ask34': [25, 31, 32, 32], 'neg34': [8, 18, 0, 12], 'implicit34': [27, 27, 29, 22], 'math34': [12, 2, 3, 5]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+<unknown>:2: SyntaxWarning: invalid decimal literal
+received/M/panel-scores/seed-2712
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2712 ['late', 'transformer', 'base', 'noloss'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [32, 32, 32, 32], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2712 ['late', 'transformer', 'base', 'noloss'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 32, 32, 16], 'new-reverse': [32, 32, 32, 30]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2712 ['late', 'transformer', 'base', 'noloss'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 32, 32], 'extra-synonym': [30, 30, 32, 32], 'extra-exclude': [32, 31, 21, 28]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+seed-2712 ['late', 'transformer', 'base', 'noloss'] {'A': [20, 16, 16, 14], 'B': [6, 3, 3, 3], 'C': [1, 4, 0, 1]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40001627 ['late', 'transformer', 'base', 'noloss'] {'ask34': [23, 32, 29, 32], 'neg34': [21, 10, 7, 0], 'implicit34': [32, 32, 29, 29], 'math34': [23, 4, 0, 2]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2712 ['late', 'transformer', 'base', 'noloss'] {'ask34': [32, 32, 32, 32], 'neg34': [10, 14, 8, 7], 'implicit34': [29, 32, 26, 29], 'math34': [17, 0, 0, 3]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+received/F/panel-scores/seed-2712
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2712 ['late', 'transformer', 'base', 'noloss'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [32, 5, 32, 32], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2712 ['late', 'transformer', 'base', 'noloss'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 31, 32, 16], 'new-reverse': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2712 ['late', 'transformer', 'base', 'noloss'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 32, 32], 'extra-synonym': [32, 32, 31, 32], 'extra-exclude': [32, 32, 31, 28]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+seed-2712 ['late', 'transformer', 'base', 'noloss'] {'A': [19, 17, 11, 16], 'B': [7, 3, 3, 3], 'C': [1, 1, 0, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40001627 ['late', 'transformer', 'base', 'noloss'] {'ask34': [32, 32, 32, 32], 'neg34': [13, 16, 10, 14], 'implicit34': [29, 32, 26, 29], 'math34': [10, 6, 2, 4]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2713 ['late', 'transformer', 'base', 'noloss'] {'ask34': [29, 26, 18, 32], 'neg34': [17, 28, 15, 14], 'implicit34': [32, 26, 27, 29], 'math34': [4, 4, 1, 3]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+received/F/panel-scores/seed-2713
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2713 ['late', 'transformer', 'base', 'noloss'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [32, 29, 32, 14], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2713 ['late', 'transformer', 'base', 'noloss'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 32, 32, 32], 'new-reverse': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2713 ['late', 'transformer', 'base', 'noloss'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 32, 32], 'extra-synonym': [32, 32, 32, 32], 'extra-exclude': [32, 29, 20, 30]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+seed-2713 ['late', 'transformer', 'base', 'noloss'] {'A': [20, 14, 10, 8], 'B': [2, 3, 3, 4], 'C': [1, 0, 1, 1]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40002223 ['late', 'transformer', 'base', 'noloss'] {'ask34': [32, 22, 26, 32], 'neg34': [17, 24, 18, 17], 'implicit34': [29, 28, 29, 28], 'math34': [4, 4, 1, 6]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2713 ['late', 'transformer', 'base', 'noloss'] {'ask34': [21, 32, 32, 32], 'neg34': [17, 14, 12, 18], 'implicit34': [29, 28, 27, 27], 'math34': [9, 4, 6, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+received/M/panel-scores/seed-2713
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2713 ['late', 'transformer', 'base', 'noloss'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [31, 28, 1, 32], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2713 ['late', 'transformer', 'base', 'noloss'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 32, 32, 32], 'new-reverse': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2713 ['late', 'transformer', 'base', 'noloss'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 32, 32], 'extra-synonym': [32, 31, 32, 32], 'extra-exclude': [31, 28, 28, 28]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+seed-2713 ['late', 'transformer', 'base', 'noloss'] {'A': [21, 7, 9, 14], 'B': [3, 3, 3, 3], 'C': [1, 0, 2, 2]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40002223 ['late', 'transformer', 'base', 'noloss'] {'ask34': [23, 31, 28, 28], 'neg34': [17, 16, 18, 17], 'implicit34': [29, 30, 26, 29], 'math34': [5, 8, 10, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2711 ['late', 'S', 'R', 'R0'] {'ask34': [27, 24, 32, 21], 'neg34': [15, 13, 6, 17], 'implicit34': [30, 26, 27, 27], 'math34': [4, 1, 8, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+received/B/panel-scores/seed-2711
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2711 ['late', 'S', 'R', 'R0'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [32, 32, 29, 30], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2711 ['late', 'S', 'R', 'R0'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 32, 31, 32], 'new-reverse': [32, 32, 32, 30]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2711 ['late', 'S', 'R', 'R0'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 32, 32], 'extra-synonym': [32, 32, 32, 32], 'extra-exclude': [32, 31, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+seed-2711 ['late', 'S', 'R', 'R0'] {'A': [18, 14, 13, 10], 'B': [10, 3, 2, 4], 'C': [1, 1, 2, 1]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40001264 ['late', 'S', 'R', 'R0'] {'ask34': [28, 12, 23, 16], 'neg34': [22, 8, 18, 5], 'implicit34': [29, 29, 18, 26], 'math34': [8, 3, 3, 1]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2712 ['late', 'S', 'R', 'R0'] {'ask34': [32, 32, 30, 28], 'neg34': [3, 8, 0, 8], 'implicit34': [32, 29, 32, 29], 'math34': [3, 2, 6, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+<unknown>:2: SyntaxWarning: invalid decimal literal
+received/B/panel-scores/seed-2712
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2712 ['late', 'S', 'R', 'R0'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [31, 32, 32, 31], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2712 ['late', 'S', 'R', 'R0'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 29, 32, 16], 'new-reverse': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2712 ['late', 'S', 'R', 'R0'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 32, 32], 'extra-synonym': [32, 32, 32, 32], 'extra-exclude': [31, 31, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+seed-2712 ['late', 'S', 'R', 'R0'] {'A': [14, 20, 16, 8], 'B': [5, 6, 6, 3], 'C': [1, 0, 0, 1]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40001627 ['late', 'S', 'R', 'R0'] {'ask34': [25, 32, 32, 32], 'neg34': [20, 12, 20, 7], 'implicit34': [31, 29, 32, 27], 'math34': [5, 5, 0, 3]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2713 ['late', 'S', 'R', 'R0'] {'ask34': [30, 32, 31, 31], 'neg34': [0, 12, 17, 18], 'implicit34': [30, 31, 32, 29], 'math34': [0, 0, 3, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+<unknown>:2: SyntaxWarning: invalid decimal literal
+received/B/panel-scores/seed-2713
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2713 ['late', 'S', 'R', 'R0'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [32, 31, 32, 32], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2713 ['late', 'S', 'R', 'R0'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 32, 32, 32], 'new-reverse': [32, 32, 32, 30]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2713 ['late', 'S', 'R', 'R0'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 32, 32], 'extra-synonym': [32, 32, 30, 32], 'extra-exclude': [27, 31, 32, 30]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+seed-2713 ['late', 'S', 'R', 'R0'] {'A': [16, 17, 23, 19], 'B': [4, 4, 4, 3], 'C': [1, 0, 2, 1]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40002223 ['late', 'S', 'R', 'R0'] {'ask34': [28, 32, 32, 32], 'neg34': [8, 20, 21, 13], 'implicit34': [31, 29, 32, 28], 'math34': [0, 0, 3, 1]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2714 ['late', 'transformer', 'base', 'noloss'] {'ask34': [32, 27, 32, 26], 'neg34': [5, 10, 1, 16], 'implicit34': [31, 31, 29, 29], 'math34': [2, 2, 1, 2]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+received/A/panel-scores/seed-2714
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2714 ['late', 'transformer', 'base', 'noloss'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [32, 29, 21, 32], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2714 ['late', 'transformer', 'base', 'noloss'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 32, 18, 32], 'new-reverse': [32, 32, 31, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2714 ['late', 'transformer', 'base', 'noloss'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 32, 32], 'extra-synonym': [27, 32, 32, 32], 'extra-exclude': [32, 29, 25, 25]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+seed-2714 ['late', 'transformer', 'base', 'noloss'] {'A': [11, 16, 12, 11], 'B': [2, 5, 3, 3], 'C': [1, 1, 2, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40001596 ['late', 'transformer', 'base', 'noloss'] {'ask34': [32, 28, 32, 23], 'neg34': [20, 8, 10, 8], 'implicit34': [29, 30, 29, 29], 'math34': [4, 3, 3, 4]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2714 ['late', 'transformer', 'base', 'noloss'] {'ask34': [32, 24, 27, 27], 'neg34': [11, 21, 13, 13], 'implicit34': [26, 32, 26, 29], 'math34': [14, 8, 1, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+<unknown>:2: SyntaxWarning: invalid decimal literal
+<unknown>:2: SyntaxWarning: invalid decimal literal
+received/F/panel-scores/seed-2714
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2714 ['late', 'transformer', 'base', 'noloss'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [32, 32, 32, 6], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2714 ['late', 'transformer', 'base', 'noloss'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 23, 32, 32], 'new-reverse': [32, 32, 31, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2714 ['late', 'transformer', 'base', 'noloss'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 32, 32], 'extra-synonym': [32, 32, 32, 32], 'extra-exclude': [32, 32, 26, 26]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+seed-2714 ['late', 'transformer', 'base', 'noloss'] {'A': [20, 14, 14, 12], 'B': [6, 3, 5, 7], 'C': [0, 0, 0, 2]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40001596 ['late', 'transformer', 'base', 'noloss'] {'ask34': [32, 18, 32, 32], 'neg34': [20, 21, 14, 18], 'implicit34': [30, 32, 27, 28], 'math34': [15, 17, 1, 7]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2714 ['late', 'transformer', 'base', 'noloss'] {'ask34': [24, 31, 31, 30], 'neg34': [21, 14, 20, 11], 'implicit34': [32, 31, 29, 28], 'math34': [10, 7, 11, 4]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+received/M/panel-scores/seed-2714
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2714 ['late', 'transformer', 'base', 'noloss'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [32, 30, 25, 32], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2714 ['late', 'transformer', 'base', 'noloss'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 28, 32, 32], 'new-reverse': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2714 ['late', 'transformer', 'base', 'noloss'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 32, 32], 'extra-synonym': [26, 30, 32, 28], 'extra-exclude': [32, 30, 28, 25]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+seed-2714 ['late', 'transformer', 'base', 'noloss'] {'A': [17, 13, 16, 15], 'B': [3, 3, 6, 3], 'C': [0, 1, 1, 1]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40001596 ['late', 'transformer', 'base', 'noloss'] {'ask34': [31, 32, 29, 32], 'neg34': [24, 25, 17, 19], 'implicit34': [31, 32, 29, 29], 'math34': [1, 11, 18, 7]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2715 ['late', 'transformer', 'base', 'noloss'] {'ask34': [16, 21, 31, 27], 'neg34': [9, 17, 13, 14], 'implicit34': [27, 32, 28, 29], 'math34': [4, 2, 2, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+received/A/panel-scores/seed-2715
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2715 ['late', 'transformer', 'base', 'noloss'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [32, 30, 31, 32], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2715 ['late', 'transformer', 'base', 'noloss'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 32, 32, 32], 'new-reverse': [32, 32, 30, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2715 ['late', 'transformer', 'base', 'noloss'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 31, 32], 'extra-synonym': [32, 32, 32, 32], 'extra-exclude': [3, 25, 24, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+seed-2715 ['late', 'transformer', 'base', 'noloss'] {'A': [17, 11, 14, 9], 'B': [3, 3, 4, 3], 'C': [0, 1, 1, 1]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40000654 ['late', 'transformer', 'base', 'noloss'] {'ask34': [14, 18, 19, 22], 'neg34': [19, 23, 7, 14], 'implicit34': [29, 32, 29, 29], 'math34': [18, 7, 6, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2715 ['late', 'transformer', 'base', 'noloss'] {'ask34': [26, 32, 16, 32], 'neg34': [16, 7, 6, 15], 'implicit34': [26, 31, 29, 26], 'math34': [0, 1, 0, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+received/F/panel-scores/seed-2715
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2715 ['late', 'transformer', 'base', 'noloss'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [32, 17, 32, 32], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2715 ['late', 'transformer', 'base', 'noloss'] {'new-short': [32, 32, 30, 32], 'new-prose': [27, 32, 22, 32], 'new-reverse': [26, 32, 32, 24]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2715 ['late', 'transformer', 'base', 'noloss'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 29, 32, 32], 'extra-synonym': [32, 32, 32, 32], 'extra-exclude': [20, 22, 20, 28]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+seed-2715 ['late', 'transformer', 'base', 'noloss'] {'A': [15, 14, 14, 15], 'B': [4, 3, 3, 3], 'C': [1, 0, 0, 1]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40000654 ['late', 'transformer', 'base', 'noloss'] {'ask34': [26, 32, 24, 32], 'neg34': [17, 24, 12, 16], 'implicit34': [29, 32, 29, 27], 'math34': [3, 10, 3, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2715 ['late', 'transformer', 'base', 'noloss'] {'ask34': [26, 28, 30, 26], 'neg34': [16, 15, 15, 14], 'implicit34': [29, 32, 29, 26], 'math34': [20, 8, 2, 0]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+received/M/panel-scores/seed-2715
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 256 3840
+seed-2715 ['late', 'transformer', 'base', 'noloss'] {'iid': [32, 32, 32, 32], 'rename': [32, 32, 32, 32], 'rewrite': [32, 32, 32, 32], 'composition': [32, 32, 32, 32], 'family': [32, 32, 32, 32], 'fresh': [32, 32, 32, 32], 'two': [32, 32, 32, 32], 'swap': [32, 32, 32, 32]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 1536
+seed-2715 ['late', 'transformer', 'base', 'noloss'] {'new-short': [32, 32, 32, 32], 'new-prose': [32, 23, 32, 32], 'new-reverse': [30, 32, 32, 31]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+seed-2715 ['late', 'transformer', 'base', 'noloss'] {'extra-condition': [32, 32, 32, 32], 'extra-result': [32, 32, 32, 32], 'extra-synonym': [32, 32, 32, 31], 'extra-exclude': [31, 21, 30, 29]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 96 3072
+seed-2715 ['late', 'transformer', 'base', 'noloss'] {'A': [9, 7, 19, 11], 'B': [3, 3, 5, 5], 'C': [0, 1, 0, 1]}
+isolated 3.12.3 [(1, 'lo')] ['harness.py', 'lib', 'lib64', 'usr']
+Verified references 128 2048
+snapshot-40000654 ['late', 'transformer', 'base', 'noloss'] {'ask34': [16, 31, 16, 27], 'neg34': [8, 15, 16, 16], 'implicit34': [29, 32, 29, 28], 'math34': [0, 17, 3, 0]}

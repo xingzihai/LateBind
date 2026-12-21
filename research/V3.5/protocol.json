@@ -1,0 +1,38 @@
+{
+  "t0": 1797867803,
+  "monotonic_estimated": 17928.540718317032,
+  "stop_new": 1797903803,
+  "deadline": 1797911003,
+  "order": [
+    "A11",
+    "A12",
+    "A13",
+    "F11",
+    "M11",
+    "M12",
+    "F12",
+    "F13",
+    "M13",
+    "B11",
+    "B12",
+    "B13",
+    "A14",
+    "F14",
+    "M14",
+    "A15",
+    "F15",
+    "M15"
+  ],
+  "seed_offset": 2700,
+  "primary": "novel34 all four /32 late-base; bridge symbolic DiD; swap both R-late; scope both",
+  "reference": "97fca0956d8e1cebe1b842b692baf96d4b22b9c4",
+  "criterion": "2/3 improve, mean >=2, no /128 loss",
+  "budget": 100000000,
+  "uuid": "GPU-LOCAL-UUID",
+  "hashes": {
+    "A": "b01ea16eb5d0ee602dba6d4d894cbc95acfdc61de8413f630dc37463e9a4ddc8",
+    "F": "a35cd463cf830dc472ff4811ecee2da0a92306b73e7dcb016d2ae3bae6cb01d8",
+    "M": "d71998e6c8ed653a506e6ba628b4eaee6bfbb8412018d0a66872160e6fd34c81",
+    "B": "b01ea16eb5d0ee602dba6d4d894cbc95acfdc61de8413f630dc37463e9a4ddc8"
+  }
+}

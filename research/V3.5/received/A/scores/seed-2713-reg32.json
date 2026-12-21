@@ -1,0 +1,190 @@
+{
+  "sha256": "5ee8cf2e577569596c1addc4ff68d737366f1c60966aa3a83d89c71d01f65ac8",
+  "suite": "082481f808292b31fe428c6c16159a30b6789a4d6aef18c30efa64c87059e091",
+  "harness": "04876f903079a0a36f28466823363d6f4896ac7c4346bb0e4f6c33d5a7d553c2",
+  "results": {
+    "A": {
+      "n": 32,
+      "late": {
+        "ok": 16,
+        "passed": 621,
+        "cases": 1024,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "pass": 16,
+          "wrong": 16
+        }
+      },
+      "transformer": {
+        "ok": 15,
+        "passed": 572,
+        "cases": 1024,
+        "parsed": 28,
+        "reads_all": 28,
+        "eos": 32,
+        "reasons": {
+          "pass": 15,
+          "wrong": 12,
+          "syntax": 4,
+          "TypeError": 1
+        }
+      },
+      "base": {
+        "ok": 9,
+        "passed": 433,
+        "cases": 1024,
+        "parsed": 31,
+        "reads_all": 31,
+        "eos": 32,
+        "reasons": {
+          "pass": 9,
+          "wrong": 22,
+          "syntax": 1
+        }
+      },
+      "noloss": {
+        "ok": 13,
+        "passed": 521,
+        "cases": 1024,
+        "parsed": 31,
+        "reads_all": 31,
+        "eos": 32,
+        "reasons": {
+          "pass": 13,
+          "wrong": 18,
+          "syntax": 1
+        }
+      },
+      "both_transformer": 11,
+      "both_base": 7,
+      "both_noloss": 9
+    },
+    "B": {
+      "n": 32,
+      "late": {
+        "ok": 4,
+        "passed": 330,
+        "cases": 1024,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "wrong": 28,
+          "pass": 4
+        }
+      },
+      "transformer": {
+        "ok": 3,
+        "passed": 253,
+        "cases": 1024,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "wrong": 29,
+          "pass": 3
+        }
+      },
+      "base": {
+        "ok": 3,
+        "passed": 298,
+        "cases": 1024,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "wrong": 29,
+          "pass": 3
+        }
+      },
+      "noloss": {
+        "ok": 3,
+        "passed": 277,
+        "cases": 1024,
+        "parsed": 32,
+        "reads_all": 32,
+        "eos": 32,
+        "reasons": {
+          "wrong": 29,
+          "pass": 3
+        }
+      },
+      "both_transformer": 2,
+      "both_base": 2,
+      "both_noloss": 2
+    },
+    "C": {
+      "n": 32,
+      "late": {
+        "ok": 1,
+        "passed": 170,
+        "cases": 1024,
+        "parsed": 28,
+        "reads_all": 28,
+        "eos": 30,
+        "reasons": {
+          "AttributeError": 1,
+          "NameError": 2,
+          "TypeError": 3,
+          "syntax": 4,
+          "ValueError": 2,
+          "wrong": 18,
+          "pass": 1,
+          "UnboundLocalError": 1
+        }
+      },
+      "transformer": {
+        "ok": 1,
+        "passed": 185,
+        "cases": 1024,
+        "parsed": 29,
+        "reads_all": 29,
+        "eos": 31,
+        "reasons": {
+          "syntax": 3,
+          "wrong": 17,
+          "TypeError": 5,
+          "pass": 1,
+          "IndexError": 2,
+          "ValueError": 2,
+          "AttributeError": 2
+        }
+      },
+      "base": {
+        "ok": 0,
+        "passed": 179,
+        "cases": 1024,
+        "parsed": 30,
+        "reads_all": 30,
+        "eos": 32,
+        "reasons": {
+          "syntax": 2,
+          "wrong": 23,
+          "AttributeError": 4,
+          "ValueError": 1,
+          "TypeError": 2
+        }
+      },
+      "noloss": {
+        "ok": 1,
+        "passed": 129,
+        "cases": 1024,
+        "parsed": 28,
+        "reads_all": 28,
+        "eos": 32,
+        "reasons": {
+          "syntax": 4,
+          "wrong": 19,
+          "TypeError": 7,
+          "pass": 1,
+          "ValueError": 1
+        }
+      },
+      "both_transformer": 0,
+      "both_base": 0,
+      "both_noloss": 0
+    }
+  }
+}
