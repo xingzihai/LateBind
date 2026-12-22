@@ -118,3 +118,7 @@ PY
 ```
 
 训练过程中中断时，保留当前 runs/phase2/*.resume，重跑相同训练命令。检验已归档的最终优化器时，运行 `python phase2/restore.py 权重包路径 新目录`，从状态中显式恢复训练历史与权重。原始训练循环在第 512 步已完成时会跳过写历史的步骤。若本机另有原始训练输出可加 --compare 核对全部张量和每步历史。恢复生成的文件不要覆盖在研权重。仅在自己的受信任副本运行。
+
+## 数据包迁移
+
+LateBind-Next-II-Data.zip 只含词表、合成问答和校验清单。自然部分需要按前文准备源数据，使用原分区与相同词表。机器上若已有本次数据目录，先用 `python phase2/packet.py check 数据包路径` 在独立临时目录中复原并比对 SHA-256。在已准备好 runs/modern 且尚无 runs/phase2 的新环境中，可执行 `python phase2/packet.py restore 数据包路径 --dest runs/phase2`。然后运行 PyTorch 入口。合成子集本身缺少 2048 条训练短答与 256 条开发短答，不可直接冒充完整数据。复原的真实材料仅留在授权环境。用 `python phase2/packet.py build 新包路径` 可从完整数据生成同内容的包。
