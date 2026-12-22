@@ -1,0 +1,245 @@
+{
+  "peak_kib": 451296,
+  "scores": {
+    "fifo-0-float32": {
+      "accuracy": 0.0835509138381201,
+      "allocation": {
+        "address": 0,
+        "content": 0,
+        "control": 8,
+        "index": 0,
+        "router": 0
+      },
+      "composition": 0.0,
+      "concrete_span": 0.0,
+      "pairs": 0.0,
+      "special": 0.6736842105263158,
+      "writes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "fifo-16-float32": {
+      "accuracy": 0.31266318537859006,
+      "allocation": {
+        "address": 16384,
+        "content": 128,
+        "control": 72,
+        "index": 64,
+        "router": 0
+      },
+      "composition": 0.1171875,
+      "concrete_span": 0.348643006263048,
+      "pairs": 0.26109660574412535,
+      "special": 0.5263157894736842,
+      "writes": [
+        57568,
+        57568,
+        0,
+        33254
+      ]
+    },
+    "fifo-32-float32": {
+      "accuracy": 0.43407310704960833,
+      "allocation": {
+        "address": 32768,
+        "content": 256,
+        "control": 136,
+        "index": 128,
+        "router": 0
+      },
+      "composition": 0.2526041666666667,
+      "concrete_span": 0.4791231732776618,
+      "pairs": 0.391644908616188,
+      "special": 0.5736842105263158,
+      "writes": [
+        57568,
+        57568,
+        0,
+        12965
+      ]
+    },
+    "fifo-64-float32": {
+      "accuracy": 0.4654046997389034,
+      "allocation": {
+        "address": 65536,
+        "content": 512,
+        "control": 264,
+        "index": 256,
+        "router": 0
+      },
+      "composition": 0.296875,
+      "concrete_span": 0.49478079331941544,
+      "pairs": 0.4112271540469974,
+      "special": 0.6578947368421053,
+      "writes": [
+        57568,
+        57568,
+        0,
+        317
+      ]
+    },
+    "fifo-8-float32": {
+      "accuracy": 0.22845953002610966,
+      "allocation": {
+        "address": 8192,
+        "content": 64,
+        "control": 40,
+        "index": 32,
+        "router": 0
+      },
+      "composition": 0.0703125,
+      "concrete_span": 0.23277661795407098,
+      "pairs": 0.15404699738903394,
+      "special": 0.5263157894736842,
+      "writes": [
+        57568,
+        57568,
+        0,
+        45312
+      ]
+    },
+    "fifo-all-float32": {
+      "accuracy": 0.4654046997389034,
+      "allocation": {
+        "address": 65536,
+        "content": 512,
+        "control": 264,
+        "index": 256,
+        "router": 0
+      },
+      "composition": 0.296875,
+      "concrete_span": 0.49478079331941544,
+      "pairs": 0.4112271540469974,
+      "special": 0.6578947368421053,
+      "writes": [
+        57568,
+        57568,
+        0,
+        0
+      ]
+    },
+    "learned-16-float32": {
+      "accuracy": 0.4575718015665796,
+      "allocation": {
+        "address": 16384,
+        "content": 128,
+        "control": 72,
+        "index": 64,
+        "router": 1028
+      },
+      "composition": 0.296875,
+      "concrete_span": 0.48329853862212946,
+      "pairs": 0.4007832898172324,
+      "special": 0.6526315789473685,
+      "writes": [
+        57568,
+        46524,
+        320,
+        21894
+      ]
+    },
+    "learned-32-float16": {
+      "accuracy": 0.46279373368146215,
+      "allocation": {
+        "address": 16384,
+        "content": 256,
+        "control": 136,
+        "index": 128,
+        "router": 1028
+      },
+      "composition": 0.296875,
+      "concrete_span": 0.4906054279749478,
+      "pairs": 0.4112271540469974,
+      "special": 0.6578947368421053,
+      "writes": [
+        57568,
+        55848,
+        683,
+        10730
+      ]
+    },
+    "learned-32-float32": {
+      "accuracy": 0.46279373368146215,
+      "allocation": {
+        "address": 32768,
+        "content": 256,
+        "control": 136,
+        "index": 128,
+        "router": 1028
+      },
+      "composition": 0.296875,
+      "concrete_span": 0.4906054279749478,
+      "pairs": 0.4112271540469974,
+      "special": 0.6578947368421053,
+      "writes": [
+        57568,
+        55848,
+        683,
+        10730
+      ]
+    },
+    "learned-32-int8": {
+      "accuracy": 0.46344647519582244,
+      "allocation": {
+        "address": 8320,
+        "content": 256,
+        "control": 136,
+        "index": 128,
+        "router": 1028
+      },
+      "composition": 0.296875,
+      "concrete_span": 0.49164926931106473,
+      "pairs": 0.412532637075718,
+      "special": 0.6578947368421053,
+      "writes": [
+        57568,
+        55848,
+        683,
+        10730
+      ]
+    },
+    "learned-64-float32": {
+      "accuracy": 0.46279373368146215,
+      "allocation": {
+        "address": 65536,
+        "content": 512,
+        "control": 264,
+        "index": 256,
+        "router": 1028
+      },
+      "composition": 0.296875,
+      "concrete_span": 0.4906054279749478,
+      "pairs": 0.4112271540469974,
+      "special": 0.6578947368421053,
+      "writes": [
+        57568,
+        57559,
+        779,
+        279
+      ]
+    },
+    "learned-8-float32": {
+      "accuracy": 0.4549608355091384,
+      "allocation": {
+        "address": 8192,
+        "content": 64,
+        "control": 40,
+        "index": 32,
+        "router": 1028
+      },
+      "composition": 0.2864583333333333,
+      "concrete_span": 0.4822546972860125,
+      "pairs": 0.3981723237597911,
+      "special": 0.6578947368421053,
+      "writes": [
+        57568,
+        32996,
+        67,
+        20673
+      ]
+    }
+  }
+}
