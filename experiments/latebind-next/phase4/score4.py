@@ -118,6 +118,10 @@ def batch(split,ns,workers):
     with ThreadPoolExecutor(max_workers=workers) as pool:list(pool.map(do,ns))
 if __name__=='__main__':
     a=sys.argv[1:]
-    if a[0]=='single':run_model(a[2],a[1])
+    if a[0]=='single':
+        import fcntl
+        with (OUT/a[2]/(a[1]+'.lock')).open('a') as handle:
+            fcntl.flock(handle,fcntl.LOCK_EX)
+            run_model(a[2],a[1])
     elif a[0]=='export':export(*a[1:])
     else:batch(a[0],sum([dict(core=CORE,other=OTHER,cover=COVER).get(n,[n]) for n in a[2:]],[]),int(a[1]))
