@@ -1,0 +1,16 @@
+{
+  "steps": 10618,
+  "seen": 40000663,
+  "scope": 0,
+  "answers": 18329782,
+  "seconds": 319.3447185570112,
+  "peak_MiB": 824.1728515625,
+  "fallback": 0,
+  "sha256": {
+    "LO.pt": "3feddf5f740dd02f5d7f7bda54b6a4124a810716744653a59deb24eb6af1ad15",
+    "TO.pt": "670ef8a40c88a983ff8c52ad6727c5ef5d023433276c5c4551f2d2caf08cd848",
+    "pair.pt": "8d91da3229d04858d9760027e853d2e31c71eb20800417476e0c40a181e993a3",
+    "snapshot-20000200.pt": "0de86b487ead3e10099a05ca4029204be83efc0291f02b7e938a3334fdb8bf2b",
+    "snapshot-40000663.pt": "69a5c7acdeb6aa62c1c7fd29f214a301d0f77a4a10f56e8e192d7259151733ba"
+  }
+}

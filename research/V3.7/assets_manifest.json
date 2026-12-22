@@ -1,0 +1,149 @@
+[
+  {
+    "job": "O-3711",
+    "name": "V37-O-3711.zip",
+    "bytes": 342801755,
+    "sha256": "b0c58a075b9e5e8083d9cc7aaa47b4cb11b130bfb82112fd6b51d26a2f3f5e43",
+    "members": {
+      "LO.pt": "3feddf5f740dd02f5d7f7bda54b6a4124a810716744653a59deb24eb6af1ad15",
+      "TO.pt": "670ef8a40c88a983ff8c52ad6727c5ef5d023433276c5c4551f2d2caf08cd848",
+      "pair.pt": "8d91da3229d04858d9760027e853d2e31c71eb20800417476e0c40a181e993a3",
+      "snapshot-20000200.pt": "0de86b487ead3e10099a05ca4029204be83efc0291f02b7e938a3334fdb8bf2b",
+      "snapshot-40000663.pt": "69a5c7acdeb6aa62c1c7fd29f214a301d0f77a4a10f56e8e192d7259151733ba"
+    }
+  },
+  {
+    "job": "O-3712",
+    "name": "V37-O-3712.zip",
+    "bytes": 342801755,
+    "sha256": "05c3e2bba54c26fe5c9a62c0c46d9da83e7bbbb3466cf4f575025a457373a7c1",
+    "members": {
+      "LO.pt": "e96277f2f3c68660ad07e7fe5769df6062e63afaef844970dc3b5454c630891c",
+      "TO.pt": "7b3886ea8c88e604a5b9ad723ac859aec036bf036527655b7171662bdd7e6e3b",
+      "pair.pt": "ca8657b1d2ff0863f71fa1821d950db8396d4c18f9b3fa20a9ebf170869073a5",
+      "snapshot-20003727.pt": "04af7009dcb0ec03728c6ef8a46fd50c6a395635d032c5eb6e0bf9549b05e379",
+      "snapshot-40003527.pt": "779266abeffc83c3b8966c0fabe6baf3bded3a97fb3fa1c85b560306b8afc8cb"
+    }
+  },
+  {
+    "job": "O-3713",
+    "name": "V37-O-3713.zip",
+    "bytes": 342801755,
+    "sha256": "c68faa940fcf17787410b5b6578329cd9ce3c823514f9ef5f25a13d83722c0db",
+    "members": {
+      "LO.pt": "986674ed109f8135931ec3c2cd8a5c77f54b5919fd5016a2112742b12af88b94",
+      "TO.pt": "63c3b522660ee2418304644bf6c086c5cdde0e8ab7022c4d6527543f43431f72",
+      "pair.pt": "05b462b5de33d5a7e03a043234bce55d906bd38f04e7917e857f45d22a72dadf",
+      "snapshot-20002025.pt": "c7f6b6b44f594d67ba23a3ee8e7f95541e7571e99f4a8f0020410ddba4183736",
+      "snapshot-40003122.pt": "b9a06805112c23ff9164b2d16ba46b7f88d18b80f640c88d7b73a8fc99627bc7"
+    }
+  },
+  {
+    "job": "P1-3711",
+    "name": "V37-P1-3711.zip",
+    "bytes": 1285516790,
+    "sha256": "f8d6b80bd7a79e4513bbc99831903d222fa4107041e3c4ef4e14bfdbb75c4175",
+    "members": {
+      "S.pt": "5ec66257f62544e9ccbc3093dd4ef3fd5b8b7a0a4bb824166e4caa93f59a4a27",
+      "Taux.pt": "5c58ca82a8f344011af5d0f3ab23546906dec8cd1c7cbd1d2bd44fb70c6c1d00",
+      "base.pt": "b3017ec994827741c2b6cf93911fa98578ba12bbff66ac633dad9cbb782be0b4",
+      "pair.pt": "e877f5e7497381b6366c9fed156965a0c90f49c381689cf018f1a5ca627001e9",
+      "shuffle.pt": "3e8d408b92c06daa2b3c150b84db0fcd7650376207dd8e01e0c9bafcfaba2991",
+      "snapshot-100001799.pt": "71c7bc988f0e81f1b2bf3b093a459a56d1cb23ca8ea85e68fa98a67fe6150fbd",
+      "snapshot-20000200.pt": "f8c65fb8e7c166b78cc0b1134a6d7fb49dcb49c224a056152664a2c0c5a22361",
+      "snapshot-40000663.pt": "c2cb1ecdce511cfd130e4986fd4191d37da1e04ee1ede58a5b8319f5570aae27",
+      "snapshot-60002224.pt": "f3328436d5af56bf42b48b430bdcf583fcd22cc50b27d6b12c783ed88abc71db",
+      "snapshot-80000164.pt": "ad4dc2fca7744a396220c27c40f6799d44adf6ebcb60fc70fbb43372b596ac4d",
+      "transformer.pt": "2ce18451dd5cb37ee6be3ef2afb0ad92bb8f3f25043e2252fd07eaef7b48c584"
+    }
+  },
+  {
+    "job": "P1-3712",
+    "name": "V37-P1-3712.zip",
+    "bytes": 1285516790,
+    "sha256": "81d56fd55a88706f7e4315142a0e592228d072329d4df439da68e25aeb988ffa",
+    "members": {
+      "S.pt": "f518aed9faa05e4c87708fadcb5a2c210ccd41cf1fa2514863932624ee6901f9",
+      "Taux.pt": "7d886458214994ecb82a88258edfb6dedf2978e25984742f6d8017adbe4fbf92",
+      "base.pt": "1213f88829503ac948d84e6475fa44faf925439a8363555bbc2bf9797b5d4dd7",
+      "pair.pt": "aec4705f6e06b42e2aef28049c4f3630948dedcaae7033588c4450090c3fd396",
+      "shuffle.pt": "1b8303bf6a9d76f29e8e00554d1b9c3e11317c8f5f4cc5c05e8c2ed97049ffc0",
+      "snapshot-100000802.pt": "4c6766f51cb4e417aa08afe39e0c035f35810028af2ebe851eee8109b9ffd14b",
+      "snapshot-20003727.pt": "cd80af5c5e2ae2a92c20bcf880c783d203a278099c611f328257b958c164a42a",
+      "snapshot-40003527.pt": "e4dfb22ba3a544cecf15ce5655d3e925bbe889eaf91347faecfdc9310bbec926",
+      "snapshot-60000906.pt": "5c1672004c1d58621036315974aaae4e89391a67059ca1ba859ff5c93ebb6f3a",
+      "snapshot-80002132.pt": "e58ed30ae2a473e1aa398b43b554638064619267c32db1da44a43569300c7ce9",
+      "transformer.pt": "816ac1fe08ef6cacedac43c89763a668d9a02d1f62f840be604fb7c599b29392"
+    }
+  },
+  {
+    "job": "P1-3713",
+    "name": "V37-P1-3713.zip",
+    "bytes": 1285516790,
+    "sha256": "85c5078a35b332915b60bd0184a618d7a3e5e348fa0c26ac5130d38acc026329",
+    "members": {
+      "S.pt": "3850bb1d1c2021eb5a1d34d88d161d5af0a3aa37440cec95adf1d44097d21a07",
+      "Taux.pt": "5b4379663fb7d14ed7fdc300c5a0d10a03e528dc7a1d86beb5fad0cfbc373905",
+      "base.pt": "cf43b0a8574ec179e07f76ba40b789a288aba9f0ddaf316a65a808e78e560bba",
+      "pair.pt": "b9c6d489cc9692396ec55643b533a19fe33a14b17af1ef57eaa3d4e2b1da9c12",
+      "shuffle.pt": "3b815e5653b495cae2309dec1a18b72e11804fc138f6fbd56f1ba6e323f0f43c",
+      "snapshot-100002998.pt": "0e49431de14a15f0be61f9d4fcbe13cdbcbdb93048e67528dd39262af28620b7",
+      "snapshot-20002025.pt": "6d8e60be2f3b68b268bec7581006171d1ce513bb257d4df54ff27b69a464f065",
+      "snapshot-40003122.pt": "93dd2f02d58c3bb0b4942386d9d27d87eb245737225f8e53831d7f110f8232a4",
+      "snapshot-60002129.pt": "1ca956d46574b9cf4de218db6150d11fadd1051ef77aaf8bc581bdc233e5d042",
+      "snapshot-80002526.pt": "c114f8f35e8e8cebbe117a068d05b68dedecc0ebe75e99f477b192d564b51549",
+      "transformer.pt": "5bb8eb5980e876a4736dd0176c0f307ef1af621cd74f32ce1b43f27c259617da"
+    }
+  },
+  {
+    "job": "mix-3711",
+    "name": "V37-mix-3711.zip",
+    "bytes": 1028398493,
+    "sha256": "1e52659c5d224d7dc28e0d41a62f1fe3ecd43436a35af67895b3c53106bc019f",
+    "members": {
+      "LD.pt": "a5cecbaccdb2f95b5841275b154007af13ce961034d045825ea471ad5111829e",
+      "LN.pt": "8e2381dd3a2a11accc9105a62cc4f86af914af72ef66ae1351834b3c61f35fc6",
+      "LV.pt": "39b142f0134addddd3b76e49bbf29f9442bb584f9249d8012df418d455c3b9f9",
+      "TD.pt": "82c617b147c97d998199cecf0e604116548ab5cf815debf3c612d6d6ab4d0ee7",
+      "TN.pt": "b2bf1cb4deb68c9ecc63bb3cf9dfbc318f4b0c456217b419604268cb54aedcf3",
+      "TV.pt": "d3494bc99975ee3dc7e804e5bd2c7c25d74bf6c8b41440b33bdd9e981396ad6b",
+      "pair.pt": "d56230ac2e2319c1e6813bbca7ee1fe9f0afec6b8cdadd5ba2fe92e66b90cfd0",
+      "snapshot-20003701.pt": "1c3a5875866293413a5c1b458feceffeed4b3b7fb16276281ca40586e6b52940",
+      "snapshot-40001779.pt": "15827710d20c3d11d7eb1a179551ab5b0648f08f564d227e407b6d7ca241a7df"
+    }
+  },
+  {
+    "job": "mix-3712",
+    "name": "V37-mix-3712.zip",
+    "bytes": 1028398493,
+    "sha256": "9193c40f79d1075720802717d87052a55ebdd0920cec56ffb161b6dfc404e089",
+    "members": {
+      "LD.pt": "7ec0803ae095bf2bca5b04eac9533b4fe5b158ac0ae50f9d744658847bbcd57e",
+      "LN.pt": "6371e77e0da0fc6e6a1e424c3632c05d5d324be93c932dcff27f9480f41ce964",
+      "LV.pt": "0ea9b9c210b81e9ef771f4e52a992c90739886e93170b7db48020374245c7e62",
+      "TD.pt": "82e6b84d79e0b43150c6e34511668061adcac6793e149374196b86ff36cb69d2",
+      "TN.pt": "544514210850f28ccedf58127576193e050148bf73fdaa88c6fc234326ac28ab",
+      "TV.pt": "114556708ad989b66fb18c895ffc4c7cc3645efcc15c442c174b5d9d44279294",
+      "pair.pt": "a399ff9d670a92f957a76bf17e22b441ca87c2a36eef417e9c4a19637c7adb75",
+      "snapshot-20003731.pt": "2be5b8c48600b032cb57034a352f6206f168dbbfac254aa09e758c2bd7fbfbd0",
+      "snapshot-40001376.pt": "3964b8c7141e6b5a54761d06531992dc59357a3b09bf00ea4db81452606baa34"
+    }
+  },
+  {
+    "job": "mix-3713",
+    "name": "V37-mix-3713.zip",
+    "bytes": 1028398493,
+    "sha256": "2b743e12f4c89140337e8c65beb840d4d520cb979a1811aba7f65c45be17ea30",
+    "members": {
+      "LD.pt": "373718f5e1ab8afdc4025b41cc9ef1b32ce6e159981d60025f59d2e7ee20af69",
+      "LN.pt": "ea42baab472f1b2bfb4c4fd6b4ff92e79ae5f87b1df7f2ca5be3c519118cd91a",
+      "LV.pt": "8710c37ca2aa735d56f291b295acc919ce9b0dddf919c46fb78659c215751ca3",
+      "TD.pt": "020ce54b553980fc56e5a8f70ae4d97b4fbc332b2a0203af26af89fc755f14d4",
+      "TN.pt": "b6db64f29e48c86fb2fff7ba760fe320a5ba445f09ed0b8a46124e4bde0e953c",
+      "TV.pt": "b1f58f27a29065de082e67ad84cdc175c2a6b1abf859e2fa35093fa5e939e7da",
+      "pair.pt": "4c088e26cf914c4534dc9001d0d87201582356c5da898406e37f412cfa533be2",
+      "snapshot-20002270.pt": "7189d5a1fafeccc5acc074872be387f3103fcbdcd3c590eb22a199769a663f4e",
+      "snapshot-40003487.pt": "4cc412e4cfd67bd0562293c8ea40180818999cf10fda4abd807172664fdd43ff"
+    }
+  }
+]
