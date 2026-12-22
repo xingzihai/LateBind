@@ -99,3 +99,17 @@ python phase5/stats5.py confirm
 ## 归档新运行
 
 Data、Restart 由前述命令生成。每个终点完成后可用 python phase5/archive5.py V5-H-B-11-331 独立打包。最后遍历所有 NAMES，逐一传入名称，以及长训的 Stages-模型名、全套记录的 Eval-模型名和单独的 Diagnostic。每包均先验内部清单再空目录复装。文件名中 Stages 和 Eval 后保留完整 V5-H 前缀。使用许可由本人掌握，完整原件不要发到公开分支。
+
+## 逐题导出和审计
+
+在完整安装后可用下列命令导出未经改写的答案。目标 CSV 必须尚不存在。除输出地址，还按类别列最高分和全地址排名。若分数相同，排名为 1 加严格更高的地址数。每组错误类别的定义见 [数学说明](METHODS.md)。原记录的 z 数组是两行完整端点得分，pred 是实际起止地址，均为从 0 开始且包含特殊标签的地址。还原文本位置需减 2。
+
+```sh
+python phase5/export5.py V5-H-B-11-331 512 last dev "$LB5_RUN/review.csv"
+python phase5/inventory5.py "$PKG"
+python phase5/effects5.py
+python phase5/post5.py dev
+python phase5/post5.py confirm
+```
+
+本轮导出示例包含 2048 条开发记录。前面的双人推理示例实测依次为“厦门”和“厦门”，第一问答错。模型版本不同可能给出不同结果。inventory5.py 的默认模式验证全套原包及成员散列。--shipped 只供持有原始上传凭据的归档者生成公开校验表，复现者无需使用。post5.py 根据原始聚合表排版，不调用模型。spool5.py 是小磁盘环境可选的临时打包队列，只在操作者能逐包持久化并移走已验证副本时使用。
