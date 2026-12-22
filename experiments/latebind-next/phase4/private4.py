@@ -28,7 +28,18 @@ def pack(n):
         part=(len(blob)+2)//3
         for i in range(3):bundle('Adam'+str(i),{mid+'.'+str(i):blob[i*part:(i+1)*part]})
         return
+    if n=='CoreDev':
+        files={}
+        for model in CORE:
+            folder=OUT/model/'dev'
+            idx=json.loads((folder/'index.json').read_text())
+            for k in idx:assert digest(folder/(k+'.npz'))==idx[k]['sha']
+            assert len(idx)==(91 if model.endswith('331') else 14)
+            for p in folder.glob('*'):files[p.relative_to(OUT).as_posix()]=p
+        bundle(n,files)
+        return
     if n=='records':
+        pack('CoreDev')
         names=list(json.loads((REP/'freeze.json').read_text())['models'])
         parts={f.name:f for f in OUT.glob('*.jsonl')}
         parts.update({p.relative_to(OUT).as_posix():p for p in (OUT/'rules').rglob('*') if p.is_file()})
@@ -36,6 +47,7 @@ def pack(n):
         for split in ('dev','confirm'):
             i=1
             for model in names:
+                if split=='dev' and model in CORE:continue
                 for p in sorted((OUT/model/split).glob('*')):
                     if sum(f.stat().st_size for f in parts.values())+p.stat().st_size>15500000:
                         bundle(split+str(i),parts)
