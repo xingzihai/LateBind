@@ -1,0 +1,60 @@
+{
+  "parts": {
+    "dev": {
+      "distinct_text_tokens": 67017,
+      "genre": {
+        "gov": 958,
+        "lit": 1198,
+        "news": 1234,
+        "phone": 1020,
+        "tv": 988
+      },
+      "pairs": 5398,
+      "sha256": "76ff95022fb3a4966ae3ce23ac8763a7d3dc8d8476d8d9bc3ce64b0406da8a74",
+      "strings": 6192
+    },
+    "pool": {
+      "distinct_text_tokens": 508391,
+      "genre": {
+        "gov": 8468,
+        "lit": 8161,
+        "news": 8296,
+        "phone": 7020,
+        "tv": 7737
+      },
+      "pairs": 39682,
+      "sha256": "cc906e97702f3a474934e9c8474230f7d48b4b38a9d1f71137d07808628180a2",
+      "strings": 45882
+    },
+    "reserve": {
+      "distinct_text_tokens": 65547,
+      "genre": {
+        "gov": 959,
+        "lit": 1207,
+        "news": 1104,
+        "phone": 902,
+        "tv": 1030
+      },
+      "pairs": 5202,
+      "sha256": "185246c44ec2a264d9494b7691e90821ab1a73e1afad94811fd3cf2ee561d8f0",
+      "strings": 5995
+    }
+  },
+  "raw": 50486,
+  "removed": {
+    "ambiguous": 2,
+    "duplicate_pair": 29,
+    "label_or_genre": 52,
+    "length_or_private_pattern": 121
+  },
+  "source": {
+    "credit": "Hu, Richardson, Xu, Li, Kuebler & Moss (2020), OCNLI",
+    "license": "CC BY-NC 2.0",
+    "path": "data/ocnli/train.50k.json",
+    "repo": "CLUEbenchmark/OCNLI",
+    "rev": "b53efdee17257a5c33993cf6fcf8ffff0497ea0e",
+    "role": "segregated noncommercial research only; no mixing with exported checkpoints",
+    "sha256": "cb47a6c00105bfb49bbb791dd537b284d3138f9f1ad5cd1e187afc470ff004e0",
+    "terms": "https://github.com/CLUEbenchmark/OCNLI/blob/b53efdee17257a5c33993cf6fcf8ffff0497ea0e/README.md#license"
+  }
+}
