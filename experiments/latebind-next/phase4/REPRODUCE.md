@@ -45,6 +45,8 @@ for split in dev confirm; do
     python phase4/literal4.py "$split"
     python phase4/cross4.py "$split"
     python phase4/summarize4.py "$split"
+    python phase4/diagnosis4.py "$split"
+    python phase4/localize4.py "$split"
 done
 ```
 
@@ -76,15 +78,46 @@ dispatch4.py 在核心训练后调度开发评分、32 簇小样本诊断、Mult
 
 ```sh
 python phase4/head4.py
+python phase4/gate_tiny4.py
 python phase4/freeze4.py freeze
 python phase4/analyze4.py dev
 python phase4/literal4.py dev
 python phase4/cross4.py dev
 python phase4/summarize4.py dev
+python phase4/diagnosis4.py dev
+python phase4/localize4.py dev
 python phase4/freeze4.py confirm
 python phase4/literal4.py confirm
 python phase4/cross4.py confirm
 python phase4/summarize4.py confirm
+python phase4/diagnosis4.py confirm
+python phase4/localize4.py confirm
 ```
 
 在本次运行中，部分已训练模型的开发评分提前排入空闲 CPU，仍按同样的面板和指纹完成。首次训练归档用 private4.py pack 加模型名，Adam 参数将断点分卷。打包逐题记录用 python phase4/private4.py pack records。完整核验用 python phase4/verify4.py "$PKG"，OUT 中需先安装完成，临时目录留足空间。不要把私有包和导出记录提交 Git。
+
+## 对应归档与核验边界
+
+私人文件库索引列出所有 46 份压缩包。对 44 个外层散列完整的持久化包，可在存放它们的目录用 sha256sum -c 加本目录 SHA256SUMS 的绝对路径核对。另两份按 [异常记录](RECOVERY.md) 核验内部 model.npz。切勿拿 reports/audit.json 中恢复重放得到的 15 个外包散列去验证首次上传版本。
+
+|文件|用途|
+|---|---|
+|LB4-模型名.zip|共 40 包，含词表、压缩权重、曲线、配置与训练探针。恢复未出现过的嵌入行需要原初始化算法和种子|
+|LB4-Adam0.zip、LB4-Adam1.zip、LB4-Adam2.zip|H/11/331 第 64 步整套续训状态，三个分卷缺一不可|
+|LB4-CoreDev.zip|核心 12 个模型的开发评分|
+|LB4-dev1.zip|其余开发评分、三个数据分区、规则记录等|
+|LB4-confirm1.zip|33 个模型的确认评分|
+
+从头运行训练时要在完整归档前另行执行以下命令以装包代表性断点。先前的模型包已由调度器创建。若仅从归档恢复，跳过本命令。
+
+```sh
+python phase4/private4.py pack Adam
+```
+
+对既有包完整复查时，安装目标必须是全新的空目录。尽管目标为空，私有包源目录仍要保留。安装后可运行以下纯校验命令。会覆盖工作副本的本地归档审计，请先保留发布版。
+
+```sh
+python phase4/verify4.py "$PKG"
+```
+
+已在空目录试装 H/11/331 及三个记录包，开发和确认 last 各导出 2048 问，上述示例输出依次为福州、厦门。公开数据只有脚本生成的合成题、汇总、种子、散列和有限真实样例，完整权重和逐题数组需要所有者授权访问。
