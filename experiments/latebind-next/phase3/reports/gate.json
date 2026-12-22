@@ -1,0 +1,116 @@
+{
+  "read-mean-A-11-331": {
+    "both": [
+      0,
+      1024
+    ],
+    "changed": [
+      3,
+      1024
+    ],
+    "dual": [
+      0,
+      1024
+    ],
+    "four": [
+      0,
+      512
+    ],
+    "sha256": "c33b369f016b2baa49911060240ac7a51778d71de4bc8f8b6e86cbd8b871c1da"
+  },
+  "read-mean-A-23-331": {
+    "both": [
+      0,
+      1024
+    ],
+    "changed": [
+      0,
+      1024
+    ],
+    "dual": [
+      0,
+      1024
+    ],
+    "four": [
+      0,
+      512
+    ],
+    "sha256": "43bede094c33e8918f140f8128bc71d2abf51873df1724e5c311cfa902340b4d"
+  },
+  "read-mean-A-47-331": {
+    "both": [
+      0,
+      1024
+    ],
+    "changed": [
+      0,
+      1024
+    ],
+    "dual": [
+      0,
+      1024
+    ],
+    "four": [
+      0,
+      512
+    ],
+    "sha256": "6f3edeacab4dbd6fcdaa5f73c258debd7606e65e8781dc3dfefd0e8929eafdeb"
+  },
+  "read-mean-B-11-331": {
+    "both": [
+      512,
+      1024
+    ],
+    "changed": [
+      894,
+      1024
+    ],
+    "dual": [
+      773,
+      1024
+    ],
+    "four": [
+      256,
+      512
+    ],
+    "sha256": "b350a8f6fbe7507a61dca02f5de4325fb21679d7104b08fb6c4384d304a4dcf8"
+  },
+  "read-mean-B-23-331": {
+    "both": [
+      511,
+      1024
+    ],
+    "changed": [
+      876,
+      1024
+    ],
+    "dual": [
+      738,
+      1024
+    ],
+    "four": [
+      255,
+      512
+    ],
+    "sha256": "fd1ca4c9f3e0c537ea11b0574e786ec1a4e69b7e15c364db9b2bb6cd264c97f1"
+  },
+  "read-mean-B-47-331": {
+    "both": [
+      454,
+      1024
+    ],
+    "changed": [
+      776,
+      1024
+    ],
+    "dual": [
+      733,
+      1024
+    ],
+    "four": [
+      218,
+      512
+    ],
+    "sha256": "ba9463dfdd2534285664f7764cfe879230674d4ec57c488bdce84feb04b8aeb5"
+  }
+}

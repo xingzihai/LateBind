@@ -1,0 +1,9 @@
+{
+  "checkpoint": "7684a01a2534a95217254b97803098acc1c07b0fdb1184fb02567848db0dfaa9",
+  "completed_steps": 128,
+  "identical_file": true,
+  "matching_objective_trace": true,
+  "name": "read-mean-B-11-331",
+  "step": 64,
+  "tensor_fingerprint": "a1272ed7ef9ffffdddd5f44e09aca4849e495d0d7b54d91dc6836bd422f1553a"
+}
