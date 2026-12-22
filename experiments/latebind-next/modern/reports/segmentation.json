@@ -1,0 +1,118 @@
+{
+  "attention-char": {
+    "examples": 8192,
+    "inputs": 381285,
+    "labels": 28345,
+    "mode": "attention",
+    "same_style": {
+      "concrete_em": 0.05263157894736842,
+      "concrete_n": 608,
+      "distinct": 10,
+      "em": 0.22916666666666666,
+      "n": 768
+    },
+    "setting": "char",
+    "train_probe": {
+      "concrete_em": 0.05569620253164557,
+      "concrete_n": 395,
+      "distinct": 10,
+      "em": 0.251953125,
+      "n": 512
+    },
+    "tune": {
+      "concrete_em": 0.05263157894736842,
+      "concrete_n": 2432,
+      "distinct": 15,
+      "em": 0.20833333333333334,
+      "n": 3072
+    },
+    "updates": 128
+  },
+  "attention-original": {
+    "examples": 8192,
+    "inputs": 240896,
+    "labels": 18432,
+    "mode": "attention",
+    "same_style": {
+      "concrete_em": 0.05263157894736842,
+      "concrete_n": 608,
+      "distinct": 20,
+      "em": 0.25,
+      "n": 768
+    },
+    "setting": "original",
+    "train_probe": {
+      "concrete_em": 0.05063291139240506,
+      "concrete_n": 395,
+      "distinct": 18,
+      "em": 0.267578125,
+      "n": 512
+    },
+    "tune": {
+      "concrete_em": 0.05263157894736842,
+      "concrete_n": 2432,
+      "distinct": 14,
+      "em": 0.23111979166666666,
+      "n": 3072
+    },
+    "updates": 128
+  },
+  "read-char": {
+    "examples": 8192,
+    "inputs": 381285,
+    "labels": 28345,
+    "mode": "read",
+    "same_style": {
+      "concrete_em": 0.05263157894736842,
+      "concrete_n": 608,
+      "distinct": 4,
+      "em": 0.25,
+      "n": 768
+    },
+    "setting": "char",
+    "train_probe": {
+      "concrete_em": 0.05569620253164557,
+      "concrete_n": 395,
+      "distinct": 4,
+      "em": 0.271484375,
+      "n": 512
+    },
+    "tune": {
+      "concrete_em": 0.05263157894736842,
+      "concrete_n": 2432,
+      "distinct": 4,
+      "em": 0.18782552083333334,
+      "n": 3072
+    },
+    "updates": 128
+  },
+  "read-original": {
+    "examples": 8192,
+    "inputs": 240896,
+    "labels": 18432,
+    "mode": "read",
+    "same_style": {
+      "concrete_em": 0.05263157894736842,
+      "concrete_n": 608,
+      "distinct": 4,
+      "em": 0.25,
+      "n": 768
+    },
+    "setting": "original",
+    "train_probe": {
+      "concrete_em": 0.05063291139240506,
+      "concrete_n": 395,
+      "distinct": 4,
+      "em": 0.267578125,
+      "n": 512
+    },
+    "tune": {
+      "concrete_em": 0.05263157894736842,
+      "concrete_n": 2432,
+      "distinct": 4,
+      "em": 0.25,
+      "n": 3072
+    },
+    "updates": 128
+  }
+}
