@@ -6,6 +6,7 @@ from mixture import softmax
 from tokenizer import BOS,CTX,TURN,Q,A,END
 from shortcuts import UNKNOWN,CONFLICT
 from decode import load
+from extra_cells import ExtraCell
 
 def prefix(codec,t,q):
     x=codec.encode(t)
@@ -145,7 +146,7 @@ def answer(w,mode,head,c,prompts,limit=17):
     if head=='extract':
         choices=extract(w,mode,ids,lens,lengths)
         return [([UNKNOWN,CONFLICT,''][i] if i<3 else t[i-3:j-2]) for (t,_),(i,j) in zip(prompts,choices)],[]
-    cell=Recurrent(w,mode,len(prompts))
+    cell=(Recurrent if mode in ("read","post") else ExtraCell)(w,mode,len(prompts))
     h=cell.ingest(ids,lens)
     z=h[np.arange(len(h)),lens-1]
     keys,pay=complete(ids,lengths,h,4 if head=='span' else 1)

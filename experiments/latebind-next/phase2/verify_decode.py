@@ -11,7 +11,7 @@ def run():
         ('小王今天在杭州。','昨天呢？','信息不足'),
         ('甲在丙和乙之间。','甲在哪里？','丙和乙之间')]]
     results={}
-    for m in ['read','post']:
+    for m in ['read','post','multi','attention']:
         w=init_model(m,11)
         for head in ('generate','token','span'):
             batch=pack(c,rows,head)
@@ -21,7 +21,7 @@ def run():
             for row in rows:
                 t,q,y=row['text'],row['q'],row['a']
                 ids,ls,ns=prepare_inputs(c,[(t,q)])
-                cell=Recurrent(w,m,1)
+                cell=(Recurrent if m in ('read','post') else ExtraCell)(w,m,1)
                 h=cell.ingest(ids)
                 direct=encode(w,m,ids,np.zeros_like(ids))[0]
                 peak=max(peak,float(np.max(abs(h-direct))))

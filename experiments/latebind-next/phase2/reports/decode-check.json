@@ -1,4 +1,28 @@
 {
+  "attention-generate": {
+    "nll_gap": 2.136909387218111e-07,
+    "state_gap": 0.0
+  },
+  "attention-span": {
+    "nll_gap": 6.978826121439852e-07,
+    "state_gap": 0.0
+  },
+  "attention-token": {
+    "nll_gap": 5.488773524575663e-08,
+    "state_gap": 0.0
+  },
+  "multi-generate": {
+    "nll_gap": 2.663052015350331e-06,
+    "state_gap": 0.0
+  },
+  "multi-span": {
+    "nll_gap": 1.8053306689580495e-06,
+    "state_gap": 0.0
+  },
+  "multi-token": {
+    "nll_gap": 2.8784996572994714e-06,
+    "state_gap": 0.0
+  },
   "post-generate": {
     "nll_gap": 1.803823877821742e-06,
     "state_gap": 0.0
