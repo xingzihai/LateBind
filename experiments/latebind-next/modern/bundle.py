@@ -4,7 +4,7 @@ from common import RUN, digest
 from decode import choose, load
 from net import CFG
 
-def pack(dest):
+def pack(dest,with_spans=False):
     files={'vocab.json':RUN/'vocab.json'}
     info={}
     for mode in CFG['models']:
@@ -13,7 +13,15 @@ def pack(dest):
         assert sum(v.size for v in params.values())==6951168
         files[mode+'.npz']=path
         info[mode]=meta
-    manifest=dict(checkpoints=info,vocab_size=CFG['vocab'],parameters_each=6951168,
+    extra={}
+    if with_spans:
+        for mode in ('read','attention'):
+            path=RUN/f'pointer-{mode}.npz'
+            assert sum(v.size for v in load(path).values())==7082240
+            files[path.name]=path
+            extra[mode]=dict(file=path.name,parameters=7082240,examples=8192,
+                task='synthetic extractive QA only, character segmentation',updates=128)
+    manifest=dict(checkpoints=info,span_probes=extra,vocab_size=CFG['vocab'],parameters_each=6951168,
         precision='FP32',optimizer_included=False,seed=11,inputs_each=CFG['pilot_tokens'],
         sha256={k:digest(p) for k,p in files.items()},
         repository='https://github.com/xingzihai/LateBind/tree/research/latebind-next/experiments/latebind-next/modern',
@@ -29,4 +37,6 @@ def pack(dest):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('archive')
-    pack(p.parse_args().archive)
+    p.add_argument('--with-spans',action='store_true')
+    args=p.parse_args()
+    pack(args.archive,args.with_spans)

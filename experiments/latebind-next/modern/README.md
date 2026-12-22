@@ -146,3 +146,9 @@ python modern/pointer.py attention
 输入由两个特殊位置、逐字正文、问题标记、问题、答案标记组成。以最后一位的隐向量投影为起点和终点查询，分别与地址向量做缩放点积。两处特殊位置表示“信息不足”和“证据冲突”，普通地址用读到下一字或问题分隔符时的状态。训练时监督第一个匹配片段的首尾位置，两个交叉熵等权。预测时不读取参考答案，在特殊答案或 1–10 字连续片段中选两项得分之和最高者。oracle_hits 为给定正确地址时能还原的答案数。实现只支持正文每字一个词元的短场景，不能直接当生成式问答接口。
 
 数值核对在双精度小模型上对每个参数张量抽取最大绝对梯度坐标，和中心差分比较。结果按 read 和 attention 单独保存在 runs/modern/pointer-模型名.json。该对照同时改变参数量、训练目标、生成空间和输入长度，不能把所有差异归因于某一个因素。
+
+要额外保存两组抽取模型，请在完成两次 pointer.py 后用 `python modern/bundle.py runs/all.zip --with-spans` 生成推理包。解压到 runs/inference 后执行下列命令。每次只问一个问题。生成模型使用 decode.py，抽取模型使用 extract.py，二者权重不可混用。
+
+```sh
+LATEBIND_RUN=runs/inference python modern/extract.py read '上海在浙江和江苏之间。' '上海在哪里？'
+```
