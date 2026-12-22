@@ -25,5 +25,6 @@ def proceed():
         assert (OUT/n/'done.json').exists()
         archive(n)
     train_summary(underfit(CORE),'read-tiny')
-    batch('dev',CORE,8)
+    from dispatch4 import continuation
+    continuation(sys.argv[1:])
 if __name__=='__main__':proceed()

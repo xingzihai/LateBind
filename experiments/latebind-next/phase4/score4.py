@@ -67,7 +67,11 @@ def run_model(n,split):
             pred=[]
             for i in range(0,len(rows),48):
                 sub=rows[i:i+48]
-                z=infer(w,n,c,sub)
+                if n.startswith('read-') and not n.endswith(('gate','query')):
+                    from fork4 import shared
+                    z=shared(w,c,[r[:2] for r in sub],size(p))
+                    if i==0: assert np.array_equal(z,infer(w,n,c,sub))
+                else: z=infer(w,n,c,sub)
                 pred.extend(decode(r,v) for r,v in zip(sub,z,strict=True))
             compact_save(path,np.asarray(pred,dtype='f'))
         idx[p]=dict(sha=digest(path),seconds=round(time.monotonic()-start,5),peak=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,alias=src if src!=p else '')

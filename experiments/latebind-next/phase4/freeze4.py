@@ -24,7 +24,7 @@ def freeze():
         if n.endswith('907'):
             orig=json.loads((OUT/(n[:-3]+'331')/'done.json').read_text())
             for k in ['initial','input']:assert r['meta'][k]==orig['meta'][k]
-    paths=[DIR/f for f in ('data4.py','panels4.py','score4.py','rules4.py','train4.py','analyze4.py','freeze4.py','probe4.py','PROTOCOL.md','PLAN-DETAIL.md','reports/route.json','reports/branch.json','reports/data.json')]
+    paths=[DIR/f for f in ('data4.py','panels4.py','score4.py','fork4.py','rules4.py','train4.py','analyze4.py','freeze4.py','probe4.py','PROTOCOL.md','PLAN-DETAIL.md','reports/route.json','reports/branch.json','reports/data.json')]
     if branch['models']:paths.append(DIR/'head4.py')
     paths.extend(ROOT/k for k in json.loads((REP/'inputs.json').read_text()) if not k.endswith(('.csv','.md')))
     write(lock,dict(models=models,dev=seen,files={os.path.relpath(p,DIR):digest(p) for p in paths},confirm=digest(OUT/'confirm.jsonl'),

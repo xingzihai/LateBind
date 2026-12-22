@@ -23,7 +23,7 @@ def continuation(external):
     assert set(external)<=set(CORE)
     for n in CORE:
         if not (OUT/('LB4-'+n+'.zip')).exists():archive(n)
-    train_summary(CORE,'core')
+    if not (REP/'core-fit.csv').exists():train_summary(CORE,'core')
     with ThreadPoolExecutor(max_workers=8) as pool:
         primary=[pool.submit(wait_existing,n) for n in external]
         primary.extend(pool.submit(evaluate_one,n) for n in CORE if n not in external and not complete(n))
