@@ -1,0 +1,42 @@
+[
+  {
+    "repo": "ymcui/cmrc2018",
+    "rev": "c0eb1b6ba219847457e6af3180da722bbeb656af",
+    "file": "cmrc2018_train.json",
+    "path": "squad-style-data/cmrc2018_train.json",
+    "sha256": "5497aa2f81908e31d6b0e27d99b1f90ab63a8f58fa92fffe5d17cf62eba0c212",
+    "license": "CC BY-SA 4.0",
+    "source": "https://ymcui.com/cmrc2018/",
+    "role": "article train and tuning pool"
+  },
+  {
+    "repo": "ymcui/cmrc2018",
+    "rev": "c0eb1b6ba219847457e6af3180da722bbeb656af",
+    "file": "cmrc2018_dev.json",
+    "path": "squad-style-data/cmrc2018_dev.json",
+    "sha256": "e9ff74231f05c230c6fa88b84441ee334d97234cbb610991cd94b82db00c7f1f",
+    "license": "CC BY-SA 4.0",
+    "source": "https://ymcui.com/cmrc2018/",
+    "role": "reserved public dev, not a hidden test"
+  },
+  {
+    "repo": "UniversalDependencies/UD_Chinese-GSDSimp",
+    "rev": "b79a1c2f7ba7f9b264808d91c6886a67b7f847a3",
+    "file": "zh_gsdsimp-ud-train.conllu",
+    "path": "zh_gsdsimp-ud-train.conllu",
+    "sha256": "afa9d230acde5173c779d9a1b270a1da0c2174df47fbc74151c4c9958d113d02",
+    "license": "CC BY-SA 4.0",
+    "source": "LICENSE.txt",
+    "role": "auxiliary training sentences"
+  },
+  {
+    "repo": "thu-coai/CrossWOZ",
+    "rev": "df82c9fdff91b9b130f2d6b89110d3870ba6260e",
+    "file": "crosswoz-val.zip",
+    "path": "data/crosswoz/val.json.zip",
+    "sha256": "b2b717990f6f0a1c98daaf5dc465e61d42f7de69c0d31e88e674275b1f34c94c",
+    "license": "repository Apache-2.0",
+    "source": "LICENSE",
+    "role": "out-of-domain diagnostics only"
+  }
+]
