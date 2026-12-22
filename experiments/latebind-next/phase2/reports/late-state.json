@@ -1,0 +1,13 @@
+{
+  "effective_external_bytes": 1088,
+  "initial_version": 1,
+  "max_adjoint_gap": 4.440892098500626e-15,
+  "max_forward_gap": 8.881784197001252e-16,
+  "midpoint_violation": 0.06122966560092724,
+  "slots": 8,
+  "sparse_write": 2,
+  "sqlite_file_bytes": 12288,
+  "state_bytes": 1088,
+  "steps": 127,
+  "values": 16
+}
