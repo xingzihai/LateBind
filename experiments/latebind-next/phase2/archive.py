@@ -19,10 +19,14 @@ def bundle(kind,dest):
             assert rec['sha256']==digest(path)
             files[name+'.npz']=path
             meta[name]=dict(mode=spec[0],seed=spec[1],offset=spec[2],order=spec[3],parameters=7082240)
-    elif kind in ('mix','resume'):
-        for m,h in [('read',k) for k in ['generate','token','span','extract']]+[(m,'span') for m in ['post','multi','attention']]:
+    elif kind in ('mix','resume','replica'):
+        modes=[('read',k) for k in ['generate','token','span','extract']]
+        cases=[(m,h,11) for m,h in modes+[(m,'span') for m in ['post','multi','attention']]]
+        if kind=='replica':
+            cases=[(m,h,s) for m,h in modes for s in (23,47)]
+        for m,h,s in cases:
             if kind=='resume' and m!='read': continue
-            stem=f'mix-{m}-{h}-11'
+            stem=f'mix-{m}-{h}-{s}'
             path=OUT/(stem+'.json')
             cfg=json.loads(path.read_text())
             w=path.with_suffix('.npz')
@@ -32,7 +36,7 @@ def bundle(kind,dest):
                 files[f.name]=f
             else:
                 files[w.name]=w
-                if m=='read' and h in ('token','span'):
+                if kind=='mix' and m=='read' and h in ('token','span'):
                     router=OUT/(stem+'-router.npz')
                     files[router.name]=router
             meta[stem]=cfg['meta']

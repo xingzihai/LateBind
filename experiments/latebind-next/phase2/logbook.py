@@ -24,7 +24,7 @@ def combine_filter():
 
 def combine_mix():
     rows={}
-    for path in sorted(OUT.glob('mix-*-11.json')):
+    for path in sorted(OUT.glob('mix-*-*[0-9].json')):
         z=json.loads(path.read_text())
         if 'meta' not in z: continue
         name=path.stem
@@ -38,7 +38,7 @@ def combine_mix():
             keys=['step','loss','gradient','positions','labels','examples','seconds','lr','peak_kib']
             w.writerow(keys)
             for h in hist: w.writerow([round(h[k],8) for k in keys])
-    assert len(rows)==7 and len({z['meta']['order'] for z in rows.values()})==1
+    assert len(rows)==15 and len({z['meta']['order'] for z in rows.values()})==1
     write(REPORT/'mix-training.json',rows)
 
 if __name__=='__main__':
