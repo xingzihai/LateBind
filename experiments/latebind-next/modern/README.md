@@ -163,3 +163,16 @@ python modern/step_bench.py
 ```
 
 [完整测时](reports/step-bench.json) 用同一组固定随机词元预填至目标长度减一。每个形状预热 5 次，打乱模型顺序，交错重复 50 次。只计追加一个输入词元、更新状态并计算下一词元的全部 logits。不计预填、复制起始快照、采样与分词。历史字节按实际状态数组统计，不含权重、中间张量与进程开销。attention 每步拼接 K/V。attention_reserved 复用预分配空间，测前验证两种实现的 logits，比较时采用后者。运行期间 CPU 与其他任务共享，代码为 NumPy 单线程参考实现，无法据此推断优化内核或其他硬件的速度。
+
+### 配对复核
+
+完成两种抽取模型的三个初始化后，按下列命令从六份权重重新预测，逐项核对与训练结束时保存的得分一致。以 512 对场景为抽样单元，每对共六问。每次将同一批抽到的场景用于两种模型及三个种子。5,000 次重采样的区间只反映固定种子下的题目波动，不包含重新训练的不确定性。
+
+```sh
+for mode in read attention; do
+  for suffix in '' -23 -47; do
+    python modern/paired.py "pointer-$mode$suffix"
+  done
+done
+python modern/paired.py
+```
