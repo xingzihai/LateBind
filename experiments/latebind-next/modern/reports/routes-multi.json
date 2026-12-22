@@ -1,0 +1,58 @@
+{
+  "lr": 0.0008,
+  "mode": "multi",
+  "scores": {
+    "1": {
+      "assignment": 0.53125,
+      "both": 0.0,
+      "em": 0.0,
+      "pairs": 64,
+      "ties": 0.0
+    },
+    "12": {
+      "assignment": 0.5078125,
+      "both": 0.0,
+      "em": 0.0,
+      "pairs": 64,
+      "ties": 0.015625
+    },
+    "2": {
+      "assignment": 0.5,
+      "both": 0.0,
+      "em": 0.0,
+      "pairs": 64,
+      "ties": 0.0
+    },
+    "4": {
+      "assignment": 0.4453125,
+      "both": 0.0,
+      "em": 0.0,
+      "pairs": 64,
+      "ties": 0.015625
+    },
+    "6": {
+      "assignment": 0.5078125,
+      "both": 0.0,
+      "em": 0.0,
+      "pairs": 64,
+      "ties": 0.015625
+    },
+    "8": {
+      "assignment": 0.578125,
+      "both": 0.0,
+      "em": 0.0,
+      "pairs": 64,
+      "ties": 0.0
+    },
+    "all": {
+      "assignment": 0.51171875,
+      "both": 0.0,
+      "em": 0.0,
+      "pairs": 384,
+      "ties": 0.0078125
+    }
+  },
+  "selection_loss": 6.733823319123301,
+  "step": 128,
+  "weights_sha256": "bbc6e08c4a69d3e329e71f44623cc1d024073739b19c867029342264ed28b0d2"
+}

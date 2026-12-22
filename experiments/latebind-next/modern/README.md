@@ -152,3 +152,5 @@ python modern/pointer.py attention
 ```sh
 LATEBIND_RUN=runs/inference python modern/extract.py read '上海在浙江和江苏之间。' '上海在哪里？'
 ```
+
+第一次抽取对照使用种子 11。看到这次的调参得分后，又增加 23 和 47 两次初始化复核，训练问题、顺序和评测样本保持固定。使用 `python modern/pointer.py read --seed 23` 等命令复现。额外运行的文件名带种子后缀。推理包中的抽取对照统一用种子 11，没有按分数择优。种子扩展仅用于抽取分支，不等同于原始计划中自然文本训练的三种子确认。

@@ -8,10 +8,10 @@ from segmentation import prepare
 from tokenizer import BOS, CTX, Q, A
 from scenes import UNKNOWN, CONFLICT, cases
 
-def model(mode,cfg=CFG,dtype=np.float32):
-    w=init(mode,11,cfg,dtype)
+def model(mode,cfg=CFG,dtype=np.float32,seed=11):
+    w=init(mode,seed,cfg,dtype)
     d=cfg['width']
-    w['span']=(np.random.default_rng(122).standard_normal((d,2*d))*.02).astype(dtype)
+    w['span']=(np.random.default_rng(111+seed).standard_normal((d,2*d))*.02).astype(dtype)
     return w
 
 def inputs(c,rows):
@@ -132,7 +132,8 @@ def evaluate(mode,w,c,rows):
     return pred,dict(n=len(ok),em=sum(ok)/len(ok),concrete_n=len(names),
                      concrete_em=sum(names)/len(names),oracle_hits=oracle,distinct=len(set(pred)))
 
-def run(mode):
+def run(mode,seed=11):
+    stem=f"pointer-{mode}"+(f"-{seed}" if seed!=11 else "")
     error=check(mode)
     c=prepare('char')
     rng=random.Random(227)
@@ -144,7 +145,7 @@ def run(mode):
         part=sorted(rows[j:j+512],key=lambda r:len(r[0])+len(r[1]))
         batches.extend(part[i:i+64] for i in range(0,len(part),64))
     rng.shuffle(batches)
-    w=model(mode)
+    w=model(mode,seed=seed)
     m,v=[{k:np.zeros_like(p) for k,p in w.items()} for _ in range(2)]
     loss=0.
     for step,b in enumerate(batches,1):
@@ -157,7 +158,7 @@ def run(mode):
         if step%16==0:
             print(mode,step,loss/16,flush=True)
             loss=0.
-    save(RUN/f'pointer-{mode}.npz',w)
+    save(RUN/(stem+'.npz'),w)
     fresh=[(r['text'],q,a) for r in cases('train',128,331) for q,a in r['qa']]
     items=list(examples('scenes-tune'))
     held=[(r['text'],r['q'],r['refs'][0]) for r in items]
@@ -165,11 +166,12 @@ def run(mode):
         train_probe=evaluate(mode,w,c,rows[:512])[1],same_style=evaluate(mode,w,c,fresh)[1])
     pred,report['tune']=evaluate(mode,w,c,held)
     report['metrics']=score(items,{r['id']:a for r,a in zip(items,pred)},boot=5000)
-    write(RUN/f'pointer-{mode}.json',report)
+    write(RUN/(stem+'.json'),report)
     print(mode,report['tune'])
 
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('mode',choices=['read','attention'])
+    p.add_argument("--seed",type=int,choices=[11,23,47],default=11)
     args=p.parse_args()
-    run(args.mode)
+    run(args.mode,args.seed)

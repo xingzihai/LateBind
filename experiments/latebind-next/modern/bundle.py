@@ -1,5 +1,6 @@
 """Bundle four selected FP32 inference snapshots and the vocabulary. No raw data."""
 import argparse, hashlib, json, zipfile
+from pathlib import Path
 from common import RUN, digest
 from decode import choose, load
 from net import CFG
@@ -32,7 +33,7 @@ def pack(dest,with_spans=False):
     with zipfile.ZipFile(dest) as z:
         assert z.testzip() is None
         assert all(hashlib.sha256(z.read(k)).hexdigest()==v for k,v in manifest['sha256'].items())
-    print('verified',dest,digest(dest))
+    print('verified',dest,digest(Path(dest)))
 
 if __name__=='__main__':
     p=argparse.ArgumentParser()
