@@ -4,7 +4,7 @@ from common import digest
 from collections import defaultdict
 import random
 
-def run(ablate=False):
+def run(ablate=False,challenge=False):
     w=load(OUT/'mix-read-span-11.npz')
     theta=load(OUT/'mix-read-span-11-router.npz')['theta']
     c=prepare('char')
@@ -16,7 +16,12 @@ def run(ablate=False):
     rows=[]
     rng=random.Random(2961)
     for v in groups.values():
-        for j in rng.sample(range(len(v)//2),2): rows+=v[j*2:j*2+2]
+        exclude=rng.sample(range(len(v)//2),2)
+        if challenge:
+            other=random.Random(61540+len(rows))
+            selected=other.sample([i for i in range(len(v)//2) if i not in exclude],2)
+        else: selected=exclude
+        for j in selected: rows+=v[j*2:j*2+2]
     assert len(rows)==192
     template='远处传来一阵风声。天空飘过几朵白云。路边的小花开了。阳光照在草地上。'
     assert len(c.encode(template))==len(template)
@@ -25,6 +30,15 @@ def run(ablate=False):
         pad=template*size
         conditions['prefix-'+str(len(pad))]=(pad,'')
         conditions['suffix-'+str(len(pad))]=('',pad)
+    if challenge:
+        import json
+        assert ablate
+        assert set(json.loads((REPORT/'distance.json').read_text())['groups']).isdisjoint(r['group'] for r in rows)
+        cities='北京 上海 广州 深圳 苏州 南京 杭州 宁波 青岛 西安 成都 长沙 厦门 天津 大连 昆明 重庆 南昌 济南 沈阳 武汉 郑州 福州 无锡'.split()
+        # 12 distinct messages, 17 characters each.
+        pad=''.join(f'另有游客从{x}出发，随后到达{y}。' for x,y in zip(cities[::2],cities[1::2]))
+        assert len(pad)==len(c.encode(pad))==204, len(pad)
+        conditions={'clean':('',''),'suffix-neutral':('',template*6),'prefix-places':(pad,''),'suffix-places':('',pad)}
     specs=[('fifo',None,'float32'),('fifo',8,'float32'),('learned',8,'float32'),('learned',32,'int8'),('fifo',64,'float32')]
     if ablate:
         specs=[('learned',8,'float32',rate) for rate in (.985,.997,1.)]
@@ -62,8 +76,8 @@ def run(ablate=False):
             results[condition][str(spec[-1]) if ablate else title(*spec)]=dict(n=len(rows),hits=int(ok.sum()),correct_in_both=int(both.sum()),
                 retained=float(both.sum()/original[spec].sum()),literal=d['by_type']['literal'],pair_accuracy=d['pair_accuracy'])
         print(condition,[v['hits'] for v in results[condition].values()],flush=True)
-    write(REPORT/('decay.json' if ablate else 'distance.json'),dict(groups=[r['group'] for r in rows[::2]],seed=2961,
+    write(REPORT/('places.json' if challenge else 'decay.json' if ablate else 'distance.json'),dict(groups=[r['group'] for r in rows[::2]],seed=2961,alternate=challenge,
         model=digest(OUT/'mix-read-span-11.npz'),scores=results))
 if __name__=='__main__':
     import sys
-    run('--decay' in sys.argv)
+    run('--decay' in sys.argv or '--places' in sys.argv,'--places' in sys.argv)

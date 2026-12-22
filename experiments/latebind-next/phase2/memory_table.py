@@ -34,5 +34,15 @@ def run():
     for k in ['clean','prefix-68','suffix-68','prefix-204','suffix-204']:
         doc.append(line([k,*[f"{v['hits']} ({100*v['retained']:.1f}%)" for spec in ['fifo-all-float32','fifo-8-float32',
                        'learned-8-float32','learned-32-int8','fifo-64-float32'] for v in [data[k][spec]]]]))
+    doc+=['','## 衰减系数消融','',
+           '每格为答对数，分母 192。第一批沿用上表开发题。第二批与第一批故事组无交集，仍取自开发集。12 条独立游客行程包含 24 个城市，与中性段同长，均为 204 字。所有试验都固定 read 片段、种子 11、8 个 FP32 学习槽，仅改逐字优先级保留系数。未将最佳参数回填到确认集。','',
+           '|批次|干预|0.985|0.997|1.000|','|---|---|---:|---:|---:|']
+    for key in ('decay','places'):
+        r=read(key)['scores']
+        for name,v in r.items():
+            if key=='decay':
+                assert v['0.985']==data[name]['learned-8-float32']
+            doc.append(line([key,name,*[v[k]['hits'] for k in ['0.985','0.997','1.0']]]))
+    doc+=['','置前时，较短的保留窗口可以排挤先到的错误行程。置后时需要保护早到的有效信息。固定半衰期存在冲突。这个对照没有直接训练自适应保留，也不能区分城市名称、句式和词汇多样性各自的影响。']
     (REPORT.parent/'MEMORY.md').write_text('\n'.join(doc)+'\n')
 if __name__=='__main__': run()
