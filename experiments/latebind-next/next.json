@@ -1,0 +1,32 @@
+{
+  "status": "proposal",
+  "vocab": 8192,
+  "width": 256,
+  "layers": 8,
+  "ff": 448,
+  "heads": 4,
+  "context": 512,
+  "models": {
+    "post": [
+      1
+    ],
+    "read": [
+      1
+    ],
+    "multi": [
+      1,
+      2,
+      8,
+      32
+    ],
+    "attention": []
+  },
+  "pilot_tokens": 2097152,
+  "confirm_tokens": 134217728,
+  "batch_tokens": 16384,
+  "seeds": [
+    11,
+    23,
+    47
+  ]
+}
