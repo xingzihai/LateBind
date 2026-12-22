@@ -1,8 +1,8 @@
 # LateBind-Next
 
-[下一轮研究计划](PLAN.md) · [八小时实验报告](docs/report.md) · [逐组测试与原样续写](results/summary.md) · [状态方程与梯度](docs/derivation.md)
+[现代中文试验](modern/README.md) · [研究计划](PLAN.md) · [八小时实验报告](docs/report.md) · [逐组测试与原样续写](results/summary.md) · [状态方程与梯度](docs/derivation.md)
 
-此目录隔离研究代码，不改变 V3、V4、网页和默认训练入口。新一轮拟比较四种 **6,951,168 参数**的现代中文模型。当前只提交了[配置](next.json)、预算检查器和[开发用例](tests/modern.json)，尚未开始该规模的训练。
+此目录隔离研究代码，不改变 V3、V4、网页和默认训练入口。本轮比较四种 **6,951,168 参数**的现代中文模型。已实现[数据与分词流程、四组模型和评测工具](modern/README.md)。每组固定种子 11，试跑两档学习率，进度与数值记录在[试跑汇总](modern/reports/pilot.json)。[原始配置](next.json)与[开发用例](tests/modern.json)保持不变。
 
 ## 上一轮发现
 
