@@ -36,7 +36,7 @@ def audit(d,dest):
                             row=dict(seed=s,at=at,id=r['id'],split=r['split'],kind=kind,pos=k,ref=a,foil=alt,
                                      margin=float(y[a]-y[alt]),top=int(y.argmax()),ok=int(raw['ok']),
                                      free=free,free_at_foil=int(free==k and z[k]==alt))
-                            if w is None:w=csv.DictWriter(f,fieldnames=list(row));w.writeheader()
+                            if w is None:w=csv.DictWriter(f,fieldnames=list(row),lineterminator="\n");w.writeheader()
                             w.writerow(row)
                 print(s,at,flush=True)
 if __name__=='__main__':
