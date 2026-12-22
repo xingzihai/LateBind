@@ -1,0 +1,44 @@
+{
+  "weights": {
+    "O-3711-TO": "670ef8a40c88a983ff8c52ad6727c5ef5d023433276c5c4551f2d2caf08cd848",
+    "O-3711-LO": "3feddf5f740dd02f5d7f7bda54b6a4124a810716744653a59deb24eb6af1ad15",
+    "O-3712-TO": "7b3886ea8c88e604a5b9ad723ac859aec036bf036527655b7171662bdd7e6e3b",
+    "O-3712-LO": "e96277f2f3c68660ad07e7fe5769df6062e63afaef844970dc3b5454c630891c",
+    "O-3713-TO": "63c3b522660ee2418304644bf6c086c5cdde0e8ab7022c4d6527543f43431f72",
+    "O-3713-LO": "986674ed109f8135931ec3c2cd8a5c77f54b5919fd5016a2112742b12af88b94",
+    "mix-3711-TD": "82c617b147c97d998199cecf0e604116548ab5cf815debf3c612d6d6ab4d0ee7",
+    "mix-3711-TV": "d3494bc99975ee3dc7e804e5bd2c7c25d74bf6c8b41440b33bdd9e981396ad6b",
+    "mix-3711-TN": "b2bf1cb4deb68c9ecc63bb3cf9dfbc318f4b0c456217b419604268cb54aedcf3",
+    "mix-3711-LD": "a5cecbaccdb2f95b5841275b154007af13ce961034d045825ea471ad5111829e",
+    "mix-3711-LV": "39b142f0134addddd3b76e49bbf29f9442bb584f9249d8012df418d455c3b9f9",
+    "mix-3711-LN": "8e2381dd3a2a11accc9105a62cc4f86af914af72ef66ae1351834b3c61f35fc6",
+    "mix-3712-TD": "82e6b84d79e0b43150c6e34511668061adcac6793e149374196b86ff36cb69d2",
+    "mix-3712-TV": "114556708ad989b66fb18c895ffc4c7cc3645efcc15c442c174b5d9d44279294",
+    "mix-3712-TN": "544514210850f28ccedf58127576193e050148bf73fdaa88c6fc234326ac28ab",
+    "mix-3712-LD": "7ec0803ae095bf2bca5b04eac9533b4fe5b158ac0ae50f9d744658847bbcd57e",
+    "mix-3712-LV": "0ea9b9c210b81e9ef771f4e52a992c90739886e93170b7db48020374245c7e62",
+    "mix-3712-LN": "6371e77e0da0fc6e6a1e424c3632c05d5d324be93c932dcff27f9480f41ce964",
+    "mix-3713-TD": "020ce54b553980fc56e5a8f70ae4d97b4fbc332b2a0203af26af89fc755f14d4",
+    "mix-3713-TV": "b1f58f27a29065de082e67ad84cdc175c2a6b1abf859e2fa35093fa5e939e7da",
+    "mix-3713-TN": "b6db64f29e48c86fb2fff7ba760fe320a5ba445f09ed0b8a46124e4bde0e953c",
+    "mix-3713-LD": "373718f5e1ab8afdc4025b41cc9ef1b32ce6e159981d60025f59d2e7ee20af69",
+    "mix-3713-LV": "8710c37ca2aa735d56f291b295acc919ce9b0dddf919c46fb78659c215751ca3",
+    "mix-3713-LN": "ea42baab472f1b2bfb4c4fd6b4ff92e79ae5f87b1df7f2ca5be3c519118cd91a"
+  },
+  "confirm": "26869212ebb7785ec7ba272a03963b52f360ce3b39520836c7807af809ce119a",
+  "command": ".venv/bin/python -Bu research/V3.7/formal.py confirm",
+  "analysis": "python3 -ISB judge.py score RAW SETS scores && python3 -B analyze37.py full",
+  "protocol": "633e1077f02e26780c3c64990dac94e46aa2899fbff8bd8583a8ac410d73970d",
+  "metrics": {
+    "primary": "confirm_both LV-LD and TV-TD 97.5%",
+    "secondary": "D-O, V-N, interaction, regression 95%"
+  },
+  "scripts": {
+    "formal.py": "212e3d75ba0dfc2fad59c96bc0b2689d88e4ed5c434166f809a0dc92212eb3f5",
+    "predict.py": "bdcc7cabd713bab654da2ca4f11c2a884819906821c90337a1673c8490ee548c",
+    "models37.py": "6462360079644650668e21984ee72b28e7938eefe38cf9c9a0bdf64b9c0a1dcd",
+    "common.py": "4e7a4053758af56a5ac2c753a6543940f7d9398849bee7bc6fe3c89747e10531",
+    "judge.py": "7a597f10853f98e43c9892a0641e5ce57be61b2d340613a4984bd0de72902a51",
+    "analyze37.py": "50ca36ed8f4dc6829a6878439b27d0ed47a2276c6621c5bb44fe1fa3f98ee166"
+  }
+}
