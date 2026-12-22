@@ -34,13 +34,15 @@ def inventory(folder,shipped):
             assert seen['cache/'+k]==r['sha'] and seen['run/'+k]==r['rawsmall']
     checks=''.join(sums)
     print(dict(packages=len(sums),members=len(members),unique=len(seen),bytes=sum(x['bytes'] for x in stats)))
+    folderout=folder.resolve()/'verify'
     if shipped:
-        (DIR/'SHA256SUMS').write_text(checks)
-        table('archives.csv',stats)
-        for i in range(0,len(members),650):table('members-%d.csv'%(1+i//650),members[i:i+650])
+        folderout.mkdir(exist_ok=True)
+        (folderout/'SHA256SUMS').write_text(checks)
+        table(folderout/'archives.csv',stats)
+        for i in range(0,len(members),650):table(folderout/('members-%d.csv'%(1+i//650)),members[i:i+650])
     else:
-        assert (DIR/'SHA256SUMS').read_text()==checks
-        listed=[row for p in sorted(REP.glob('members-*.csv')) for row in csv.DictReader(p.open())]
+        assert (folderout/'SHA256SUMS').read_text()==checks
+        listed=[row for p in sorted(folderout.glob('members-*.csv')) for row in csv.DictReader(p.open())]
         assert members==listed
 if __name__=='__main__':
     ap=ArgumentParser()
