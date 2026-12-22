@@ -1,0 +1,79 @@
+{
+  "archives": {
+    "LateBind-Next-II-Address.zip": {
+      "bytes": 316039255,
+      "sha256": "6262d3566df4e3cc638407d7b68c76ca0eb716d8985f824707c655a56a98ba20",
+      "verified_members": 13,
+      "versioned": true
+    },
+    "LateBind-Next-II-Data.zip": {
+      "bytes": 1014893,
+      "sha256": "c47a6ac3bf2c2ee7a6d186c2b9340ff817fe9dec8788a6cecb14a4036881239b",
+      "verified_members": 4,
+      "versioned": true
+    },
+    "LateBind-Next-II-Mix.zip": {
+      "bytes": 184284130,
+      "sha256": "cb57da06fedec29be8833bb075a0382308f3c94eeb966723a881a1f9298b1b91",
+      "verified_members": 10,
+      "versioned": true
+    },
+    "LateBind-Next-II-Offsets.zip": {
+      "bytes": 316039095,
+      "sha256": "fcb5aad7890e08d8e61afab703b20cd0ced265013bfa28d27d28596cb9eaafe2",
+      "verified_members": 13,
+      "versioned": true
+    },
+    "LateBind-Next-II-Order.zip": {
+      "bytes": 237033787,
+      "sha256": "77e0323f1733fe6f8f2b9751f927778eb76a0c8cdb7e6f0c74d7ceb2ed5e27cb",
+      "verified_members": 10,
+      "versioned": true
+    },
+    "LateBind-Next-II-Replica.zip": {
+      "bytes": 210604877,
+      "sha256": "b52f23ec9d387930e6f34bd92e287f8150c493cd0d12aee8a23a39da4de009b0",
+      "verified_members": 9,
+      "versioned": true
+    },
+    "LateBind-Next-II-Resume.zip": {
+      "bytes": 308969308,
+      "sha256": "12ffb8cc35c6b0efd22bf3cac876d3d65695c3baeac797716fc4f21ac605527a",
+      "verified_members": 5,
+      "versioned": true
+    }
+  },
+  "regression": {
+    "expected_cli_output": "广州",
+    "model": "multi-11",
+    "n": 1024,
+    "old_aggregates_exact": true,
+    "ordered_answers_sha256": "b736e11d59cf0b0bf1f0c7df7b68a84c2c8c150b3c1c80ddadd8dc078f998b61",
+    "scores": {
+      "F": {
+        "all_four": 0.0,
+        "changed_query_changed_output": 0.01953125,
+        "em": 0.501953125,
+        "questions": 512,
+        "same_story_both": 0.01171875,
+        "swapped_both": 0.28515625
+      },
+      "N": {
+        "all_four": 0.0,
+        "changed_query_changed_output": 0.00390625,
+        "em": 0.501953125,
+        "questions": 512,
+        "same_story_both": 0.00390625,
+        "swapped_both": 0.34375
+      },
+      "all": {
+        "all_four": 0.0,
+        "changed_query_changed_output": 0.01171875,
+        "em": 0.501953125,
+        "questions": 1024,
+        "same_story_both": 0.0078125,
+        "swapped_both": 0.314453125
+      }
+    }
+  }
+}
