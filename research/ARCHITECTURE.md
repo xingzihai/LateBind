@@ -1,3 +1,9 @@
+# V3.6 · 保持 7,137,920 参数
+
+[公式和代码路径](V3.6/REPORT.md) · [配置](V3.6/architecture_configs.json)。pre9 和 pre17 先读旧状态再写新状态，缓存不变。S 保留辅助监督但只读九槽。Taux 用共享词向量在第二层增加训练期辅助监督。标准 Transformer 保留。
+
+---
+
 # LateBind-Coder 架构说明 · V3.4
 
 ## V3.5 增量 · 2026-12-22

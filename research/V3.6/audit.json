@@ -1,0 +1,2084 @@
+{
+  "total": {
+    "late": {
+      "bridge": {
+        "n": 1920,
+        "correct": 1266,
+        "eos": 1920,
+        "valid": 1915,
+        "zip_text": 0,
+        "zip_ast": 0,
+        "nums_slice": 0
+      },
+      "swap": {
+        "n": 3840,
+        "correct": 47,
+        "eos": 3839,
+        "valid": 3687,
+        "zip_text": 0,
+        "zip_ast": 0,
+        "nums_slice": 0
+      },
+      "scope": {
+        "n": 960,
+        "correct": 4,
+        "eos": 950,
+        "valid": 695,
+        "zip_text": 382,
+        "zip_ast": 260,
+        "nums_slice": 219,
+        "pairs": 480,
+        "both": 0,
+        "unchanged": 74
+      }
+    },
+    "transformer": {
+      "bridge": {
+        "n": 1920,
+        "correct": 1125,
+        "eos": 1920,
+        "valid": 1915,
+        "zip_text": 0,
+        "zip_ast": 0,
+        "nums_slice": 0
+      },
+      "swap": {
+        "n": 3840,
+        "correct": 50,
+        "eos": 3836,
+        "valid": 3467,
+        "zip_text": 0,
+        "zip_ast": 0,
+        "nums_slice": 0
+      },
+      "scope": {
+        "n": 960,
+        "correct": 20,
+        "eos": 955,
+        "valid": 816,
+        "zip_text": 323,
+        "zip_ast": 275,
+        "nums_slice": 222,
+        "pairs": 480,
+        "both": 0,
+        "unchanged": 97
+      }
+    },
+    "base": {
+      "bridge": {
+        "n": 1920,
+        "correct": 1062,
+        "eos": 1920,
+        "valid": 1918,
+        "zip_text": 0,
+        "zip_ast": 0,
+        "nums_slice": 0
+      },
+      "swap": {
+        "n": 3840,
+        "correct": 9,
+        "eos": 3840,
+        "valid": 3707,
+        "zip_text": 0,
+        "zip_ast": 0,
+        "nums_slice": 0
+      },
+      "scope": {
+        "n": 960,
+        "correct": 7,
+        "eos": 954,
+        "valid": 722,
+        "zip_text": 436,
+        "zip_ast": 287,
+        "nums_slice": 271,
+        "pairs": 480,
+        "both": 0,
+        "unchanged": 125
+      }
+    },
+    "noloss": {
+      "bridge": {
+        "n": 1920,
+        "correct": 1052,
+        "eos": 1920,
+        "valid": 1919,
+        "zip_text": 0,
+        "zip_ast": 0,
+        "nums_slice": 0
+      },
+      "swap": {
+        "n": 3840,
+        "correct": 24,
+        "eos": 3840,
+        "valid": 3606,
+        "zip_text": 3,
+        "zip_ast": 0,
+        "nums_slice": 0
+      },
+      "scope": {
+        "n": 960,
+        "correct": 4,
+        "eos": 953,
+        "valid": 820,
+        "zip_text": 467,
+        "zip_ast": 405,
+        "nums_slice": 392,
+        "pairs": 480,
+        "both": 0,
+        "unchanged": 130
+      }
+    }
+  },
+  "per_run": {
+    "A2711": {
+      "late": {
+        "bridge": {
+          "n": 128,
+          "correct": 75,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 8,
+          "eos": 256,
+          "valid": 249,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 1,
+          "eos": 64,
+          "valid": 61,
+          "zip_text": 22,
+          "zip_ast": 22,
+          "nums_slice": 22,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 4
+        }
+      },
+      "transformer": {
+        "bridge": {
+          "n": 128,
+          "correct": 64,
+          "eos": 128,
+          "valid": 126,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 2,
+          "eos": 253,
+          "valid": 246,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 1,
+          "eos": 64,
+          "valid": 61,
+          "zip_text": 35,
+          "zip_ast": 35,
+          "nums_slice": 29,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 4
+        }
+      },
+      "base": {
+        "bridge": {
+          "n": 128,
+          "correct": 80,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 226,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 61,
+          "valid": 37,
+          "zip_text": 32,
+          "zip_ast": 22,
+          "nums_slice": 19,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 9
+        }
+      },
+      "noloss": {
+        "bridge": {
+          "n": 128,
+          "correct": 74,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 213,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 1,
+          "eos": 63,
+          "valid": 41,
+          "zip_text": 39,
+          "zip_ast": 20,
+          "nums_slice": 15,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 7
+        }
+      }
+    },
+    "A2712": {
+      "late": {
+        "bridge": {
+          "n": 128,
+          "correct": 116,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 13,
+          "eos": 256,
+          "valid": 251,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 62,
+          "valid": 46,
+          "zip_text": 15,
+          "zip_ast": 12,
+          "nums_slice": 12,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 2
+        }
+      },
+      "transformer": {
+        "bridge": {
+          "n": 128,
+          "correct": 60,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 254,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 2,
+          "eos": 64,
+          "valid": 61,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 7
+        }
+      },
+      "base": {
+        "bridge": {
+          "n": 128,
+          "correct": 87,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 244,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 48,
+          "zip_text": 2,
+          "zip_ast": 1,
+          "nums_slice": 1,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 10
+        }
+      },
+      "noloss": {
+        "bridge": {
+          "n": 128,
+          "correct": 77,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 255,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 1,
+          "eos": 64,
+          "valid": 49,
+          "zip_text": 22,
+          "zip_ast": 19,
+          "nums_slice": 19,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 10
+        }
+      }
+    },
+    "A2713": {
+      "late": {
+        "bridge": {
+          "n": 128,
+          "correct": 52,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 12,
+          "eos": 256,
+          "valid": 215,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 34,
+          "zip_text": 14,
+          "zip_ast": 8,
+          "nums_slice": 8,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 2
+        }
+      },
+      "transformer": {
+        "bridge": {
+          "n": 128,
+          "correct": 70,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 253,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 44,
+          "zip_text": 11,
+          "zip_ast": 9,
+          "nums_slice": 9,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 8
+        }
+      },
+      "base": {
+        "bridge": {
+          "n": 128,
+          "correct": 58,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 1,
+          "eos": 256,
+          "valid": 252,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 62,
+          "zip_text": 49,
+          "zip_ast": 47,
+          "nums_slice": 44,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 10
+        }
+      },
+      "noloss": {
+        "bridge": {
+          "n": 128,
+          "correct": 55,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 250,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 53,
+          "zip_text": 7,
+          "zip_ast": 4,
+          "nums_slice": 3,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 6
+        }
+      }
+    },
+    "A2714": {
+      "late": {
+        "bridge": {
+          "n": 128,
+          "correct": 100,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 246,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 2,
+          "eos": 64,
+          "valid": 51,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 9
+        }
+      },
+      "transformer": {
+        "bridge": {
+          "n": 128,
+          "correct": 92,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 6,
+          "eos": 256,
+          "valid": 220,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 3,
+          "eos": 64,
+          "valid": 54,
+          "zip_text": 26,
+          "zip_ast": 18,
+          "nums_slice": 12,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 5
+        }
+      },
+      "base": {
+        "bridge": {
+          "n": 128,
+          "correct": 64,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 2,
+          "eos": 256,
+          "valid": 247,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 2,
+          "eos": 64,
+          "valid": 57,
+          "zip_text": 33,
+          "zip_ast": 27,
+          "nums_slice": 27,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 9
+        }
+      },
+      "noloss": {
+        "bridge": {
+          "n": 128,
+          "correct": 64,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 10,
+          "eos": 256,
+          "valid": 248,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 63,
+          "valid": 44,
+          "zip_text": 38,
+          "zip_ast": 27,
+          "nums_slice": 26,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 5
+        }
+      }
+    },
+    "A2715": {
+      "late": {
+        "bridge": {
+          "n": 128,
+          "correct": 75,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 251,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 58,
+          "zip_text": 61,
+          "zip_ast": 55,
+          "nums_slice": 50,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 8
+        }
+      },
+      "transformer": {
+        "bridge": {
+          "n": 128,
+          "correct": 73,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 16,
+          "eos": 256,
+          "valid": 247,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 1,
+          "eos": 64,
+          "valid": 63,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 10
+        }
+      },
+      "base": {
+        "bridge": {
+          "n": 128,
+          "correct": 69,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 246,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 22,
+          "zip_text": 60,
+          "zip_ast": 19,
+          "nums_slice": 19,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 8
+        }
+      },
+      "noloss": {
+        "bridge": {
+          "n": 128,
+          "correct": 70,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 2,
+          "eos": 256,
+          "valid": 249,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 61,
+          "zip_text": 50,
+          "zip_ast": 50,
+          "nums_slice": 50,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 9
+        }
+      }
+    },
+    "F2711": {
+      "late": {
+        "bridge": {
+          "n": 128,
+          "correct": 82,
+          "eos": 128,
+          "valid": 125,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 254,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 63,
+          "valid": 51,
+          "zip_text": 51,
+          "zip_ast": 42,
+          "nums_slice": 42,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 2
+        }
+      },
+      "transformer": {
+        "bridge": {
+          "n": 128,
+          "correct": 66,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 6,
+          "eos": 256,
+          "valid": 247,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 62,
+          "zip_text": 58,
+          "zip_ast": 56,
+          "nums_slice": 50,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 4
+        }
+      },
+      "base": {
+        "bridge": {
+          "n": 128,
+          "correct": 58,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 251,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 1,
+          "eos": 63,
+          "valid": 18,
+          "zip_text": 54,
+          "zip_ast": 8,
+          "nums_slice": 1,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 7
+        }
+      },
+      "noloss": {
+        "bridge": {
+          "n": 128,
+          "correct": 73,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 248,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 1,
+          "eos": 63,
+          "valid": 48,
+          "zip_text": 24,
+          "zip_ast": 14,
+          "nums_slice": 10,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 3
+        }
+      }
+    },
+    "F2712": {
+      "late": {
+        "bridge": {
+          "n": 128,
+          "correct": 102,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 5,
+          "eos": 256,
+          "valid": 251,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 62,
+          "valid": 49,
+          "zip_text": 4,
+          "zip_ast": 3,
+          "nums_slice": 3,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 4
+        }
+      },
+      "transformer": {
+        "bridge": {
+          "n": 128,
+          "correct": 72,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 3,
+          "eos": 256,
+          "valid": 252,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 2,
+          "eos": 64,
+          "valid": 50,
+          "zip_text": 37,
+          "zip_ast": 26,
+          "nums_slice": 0,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 6
+        }
+      },
+      "base": {
+        "bridge": {
+          "n": 128,
+          "correct": 64,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 254,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 42,
+          "zip_text": 28,
+          "zip_ast": 24,
+          "nums_slice": 24,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 3
+        }
+      },
+      "noloss": {
+        "bridge": {
+          "n": 128,
+          "correct": 70,
+          "eos": 128,
+          "valid": 127,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 1,
+          "eos": 256,
+          "valid": 256,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 60,
+          "valid": 53,
+          "zip_text": 6,
+          "zip_ast": 5,
+          "nums_slice": 5,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 1
+        }
+      }
+    },
+    "F2713": {
+      "late": {
+        "bridge": {
+          "n": 128,
+          "correct": 55,
+          "eos": 128,
+          "valid": 126,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 244,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 57,
+          "zip_text": 27,
+          "zip_ast": 21,
+          "nums_slice": 15,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 3
+        }
+      },
+      "transformer": {
+        "bridge": {
+          "n": 128,
+          "correct": 72,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 256,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 56,
+          "zip_text": 5,
+          "zip_ast": 5,
+          "nums_slice": 5,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 11
+        }
+      },
+      "base": {
+        "bridge": {
+          "n": 128,
+          "correct": 67,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 250,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 57,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 3
+        }
+      },
+      "noloss": {
+        "bridge": {
+          "n": 128,
+          "correct": 60,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 1,
+          "eos": 256,
+          "valid": 254,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 1,
+          "eos": 64,
+          "valid": 56,
+          "zip_text": 1,
+          "zip_ast": 1,
+          "nums_slice": 1,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 5
+        }
+      }
+    },
+    "F2714": {
+      "late": {
+        "bridge": {
+          "n": 128,
+          "correct": 76,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 5,
+          "eos": 255,
+          "valid": 250,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 63,
+          "valid": 56,
+          "zip_text": 18,
+          "zip_ast": 18,
+          "nums_slice": 1,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 5
+        }
+      },
+      "transformer": {
+        "bridge": {
+          "n": 128,
+          "correct": 94,
+          "eos": 128,
+          "valid": 125,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 6,
+          "eos": 256,
+          "valid": 224,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 2,
+          "eos": 64,
+          "valid": 57,
+          "zip_text": 21,
+          "zip_ast": 16,
+          "nums_slice": 16,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 4
+        }
+      },
+      "base": {
+        "bridge": {
+          "n": 128,
+          "correct": 61,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 249,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 4,
+          "eos": 64,
+          "valid": 59,
+          "zip_text": 23,
+          "zip_ast": 22,
+          "nums_slice": 19,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 8
+        }
+      },
+      "noloss": {
+        "bridge": {
+          "n": 128,
+          "correct": 77,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 254,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 60,
+          "zip_text": 17,
+          "zip_ast": 16,
+          "nums_slice": 16,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 15
+        }
+      }
+    },
+    "F2715": {
+      "late": {
+        "bridge": {
+          "n": 128,
+          "correct": 90,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 1,
+          "eos": 256,
+          "valid": 255,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 63,
+          "valid": 50,
+          "zip_text": 35,
+          "zip_ast": 27,
+          "nums_slice": 17,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 5
+        }
+      },
+      "transformer": {
+        "bridge": {
+          "n": 128,
+          "correct": 70,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 5,
+          "eos": 256,
+          "valid": 229,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 63,
+          "valid": 40,
+          "zip_text": 26,
+          "zip_ast": 18,
+          "nums_slice": 15,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 5
+        }
+      },
+      "base": {
+        "bridge": {
+          "n": 128,
+          "correct": 70,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 253,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 34,
+          "zip_text": 26,
+          "zip_ast": 4,
+          "nums_slice": 4,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 15
+        }
+      },
+      "noloss": {
+        "bridge": {
+          "n": 128,
+          "correct": 57,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 2,
+          "eos": 256,
+          "valid": 252,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 51,
+          "zip_text": 36,
+          "zip_ast": 28,
+          "nums_slice": 28,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 8
+        }
+      }
+    },
+    "M2711": {
+      "late": {
+        "bridge": {
+          "n": 128,
+          "correct": 94,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 256,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 63,
+          "valid": 38,
+          "zip_text": 11,
+          "zip_ast": 1,
+          "nums_slice": 1,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 2
+        }
+      },
+      "transformer": {
+        "bridge": {
+          "n": 128,
+          "correct": 66,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 245,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 2,
+          "eos": 64,
+          "valid": 37,
+          "zip_text": 14,
+          "zip_ast": 6,
+          "nums_slice": 6,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 4
+        }
+      },
+      "base": {
+        "bridge": {
+          "n": 128,
+          "correct": 69,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 236,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 63,
+          "valid": 59,
+          "zip_text": 31,
+          "zip_ast": 31,
+          "nums_slice": 31,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 7
+        }
+      },
+      "noloss": {
+        "bridge": {
+          "n": 128,
+          "correct": 65,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 4,
+          "eos": 256,
+          "valid": 206,
+          "zip_text": 3,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 61,
+          "zip_text": 52,
+          "zip_ast": 50,
+          "nums_slice": 48,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 16
+        }
+      }
+    },
+    "M2712": {
+      "late": {
+        "bridge": {
+          "n": 128,
+          "correct": 100,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 256,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 40,
+          "zip_text": 59,
+          "zip_ast": 39,
+          "nums_slice": 39,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 7
+        }
+      },
+      "transformer": {
+        "bridge": {
+          "n": 128,
+          "correct": 68,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 255,
+          "valid": 114,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 2,
+          "eos": 64,
+          "valid": 62,
+          "zip_text": 19,
+          "zip_ast": 19,
+          "nums_slice": 19,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 6
+        }
+      },
+      "base": {
+        "bridge": {
+          "n": 128,
+          "correct": 84,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 250,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 52,
+          "zip_text": 32,
+          "zip_ast": 27,
+          "nums_slice": 27,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 9
+        }
+      },
+      "noloss": {
+        "bridge": {
+          "n": 128,
+          "correct": 88,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 256,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 63,
+          "zip_text": 46,
+          "zip_ast": 46,
+          "nums_slice": 46,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 6
+        }
+      }
+    },
+    "M2713": {
+      "late": {
+        "bridge": {
+          "n": 128,
+          "correct": 74,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 226,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 1,
+          "eos": 64,
+          "valid": 59,
+          "zip_text": 4,
+          "zip_ast": 4,
+          "nums_slice": 3,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 11
+        }
+      },
+      "transformer": {
+        "bridge": {
+          "n": 128,
+          "correct": 96,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 237,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 5,
+          "eos": 64,
+          "valid": 59,
+          "zip_text": 3,
+          "zip_ast": 1,
+          "nums_slice": 1,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 4
+        }
+      },
+      "base": {
+        "bridge": {
+          "n": 128,
+          "correct": 71,
+          "eos": 128,
+          "valid": 127,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 246,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 52,
+          "zip_text": 18,
+          "zip_ast": 9,
+          "nums_slice": 9,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 4
+        }
+      },
+      "noloss": {
+        "bridge": {
+          "n": 128,
+          "correct": 88,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 4,
+          "eos": 256,
+          "valid": 216,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 56,
+          "zip_text": 46,
+          "zip_ast": 45,
+          "nums_slice": 45,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 18
+        }
+      }
+    },
+    "M2714": {
+      "late": {
+        "bridge": {
+          "n": 128,
+          "correct": 81,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 235,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 18,
+          "zip_text": 49,
+          "zip_ast": 6,
+          "nums_slice": 5,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 6
+        }
+      },
+      "transformer": {
+        "bridge": {
+          "n": 128,
+          "correct": 94,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 6,
+          "eos": 256,
+          "valid": 254,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 62,
+          "zip_text": 60,
+          "zip_ast": 58,
+          "nums_slice": 58,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 16
+        }
+      },
+      "base": {
+        "bridge": {
+          "n": 128,
+          "correct": 86,
+          "eos": 128,
+          "valid": 127,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 4,
+          "eos": 256,
+          "valid": 247,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 63,
+          "valid": 62,
+          "zip_text": 6,
+          "zip_ast": 6,
+          "nums_slice": 6,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 10
+        }
+      },
+      "noloss": {
+        "bridge": {
+          "n": 128,
+          "correct": 68,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 243,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 61,
+          "zip_text": 43,
+          "zip_ast": 40,
+          "nums_slice": 40,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 4
+        }
+      }
+    },
+    "M2715": {
+      "late": {
+        "bridge": {
+          "n": 128,
+          "correct": 94,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 3,
+          "eos": 256,
+          "valid": 248,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 62,
+          "valid": 27,
+          "zip_text": 12,
+          "zip_ast": 2,
+          "nums_slice": 1,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 4
+        }
+      },
+      "transformer": {
+        "bridge": {
+          "n": 128,
+          "correct": 68,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 189,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 60,
+          "valid": 48,
+          "zip_text": 8,
+          "zip_ast": 8,
+          "nums_slice": 2,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 3
+        }
+      },
+      "base": {
+        "bridge": {
+          "n": 128,
+          "correct": 74,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 2,
+          "eos": 256,
+          "valid": 256,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 61,
+          "zip_text": 42,
+          "zip_ast": 40,
+          "nums_slice": 40,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 13
+        }
+      },
+      "noloss": {
+        "bridge": {
+          "n": 128,
+          "correct": 66,
+          "eos": 128,
+          "valid": 128,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "swap": {
+          "n": 256,
+          "correct": 0,
+          "eos": 256,
+          "valid": 206,
+          "zip_text": 0,
+          "zip_ast": 0,
+          "nums_slice": 0
+        },
+        "scope": {
+          "n": 64,
+          "correct": 0,
+          "eos": 64,
+          "valid": 63,
+          "zip_text": 40,
+          "zip_ast": 40,
+          "nums_slice": 40,
+          "pairs": 32,
+          "both": 0,
+          "unchanged": 17
+        }
+      }
+    }
+  }
+}

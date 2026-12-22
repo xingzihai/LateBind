@@ -1,3 +1,9 @@
+# 2026-12-22 · V3.6
+
+完成 S、Taux、pre9、pre17 长期消融，保留原 post，冻结缩放读出训练。新增五种子轨迹、交叉干预及补位测速。[证据](V3.6/REPORT.md)
+
+---
+
 # LateBind-Coder 研究变更记录
 
 [当前入口](LATEST.md) · [实验索引](EXPERIMENT_INDEX.md)。按实验依赖和实施先后排序，时间采用项目记录日期 2026-12-21。同日条目不根据整理或上传时刻推断实验时间。题数依次为 LateBind 与 Transformer。

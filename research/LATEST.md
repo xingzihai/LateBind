@@ -1,3 +1,11 @@
+# LateBind-Coder V3.6 · 2026-12-22
+
+15 个五臂作业、三种子测速与隔离评测完成。F 组 S、late、标准 Transformer 分别通过 232、260、250 /384。先读十七槽改善桥接，但作用域双向仍为零。下轮优先复查辅助监督与角色分配。
+
+[研究报告](V3.6/REPORT.md) · [交接](V3.6/HANDOFF.md) · [原始判分](V3.6/scores/) · [权重](V3.6/DOWNLOADS.md) · [性能](V3.6/performance.csv)
+
+---
+
 # LateBind 研究进度 · 2026-12-22
 
 **当前为 LateBind-Coder V3.5。** A、F、M 五种子和 B 三种子共 18 次四臂长训已完成。训练和评测任务已结束，V100 已空闲。[完整报告](V3.5/REPORT.md) · [复核与恢复](V3.5/HANDOFF.md) · [下载全部权重及联合断点](V3.5/DOWNLOADS.md) · [逐题记录](V3.5/received/) · [指标表](V3.5/results.csv) · [架构](ARCHITECTURE.md) · [问题](OPEN_QUESTIONS.md)

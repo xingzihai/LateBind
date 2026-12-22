@@ -1,3 +1,9 @@
+# V3.6 · 全部完成
+
+[15 作业](V3.6/training.csv) · [逐种子指标](V3.6/evaluation.csv) · [配对](V3.6/paired.csv) · [性能](V3.6/performance.csv) · [报告](V3.6/REPORT.md)。S 组检验计划监督，P 组检验时序。F、M、A 为语序数据，末两位对应 2711–2713。
+
+---
+
 # LateBind-Coder 实验索引
 
 ## V3.5 · 2026-12-22

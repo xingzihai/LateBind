@@ -1,0 +1,8 @@
+.venv/lib/python3.14/site-packages/torch/_subclasses/functional_tensor.py:362: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+pre9 343040 passed
+pre17 353280 passed
+scaled9 343040 passed
+scaled17 353280 passed
+S 343040 passed
+Taux 1024000 passed

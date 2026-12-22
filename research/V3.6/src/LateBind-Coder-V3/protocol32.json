@@ -1,0 +1,16 @@
+{
+  "train_manifest": "eac8749ad34a6f1bb631354e140c875a8dd0902562ee863e64236d7e23ed45ef",
+  "suite": {
+    "dev32": "bfb82ca8ffdabf852f83e7ccd948492bb186e456bbed6f4035b893297a919f1f",
+    "reg32": "082481f808292b31fe428c6c16159a30b6789a4d6aef18c30efa64c87059e091",
+    "traffic32": "ecf0359ac79b6747fc9de72c7181499000ed0c3ae0f1e62a9ab353af3ba5236c",
+    "h1": "a0eaf33ddd85e5795ac76acbe81cf059769895d375a254c1976b665cc7e06506"
+  },
+  "validation": {"seeds": [2702, 2703, 2704], "tokens_each": 5000000, "gate": "all three paired runs finite, all outputs graded, both models must solve at least 16/32 fresh cases on at least two seeds"},
+  "long": {"seed": 2705, "tokens_each": 100000000, "interval": 10000000, "selection": "final checkpoint, fixed before first seed. H1 once after training only"},
+  "train": {"precision": "amp", "batch_tokens": 4096, "peak_lr": 0.00065, "params": 7137920, "accelerator": "deterministic math SDPA, paired CUDA Graphs, shared workspace, FP16 autocast, FP32 master/AdamW, loss scale 128"},
+  "score": "Greedy once, limit 128 tokens. BindCodec identical for both. Raw tokens with prompt-only argument lookup. Frozen isolated V2 harness, exact all cases. EOS separate. No output repair.",
+  "primary": "H1 six-family paired pass@1, family bootstrap. Report overlaps separately.",
+  "secondary": ["fresh", "rename", "two", "swap", "iid", "rewrite", "composition", "family (near transfer)", "reg32", "traffic32"],
+  "timing": "6 alternating repetitions with 1/8/32/128 simultaneous requests. 26 prompt plus 48 fixed decode. Natural completion max 72. Additional 128 fresh names, 33 prompt, max 128. Grade timed outputs."
+}

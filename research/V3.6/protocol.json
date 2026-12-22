@@ -1,0 +1,35 @@
+{
+  "t0": 1797905151,
+  "deadline": 1797948351,
+  "stop_new": 1797941151,
+  "hashes": {
+    "A": "b01ea16eb5d0ee602dba6d4d894cbc95acfdc61de8413f630dc37463e9a4ddc8",
+    "F": "a35cd463cf830dc472ff4811ecee2da0a92306b73e7dcb016d2ae3bae6cb01d8",
+    "M": "d71998e6c8ed653a506e6ba628b4eaee6bfbb8412018d0a66872160e6fd34c81",
+    "B": "b01ea16eb5d0ee602dba6d4d894cbc95acfdc61de8413f630dc37463e9a4ddc8"
+  },
+  "commit": "e76e61d0ad6ec96bcfc24dd7caf910fca3fdf71b",
+  "old": "AFM 2711-2715 xy/xz/uy/uz/inline and 20:20:100M",
+  "order": [
+    "SF11",
+    "SF12",
+    "SF13",
+    "SM11",
+    "SM12",
+    "SM13",
+    "PF11",
+    "PF12",
+    "PF13",
+    "PM11",
+    "PM12",
+    "PM13",
+    "PA11",
+    "PA12",
+    "PA13"
+  ],
+  "seed_offset": 2700,
+  "params": 7137920,
+  "inputs": 100000000,
+  "primary": "100M novel34 all forms /32 and strict /128; panel semantic pairs; S-base, late-S, pre-post per slot count, transformer. cluster bootstrap. scaled pre only if both slot counts gain >=2/3 seeds and mean gain both metrics",
+  "speed": "2711 F FP32 cap128 B1/32/128 six repetitions; additional seeds if time"
+}

@@ -1,0 +1,467 @@
+[
+  {
+    "job": "SF11",
+    "seed": 2711,
+    "seen": 100000756,
+    "answers": 45783985,
+    "device": "Tesla V100-SXM2-16GB",
+    "arms": [
+      "late",
+      "transformer",
+      "S",
+      "Taux",
+      "base"
+    ],
+    "name": "V36-SF11.zip",
+    "bytes": 1190853916,
+    "sha256": "77633a45a3a7db0e828069a55059fb1683638d98f062e51c067ee163d85fb3d3",
+    "members": {
+      "S.pt": "39f18463505e48cc54be13cc947326ec95501fd033c8002db1e82ff2e9c53085",
+      "Taux.pt": "3bae4451a8279925a80c3f7b8f87ee6ae9a17f47c961ff9d79954315d8588926",
+      "base.pt": "71f6e8939c528cdf1c3c8c1f7f53028f1185507e47ceba219c6a85098fe5e7d3",
+      "late.pt": "630797ff0679c6a80ee5ca4567b115142e7f40974edd8c29a44949af96a56dca",
+      "pair.pt": "b4dd3c6178e68f575fc2cd51709002ecc61fdd1f9a1c77cae10a1b678332d7ed",
+      "snapshot-100000756.pt": "622628abfe3664bb3a643475b3d844d882fc4391c703f92bd40521054e384237",
+      "snapshot-20001199.pt": "83fd2fe2692812a825d009b237102532f083216970b02a507130b94df17ccfb0",
+      "snapshot-40001264.pt": "1966c859a05b2f9bbf7339ef21d5f9c82a769f8dc38faffb13aa0cf29ec9b550",
+      "snapshot-60002031.pt": "b21ac08ca21369f71639a063b3da4df0bcad868ccbc0d2ef766572ca7df0e2a5",
+      "snapshot-80002474.pt": "9058d656573961e7aae428f102c8a260991ec7bdf7bad1cbd8403b534d72d0e2",
+      "transformer.pt": "9b91e313c78bfd62ff70b63bcb933911c8b0438396f9ec135c7d03ba5dbcacf4"
+    },
+    "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.6-research/V36-SF11.zip"
+  },
+  {
+    "job": "SF12",
+    "seed": 2712,
+    "seen": 100001150,
+    "answers": 45725225,
+    "device": "Tesla V100-SXM2-16GB",
+    "arms": [
+      "late",
+      "transformer",
+      "S",
+      "Taux",
+      "base"
+    ],
+    "name": "V36-SF12.zip",
+    "bytes": 1191043202,
+    "sha256": "ba16c9b57ea2fe0eb937da26b057a4575d9e17df6851fc8b782dd6cfd262b761",
+    "members": {
+      "S.pt": "a65a4cf66bff600f84ff0256579d661f3dca8d4c885d5a423b4fbad24190f6b6",
+      "Taux.pt": "d47fb824210668f2c20044cec091c0071b6cb95a068dab7b81fef2c8da9b2d73",
+      "base.pt": "c29f602dfa66ea90a297f56416a64c6ae8c50ec3f1f7af838ef4034b5203e584",
+      "late.pt": "a27d6b097f7ed2bfcdfcca0c0e91dd9394d91e47ebc5ab4bb8d18251b448b831",
+      "pair.pt": "68ec57d0b1e8a239d7631aedc84623bd6ca555de990dade74253da47ccb901f3",
+      "snapshot-100001150.pt": "5cea8c68c727dc5de4489649f367523831bfe2e71df23d206d8bcba43eb2782b",
+      "snapshot-20002337.pt": "5be1a9edec4654e669faf1e50ef02c9e2d6db966d76cc5016b627c3850e62d29",
+      "snapshot-40001627.pt": "07d036054aaa27243fd6170f5d4ef762f9a9c37f22be72794f067a9da3ca8673",
+      "snapshot-60002295.pt": "6a79e12304592335b58ffb8f5c7efd34af3e8ed3a94825c133653d7d2858c859",
+      "snapshot-80000324.pt": "cfc796224d267a9a7a0060f5623e688fc9fbdffd6c90f8dbff0fdfaf93443320",
+      "transformer.pt": "9b5e52e536b22dda7549f81d2f520cce8a0a370969afb7844e1fe9d67ff1bbd0"
+    },
+    "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.6-research/V36-SF12.zip"
+  },
+  {
+    "job": "SF13",
+    "seed": 2713,
+    "seen": 100002527,
+    "answers": 45869663,
+    "device": "Tesla V100-SXM2-16GB",
+    "arms": [
+      "late",
+      "transformer",
+      "S",
+      "Taux",
+      "base"
+    ],
+    "name": "V36-SF13.zip",
+    "bytes": 1190747862,
+    "sha256": "123f17091dea6324529e665a4b90d261897b283a107e2de43f895b068595a1b9",
+    "members": {
+      "S.pt": "19f924382c1885e15e8ce6bc26596be04dd1f39f38ef95e83aa9fd1a6af0539c",
+      "Taux.pt": "06fba44483ea76cb3062fa1601bd2b205906538cc75d857d3daeca4ed8736cc7",
+      "base.pt": "a6eedfce5770e12af4a82ac10a37e3f6b389f79ab5195e92e612602267a0958f",
+      "late.pt": "afef9a8e99e2ffc5ac9864b04d4ba34afbb6d7e8fedaf39105dde840d39869b3",
+      "pair.pt": "19a9093cf539ffadb2978364986ba9e4040f06ec840a6258dfe46404c97448be",
+      "snapshot-100002527.pt": "62b621a80a0763b06938f7e14488e88f4cfd8d46acc0a876812de95a46009af8",
+      "snapshot-20002003.pt": "d1f8d35876400bef05ea7d14fcb1b8b29c295ec0bf0a4479f2f804d5006639d3",
+      "snapshot-40002223.pt": "9e9ddc590c52c1f08dd287037de62d36ad16c3169177126df2c87d5e86ddb078",
+      "snapshot-60001598.pt": "a8d7778462ddaaaf148def518fe3bfcb19cdc77904181e769474e3ab8ec3ddf6",
+      "snapshot-80001441.pt": "ecc23f283a27a924c268ae01962b7a04b631c048d9c22f796f175a1c3655cd5c",
+      "transformer.pt": "99589ae373ff93cd72b92fe32ce1b2802382e7256121cfc2d86675764a451a9b"
+    },
+    "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.6-research/V36-SF13.zip"
+  },
+  {
+    "job": "SM11",
+    "seed": 2711,
+    "seen": 100000756,
+    "answers": 45783985,
+    "device": "Tesla V100-SXM2-16GB",
+    "arms": [
+      "late",
+      "transformer",
+      "S",
+      "Taux",
+      "base"
+    ],
+    "name": "V36-SM11.zip",
+    "bytes": 1190869538,
+    "sha256": "977f28addf40758bf7da021c9ec0c2db7833077b3e9beb600157bb37c784b051",
+    "members": {
+      "S.pt": "205cbd15dfb8283e8b0d547954e1fc9aa6c95bc89a5f155484a9771256a4bc4c",
+      "Taux.pt": "2bad1d08bf5b957e6d09baff64150ce721f5a9004b4eb37fee71d042358224cc",
+      "base.pt": "c6791ea18236fbb30b437d4d76554a44589002898800421cb93bbd8e14ea83b8",
+      "late.pt": "8b409c7b47adcaecd0527fdb6583429b318498d047a2a4a80187088ad0c70901",
+      "pair.pt": "66564eabb5b7d0c3f71f08a4422cd9b9646cdeb5bec9d2f85d596500ecfb604b",
+      "snapshot-100000756.pt": "4e2dc7447cfe52d9a446f36508a4883ef3306f7ca4e69ca5afbbe7c88d98db09",
+      "snapshot-20001199.pt": "82ed3475efcbc54eb3db1ed82dc39bddcfb9f5c00e25714cade9fa85b30f04ec",
+      "snapshot-40001264.pt": "f6e0b12ec33113e5b5a81d8c44e55ed6563f8466de884d68590ac7a902a60194",
+      "snapshot-60002031.pt": "03a9575293c2fe595e454e5acdc7c0813d1bc28e853f6fd17fd5e08dca979ea9",
+      "snapshot-80002474.pt": "9dbbe338609c8ca4f3d1d11eaedeabea4933b4d3f6954747b3e8c44ecf2911d9",
+      "transformer.pt": "67b3604a19f199f94ad049738d511d37045b875258f8cb412b74d57b4da4aefb"
+    },
+    "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.6-research/V36-SM11.zip"
+  },
+  {
+    "job": "SM12",
+    "seed": 2712,
+    "seen": 100001150,
+    "answers": 45725225,
+    "device": "Tesla V100-SXM2-16GB",
+    "arms": [
+      "late",
+      "transformer",
+      "S",
+      "Taux",
+      "base"
+    ],
+    "name": "V36-SM12.zip",
+    "bytes": 1190986777,
+    "sha256": "ec8b87f61b9dc30351cdd542a3eede08eef927a67d5e06506e3b53829d876048",
+    "members": {
+      "S.pt": "3a1a54a4327d1b3bf108b3f735ebd9108a6273fb66f5181d564e04e4cce64797",
+      "Taux.pt": "b8eae7d59264b7c6b476546fefa7cd101ea4a867e5ead971c26b69dfb285b9fc",
+      "base.pt": "a8d5c5bed8031e10f69913b8fbd4c2df11cb26e4b4b9a70b89b43311255d9eec",
+      "late.pt": "98ed13946353a6bb5cda8180ca6850c136c56620f38459533a884ed92760b42b",
+      "pair.pt": "2b6bfb9fc77333ec4680b9c082949316b9476f55be617cb8b38c9ad39a13d589",
+      "snapshot-100001150.pt": "36f91eac039027b0ce75c9aa4eb33ab605998a88aed1272a02bdb04bfc24f193",
+      "snapshot-20002337.pt": "32a396b137a7aec2c60a2bacf40ee9b6c1b7850207eec700b1730f7bf8108d35",
+      "snapshot-40001627.pt": "0215dcca61d647c60ad386346b3626f433c6915e61714dd89d9d478c1ca4f9eb",
+      "snapshot-60002295.pt": "0f9ff7b7f04759ef81d4a3744c9c482e5a55579e4752c9c4d7e4cbaf3d9b51db",
+      "snapshot-80000324.pt": "a6974b7d260856cf97c30fc54b5c942ecb9e8cfe9ef6b1581f19815f1e818e98",
+      "transformer.pt": "d6f3ef65bb555811b663683be7954036655df0630480eb856f2f9038f7dcee57"
+    },
+    "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.6-research/V36-SM12.zip"
+  },
+  {
+    "job": "SM13",
+    "seed": 2713,
+    "seen": 100002527,
+    "answers": 45869663,
+    "device": "Tesla V100-SXM2-16GB",
+    "arms": [
+      "late",
+      "transformer",
+      "S",
+      "Taux",
+      "base"
+    ],
+    "name": "V36-SM13.zip",
+    "bytes": 1190781794,
+    "sha256": "631c5f873c090b07da7f5d0980fdbe137be0e713ffd2bd3d4ab2bd7ae2585119",
+    "members": {
+      "S.pt": "1f960c108bb376e12963e42f3bf72fcf595ef0fa20517f0cd7cdc625367d320d",
+      "Taux.pt": "1aa8b7cfee0055b25a10cfc695ab6a48f15384a23fec63ba1034e0fd65cee372",
+      "base.pt": "90e3b9e0f079df13385979940e9400af5f69cf81df881de827a817cb1b5b0597",
+      "late.pt": "1b258b598e4a939c84defa991b257ee78ea0129b0faefa8701838a53cb0d3233",
+      "pair.pt": "1dcadf1659376ff3c3a087b605edce6c7c71dec700f4081c48358e61f119d21e",
+      "snapshot-100002527.pt": "b64ead2fd7bfa0fee018dd100b519c9377765c611ba4c76cb2ae82cc1372efb0",
+      "snapshot-20002003.pt": "82d61237219162bb1e9415466636c9244dc173f7042257b3a0418ec25c1184cb",
+      "snapshot-40002223.pt": "2ffa7262f4a0fc5736739c06402cc73ea7c5c4dfb74406a51525f579fc4f7259",
+      "snapshot-60001598.pt": "d583a086bb1007ebd5eca068756e91e537b5c7faaf635df9f901ba632245eda0",
+      "snapshot-80001441.pt": "144a1e59304535398d1de0cd72bee7819649ac87ca81e5c4336a24e4d582acaa",
+      "transformer.pt": "6aad9b0b6cd5bc6cff17db90bbe3c9d5d560d4c3dac9c248679d239b9a39cda0"
+    },
+    "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.6-research/V36-SM13.zip"
+  },
+  {
+    "job": "PF11",
+    "seed": 2711,
+    "seen": 100000756,
+    "answers": 45783985,
+    "device": "Tesla V100-SXM2-16GB",
+    "arms": [
+      "late",
+      "transformer",
+      "pre9",
+      "pre17",
+      "base"
+    ],
+    "name": "V36-PF11.zip",
+    "bytes": 1190626860,
+    "sha256": "4af81cd9f6f4ea90dfc5046650ce9518da82770351ce6f50ab8639a3e69da3d7",
+    "members": {
+      "base.pt": "71f6e8939c528cdf1c3c8c1f7f53028f1185507e47ceba219c6a85098fe5e7d3",
+      "late.pt": "630797ff0679c6a80ee5ca4567b115142e7f40974edd8c29a44949af96a56dca",
+      "pair.pt": "d8dba7e7594261fb6ff2f21d5835b933072d5c2e39f0286c051b8375627e3c93",
+      "pre17.pt": "e22e55d400199239fb4cd8d913f9609f2137216c06470ddb8d4d2171935e2221",
+      "pre9.pt": "0e7faa731496ad1ce735d89d347d0f80d5a009b7a5cc040c74f0a9af82cf833b",
+      "snapshot-100000756.pt": "5a584388f9215ef75883b0c5b4a1dfe43f444148a9f95b2396d7bbe27dc73ab0",
+      "snapshot-20001199.pt": "9df70f2341d2f63f16256849a51e7ca8c1c705bbdcb39dd3afc44339bb6d772b",
+      "snapshot-40001264.pt": "4787795915d110c085555a64d6e6a478d77f2170f85ccfa663fa2317ea88d000",
+      "snapshot-60002031.pt": "7e2400a0766e5ae8dc470ff00a48dc1c61b269b7be8d275012264a42b13ce096",
+      "snapshot-80002474.pt": "c25f2fb6ca37b13066c431970dc501de4237aeca596d8a141e7e8b7af0ab4f3e",
+      "transformer.pt": "9b91e313c78bfd62ff70b63bcb933911c8b0438396f9ec135c7d03ba5dbcacf4"
+    },
+    "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.6-research/V36-PF11.zip"
+  },
+  {
+    "job": "PF12",
+    "seed": 2712,
+    "seen": 100001150,
+    "answers": 45725225,
+    "device": "Tesla V100-SXM2-16GB",
+    "arms": [
+      "late",
+      "transformer",
+      "pre9",
+      "pre17",
+      "base"
+    ],
+    "name": "V36-PF12.zip",
+    "bytes": 1191076794,
+    "sha256": "ecc592ed6b73193552e8a0618efc0085474c61476cfc22989be7d0c2b3aee946",
+    "members": {
+      "base.pt": "c29f602dfa66ea90a297f56416a64c6ae8c50ec3f1f7af838ef4034b5203e584",
+      "late.pt": "a27d6b097f7ed2bfcdfcca0c0e91dd9394d91e47ebc5ab4bb8d18251b448b831",
+      "pair.pt": "6ad5dd010ece8abd4accadcc5468f0adf43aa7fcfd851edbc10d39a58b85a2a9",
+      "pre17.pt": "321afac0947016b17ecfd33465b6882d2e4de3a714ece41024d76bfa2995f192",
+      "pre9.pt": "713ee4327632718b1111780d2350fc4d0e5a95667ce8828e819b3267b269b646",
+      "snapshot-100001150.pt": "c7361583df8a5a0c182e5b00b87e7ed4efe75eb6199e0d977843a0db5bfc53b7",
+      "snapshot-20002337.pt": "c22369b355ff1e9c6d67ac10c6f589c4bc9c6d12202c1e588be71269054f1bff",
+      "snapshot-40001627.pt": "15bc54ebcdf0dcbbc03608b6e884a83c7e2f2ef713d0f9e3331db7634c6842fd",
+      "snapshot-60002295.pt": "562c0f4b2a7abf8ed07fc8c33f09617f85a8d9e458c0421cdd10551c1d656e85",
+      "snapshot-80000324.pt": "740e1cd6cde0b8fe17908d94a1b7e310d0e75b55232a929969e1d7ae273cb4f0",
+      "transformer.pt": "9b5e52e536b22dda7549f81d2f520cce8a0a370969afb7844e1fe9d67ff1bbd0"
+    },
+    "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.6-research/V36-PF12.zip"
+  },
+  {
+    "job": "PF13",
+    "seed": 2713,
+    "seen": 100002527,
+    "answers": 45869663,
+    "device": "Tesla V100-SXM2-16GB",
+    "arms": [
+      "late",
+      "transformer",
+      "pre9",
+      "pre17",
+      "base"
+    ],
+    "name": "V36-PF13.zip",
+    "bytes": 1190737859,
+    "sha256": "ddcc01cf45f46247bc23f0f6f774e8c7653d0f86dee1820c33d5c33226f28143",
+    "members": {
+      "base.pt": "a6eedfce5770e12af4a82ac10a37e3f6b389f79ab5195e92e612602267a0958f",
+      "late.pt": "afef9a8e99e2ffc5ac9864b04d4ba34afbb6d7e8fedaf39105dde840d39869b3",
+      "pair.pt": "4bf6b206681337cbf024d7448ea31dd273bf0644ceae686e452b9f7c65db5a58",
+      "pre17.pt": "f1a18d5016dd534d98305406e129d04c38865d20b17c7b79bb19363a9b63c8b0",
+      "pre9.pt": "aeff9606d9ca0a5b0a82be3f266b38482e603f5857d352901d0d7cf63a484ded",
+      "snapshot-100002527.pt": "e35208deab9be76a5c738f985f1a2f470cc0d6d24f628736c7fc4d868f618d95",
+      "snapshot-20002003.pt": "2e73614f0a4858797405e07a10081c31e48b9aea79ae70655068169f0c5619df",
+      "snapshot-40002223.pt": "58fa45d3c7963afd9fab063f9ebf81222ded0a51b42a613633217bf49059b6d9",
+      "snapshot-60001598.pt": "acef9fc118d1d4cb648151630ec001c0515a67a69bba8ad4d002f2e22e80b3e8",
+      "snapshot-80001441.pt": "384b9449398504d1f37212ce1f1174de391b6dbf3c14ee406a4180420f6de206",
+      "transformer.pt": "99589ae373ff93cd72b92fe32ce1b2802382e7256121cfc2d86675764a451a9b"
+    },
+    "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.6-research/V36-PF13.zip"
+  },
+  {
+    "job": "PM11",
+    "seed": 2711,
+    "seen": 100000756,
+    "answers": 45783985,
+    "device": "Tesla V100-SXM2-16GB",
+    "arms": [
+      "late",
+      "transformer",
+      "pre9",
+      "pre17",
+      "base"
+    ],
+    "name": "V36-PM11.zip",
+    "bytes": 1190630811,
+    "sha256": "55935123e5c94bbd4e9a4cc4326ff099eb1795981509f7f5b0218d4b517c61a3",
+    "members": {
+      "base.pt": "c6791ea18236fbb30b437d4d76554a44589002898800421cb93bbd8e14ea83b8",
+      "late.pt": "8b409c7b47adcaecd0527fdb6583429b318498d047a2a4a80187088ad0c70901",
+      "pair.pt": "4f1ef5e66df49318f089ec7cce7733701a3b66c5100e18b80f180039d07a8528",
+      "pre17.pt": "2dd687555ab5a6ef04cf2dd3d483306c13ce4feaebf412433da39d81fcdd51bd",
+      "pre9.pt": "34cd50c1982bf86e8fef2f7a8bfe839e191c0d8f7fb311700ca5204f8ad70e60",
+      "snapshot-100000756.pt": "e747358eb348041e23fff436a20539bf311db1d6ce9774fca90b68f8cb226353",
+      "snapshot-20001199.pt": "a3deff7e1563806d09f995e6379682a9dede5adce0234b7b180e0f12772f0e38",
+      "snapshot-40001264.pt": "09bd172d962edd1de110f0237151216278411097cef7aedf67a259e35226d635",
+      "snapshot-60002031.pt": "0f3bb582d8874cedc9f3f186f0b1baf43432e575ad87c48b061df71e88282c9c",
+      "snapshot-80002474.pt": "77d8ea940bd70bfcf1b2c33470ea3c18b44e841ccadbcc80ff68f5ce4139fe0f",
+      "transformer.pt": "67b3604a19f199f94ad049738d511d37045b875258f8cb412b74d57b4da4aefb"
+    },
+    "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.6-research/V36-PM11.zip"
+  },
+  {
+    "job": "PM12",
+    "seed": 2712,
+    "seen": 100001150,
+    "answers": 45725225,
+    "device": "Tesla V100-SXM2-16GB",
+    "arms": [
+      "late",
+      "transformer",
+      "pre9",
+      "pre17",
+      "base"
+    ],
+    "name": "V36-PM12.zip",
+    "bytes": 1191050201,
+    "sha256": "e201d2b492064a0198cb5d4c439aee3dee7399cf4a567d7a5ed0c94a740d7a7c",
+    "members": {
+      "base.pt": "a8d5c5bed8031e10f69913b8fbd4c2df11cb26e4b4b9a70b89b43311255d9eec",
+      "late.pt": "98ed13946353a6bb5cda8180ca6850c136c56620f38459533a884ed92760b42b",
+      "pair.pt": "830b87227f8f8cf6c470e197c9cdf6614fa892700049e9b5fd15e69cf2fdba18",
+      "pre17.pt": "53f9345f7247b6d1a3efe7f6747954e97cfb6d5987c17d7cde89be3a94a0a900",
+      "pre9.pt": "02c3894dc8537f687de4e18b98bed6e16c284f4e2899a9d38c28cb5d5db883cb",
+      "snapshot-100001150.pt": "e9d0d44e6639f67ef0054a1e7457aa0ce0e84d27e51d7cf8d2ef97b77c6566e7",
+      "snapshot-20002337.pt": "14676b7f4d04fd24c1ef25baf8b09f80578ea6d53a0c58bdc4c3699fc323a256",
+      "snapshot-40001627.pt": "50fb7f13ea18e3b1cdd4477098c2d0165018e4c5bd29e686919ae074270d5777",
+      "snapshot-60002295.pt": "8acff391e545b06b7dd9be1655d10b28563d8f35d4ad4ceb2e3973ca58f389a9",
+      "snapshot-80000324.pt": "7a7a1fd37c074f801e929a96d2f15566cc974b8ac3709809e43a377643ea66b9",
+      "transformer.pt": "d6f3ef65bb555811b663683be7954036655df0630480eb856f2f9038f7dcee57"
+    },
+    "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.6-research/V36-PM12.zip"
+  },
+  {
+    "job": "PM13",
+    "seed": 2713,
+    "seen": 100002527,
+    "answers": 45869663,
+    "device": "Tesla V100-SXM2-16GB",
+    "arms": [
+      "late",
+      "transformer",
+      "pre9",
+      "pre17",
+      "base"
+    ],
+    "name": "V36-PM13.zip",
+    "bytes": 1190716611,
+    "sha256": "89c207fa450fbba2a9303c08e4143e18f1562d7849d61444e958fa655e02d816",
+    "members": {
+      "base.pt": "90e3b9e0f079df13385979940e9400af5f69cf81df881de827a817cb1b5b0597",
+      "late.pt": "1b258b598e4a939c84defa991b257ee78ea0129b0faefa8701838a53cb0d3233",
+      "pair.pt": "508c8750ec2e228c9ddc3e7e1700d1697a90a107cc91f0ba65ed53c46127d378",
+      "pre17.pt": "f6402ad42e6dfe804b4cb3be06b5f0f55164fbf53f37fc61fd33504d97f1f779",
+      "pre9.pt": "d514e5acbd9b50bab168f267695cdf5dcd146eae4c7795cc0be18b8311f14415",
+      "snapshot-100002527.pt": "e22e36c30cbc3169a15152d85466e085176c66e9693f816e622a09846ce5e0e4",
+      "snapshot-20002003.pt": "663f1f18b784139241b9c50ceba2dc1e99366e44ac5eeca15d5c2fbbce29e5b2",
+      "snapshot-40002223.pt": "2096f6045922232ddd1bbb3214b4d27f2f451141a9aa430df95434194e02b869",
+      "snapshot-60001598.pt": "1886e2d68da48934dc4b09b4fea5ca137c465b431c18cdc542407f8433c3d80c",
+      "snapshot-80001441.pt": "9fcba4947e7c4c15c8d8e453b0dcdef3f696b6696238cad3366c2100bc3d97f0",
+      "transformer.pt": "6aad9b0b6cd5bc6cff17db90bbe3c9d5d560d4c3dac9c248679d239b9a39cda0"
+    },
+    "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.6-research/V36-PM13.zip"
+  },
+  {
+    "job": "PA11",
+    "seed": 2711,
+    "seen": 100000756,
+    "answers": 45783985,
+    "device": "Tesla V100-SXM2-16GB",
+    "arms": [
+      "late",
+      "transformer",
+      "pre9",
+      "pre17",
+      "base"
+    ],
+    "name": "V36-PA11.zip",
+    "bytes": 1190768851,
+    "sha256": "b1a8c4d1fab5cf0e2ff23b4cf51ad31977815a09b5d5c5bf54f20beb6f6b36de",
+    "members": {
+      "base.pt": "b261f28887834bf709513d5d83128c34ce1d7336e5770f7d93de1082e645aead",
+      "late.pt": "9451bac9506b97564e94cb6d7cfa90fff6474c73cdcec7d0ff29db18e01df330",
+      "pair.pt": "3ee6c58863084bc9f6a5737595253159df7588c130e623438fcf03310b7c4bb3",
+      "pre17.pt": "4c8fa11d4da03bef30fb8571f509274a1df9ca6955719e75164cdf5f323238e5",
+      "pre9.pt": "d8016abe01be654c71d0b7becb3b267ab8cdd310e31c465ae47158808b33ab91",
+      "snapshot-100000756.pt": "1cba8ca396d08733c2ba0bd85b44335de59ff67a2a0ff44c09c11d73f4947756",
+      "snapshot-20001199.pt": "e888ea009fcbc56baf51fbf870902e7908d04927fc9d44c12ecbf93fa6217b3c",
+      "snapshot-40001264.pt": "4c7a66dfd8186fceefb5d7f89b17f9498a315f353987dc9210365570c8ff64f3",
+      "snapshot-60002031.pt": "fa357e2f351f0d43ef90cf85cb1bfa5a7ad537920dc50710c648108efc6a7493",
+      "snapshot-80002474.pt": "4ed5d89b8886e208f637d406d81250e2c42d531d89168c0892cf1c551ef1a10b",
+      "transformer.pt": "dc740d4d2b4b4462bb8043c56bbf30450511c8325139cee467ec4bcad2b4749a"
+    },
+    "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.6-research/V36-PA11.zip"
+  },
+  {
+    "job": "PA12",
+    "seed": 2712,
+    "seen": 100001150,
+    "answers": 45725225,
+    "device": "Tesla V100-SXM2-16GB",
+    "arms": [
+      "late",
+      "transformer",
+      "pre9",
+      "pre17",
+      "base"
+    ],
+    "name": "V36-PA12.zip",
+    "bytes": 1191052514,
+    "sha256": "9caa2d67185ceea57bcdc4c38f95508f54a754eb8bcacea1ad811897fdf9fe3e",
+    "members": {
+      "base.pt": "d1fd9e5aafd9c25804f4be5100e1e2366126812890e188fc5ad949da18daf6ea",
+      "late.pt": "8968df350dd17c305838867e4706e4f557fd9f5338c376453441fa2cda007f60",
+      "pair.pt": "12b4d6114714d3015629c2eaadfc3ed0a23aeb46f806ff7cc48674af9bef82b8",
+      "pre17.pt": "d12d312403d471f2e9c554805eaa5898276ec088271c4f7cf05433859cf268f1",
+      "pre9.pt": "65047e940a820ab76319ffbfad7caf83fb4634e24c0193064d3ed86b609446fe",
+      "snapshot-100001150.pt": "d6b6461498454fcf4970586a572b701ee39986efdb84a5afdf366819bfeda908",
+      "snapshot-20002337.pt": "4005b30018947dde7e4683f7c64a5a68bcf627d00f39eea260ad7b7dc6c2986a",
+      "snapshot-40001627.pt": "2ce07a9575123d9d8ed49cd3c55cf6078df473015e6df9158b8c109b42a00850",
+      "snapshot-60002295.pt": "a04351aa954737f73db198ab7b1f296cad879f0ed32607f11fb96263935610d2",
+      "snapshot-80000324.pt": "2b19d9879db22c50d36e5baa8f27890dba2db566401fa37953b24e49dfa3f9fe",
+      "transformer.pt": "86d4c466e2654160c4c4f616fdf959ce16c2468099a486dd44c171f32d46fe47"
+    },
+    "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.6-research/V36-PA12.zip"
+  },
+  {
+    "job": "PA13",
+    "seed": 2713,
+    "seen": 100002527,
+    "answers": 45869663,
+    "device": "Tesla V100-SXM2-16GB",
+    "arms": [
+      "late",
+      "transformer",
+      "pre9",
+      "pre17",
+      "base"
+    ],
+    "name": "V36-PA13.zip",
+    "bytes": 1190657390,
+    "sha256": "0258454406f1764cbb713fe9edee343fb29e3ddea4b043583a565eb56b2d4fc6",
+    "members": {
+      "base.pt": "bb30483d46944781fa4941c0984bc0fd3b5c1c8ad0501c997945b99d90690311",
+      "late.pt": "8af75b9384dbd6e02ef29bf395059505ec532588c9d9700a9d7cc5017ac1662f",
+      "pair.pt": "cdad70eb0b444013f14ad57d44cfd1edc0b53dec61050e6b408830736dee65e3",
+      "pre17.pt": "a9a26c6ba24923e2bc24de4a9ab1b702754ebff8dd563f9254065ffc77a742f9",
+      "pre9.pt": "c1865b5cf783db996ac262f6700981d52c4939e011a06520f321703cfff78077",
+      "snapshot-100002527.pt": "d2b905cf1b1af3e0ae60071d21931273855754bd006140a844591be950c7b984",
+      "snapshot-20002003.pt": "22cae0f7c451837c46390cd26bb425c1abaebbee4569bb58035928c4b5def6c2",
+      "snapshot-40002223.pt": "fe0d1f2350f9ad3a3449cd67ce94d09f6ee75ba209f6932ca6ef098632ea3be7",
+      "snapshot-60001598.pt": "bbe5e1876983a8d690a5bf67ebcc9b6a7aeb33a5e5bd7d95d9c9f9a35507d4aa",
+      "snapshot-80001441.pt": "fc27bfbce945772846c740a7d846b520b5ad15117cc6f97272c3c39181258c36",
+      "transformer.pt": "b6337f437e20fec9239bbe71894c8ad792e026f920eec512bfba5ee8f3924ac4"
+    },
+    "url": "https://github.com/xingzihai/LateBind/releases/download/coder-v3.6-research/V36-PA13.zip"
+  }
+]

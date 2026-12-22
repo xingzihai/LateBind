@@ -1,0 +1,250 @@
+{
+  "late": {
+    "xy": {
+      "n": 64,
+      "correct": 0,
+      "eos": 63,
+      "valid": 56,
+      "zip_text": 18,
+      "zip_ast": 18,
+      "nums_slice": 1,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 5
+    },
+    "xz": {
+      "n": 64,
+      "correct": 1,
+      "eos": 63,
+      "valid": 46,
+      "zip_text": 2,
+      "zip_ast": 1,
+      "nums_slice": 0,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 1
+    },
+    "uy": {
+      "n": 64,
+      "correct": 0,
+      "eos": 52,
+      "valid": 34,
+      "zip_text": 3,
+      "zip_ast": 2,
+      "nums_slice": 0,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 1
+    },
+    "uz": {
+      "n": 64,
+      "correct": 0,
+      "eos": 60,
+      "valid": 40,
+      "zip_text": 1,
+      "zip_ast": 1,
+      "nums_slice": 0,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 0
+    },
+    "inline": {
+      "n": 64,
+      "correct": 4,
+      "eos": 63,
+      "valid": 61,
+      "zip_text": 0,
+      "zip_ast": 0,
+      "nums_slice": 0,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 2
+    }
+  },
+  "transformer": {
+    "xy": {
+      "n": 64,
+      "correct": 2,
+      "eos": 64,
+      "valid": 57,
+      "zip_text": 21,
+      "zip_ast": 16,
+      "nums_slice": 16,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 4
+    },
+    "xz": {
+      "n": 64,
+      "correct": 6,
+      "eos": 64,
+      "valid": 63,
+      "zip_text": 0,
+      "zip_ast": 0,
+      "nums_slice": 0,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 17
+    },
+    "uy": {
+      "n": 64,
+      "correct": 0,
+      "eos": 64,
+      "valid": 60,
+      "zip_text": 8,
+      "zip_ast": 8,
+      "nums_slice": 8,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 7
+    },
+    "uz": {
+      "n": 64,
+      "correct": 0,
+      "eos": 64,
+      "valid": 55,
+      "zip_text": 0,
+      "zip_ast": 0,
+      "nums_slice": 0,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 10
+    },
+    "inline": {
+      "n": 64,
+      "correct": 8,
+      "eos": 64,
+      "valid": 57,
+      "zip_text": 0,
+      "zip_ast": 0,
+      "nums_slice": 0,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 8
+    }
+  },
+  "base": {
+    "xy": {
+      "n": 64,
+      "correct": 4,
+      "eos": 64,
+      "valid": 59,
+      "zip_text": 23,
+      "zip_ast": 22,
+      "nums_slice": 19,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 8
+    },
+    "xz": {
+      "n": 64,
+      "correct": 1,
+      "eos": 62,
+      "valid": 56,
+      "zip_text": 0,
+      "zip_ast": 0,
+      "nums_slice": 0,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 4
+    },
+    "uy": {
+      "n": 64,
+      "correct": 0,
+      "eos": 62,
+      "valid": 58,
+      "zip_text": 2,
+      "zip_ast": 2,
+      "nums_slice": 2,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 0
+    },
+    "uz": {
+      "n": 64,
+      "correct": 0,
+      "eos": 62,
+      "valid": 57,
+      "zip_text": 1,
+      "zip_ast": 0,
+      "nums_slice": 0,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 6
+    },
+    "inline": {
+      "n": 64,
+      "correct": 6,
+      "eos": 64,
+      "valid": 64,
+      "zip_text": 0,
+      "zip_ast": 0,
+      "nums_slice": 0,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 15
+    }
+  },
+  "noloss": {
+    "xy": {
+      "n": 64,
+      "correct": 0,
+      "eos": 64,
+      "valid": 60,
+      "zip_text": 17,
+      "zip_ast": 16,
+      "nums_slice": 16,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 15
+    },
+    "xz": {
+      "n": 64,
+      "correct": 1,
+      "eos": 64,
+      "valid": 61,
+      "zip_text": 1,
+      "zip_ast": 0,
+      "nums_slice": 0,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 7
+    },
+    "uy": {
+      "n": 64,
+      "correct": 0,
+      "eos": 64,
+      "valid": 60,
+      "zip_text": 12,
+      "zip_ast": 12,
+      "nums_slice": 12,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 8
+    },
+    "uz": {
+      "n": 64,
+      "correct": 0,
+      "eos": 64,
+      "valid": 61,
+      "zip_text": 0,
+      "zip_ast": 0,
+      "nums_slice": 0,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 9
+    },
+    "inline": {
+      "n": 64,
+      "correct": 5,
+      "eos": 64,
+      "valid": 63,
+      "zip_text": 0,
+      "zip_ast": 0,
+      "nums_slice": 0,
+      "pairs": 32,
+      "both": 0,
+      "unchanged": 16
+    }
+  }
+}

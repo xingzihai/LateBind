@@ -1,0 +1,23 @@
+{
+  "steps": 26536,
+  "seen": 100002527,
+  "supervised": 45869663,
+  "pair_seconds": 1803.6081473240774,
+  "pair_progress_tokens_s": 55445.81684684043,
+  "process_peak_MiB": 1223.642578125,
+  "buckets": 19,
+  "fallback": 0,
+  "sha256": {
+    "S.pt": "19f924382c1885e15e8ce6bc26596be04dd1f39f38ef95e83aa9fd1a6af0539c",
+    "Taux.pt": "06fba44483ea76cb3062fa1601bd2b205906538cc75d857d3daeca4ed8736cc7",
+    "base.pt": "a6eedfce5770e12af4a82ac10a37e3f6b389f79ab5195e92e612602267a0958f",
+    "late.pt": "afef9a8e99e2ffc5ac9864b04d4ba34afbb6d7e8fedaf39105dde840d39869b3",
+    "pair.pt": "19a9093cf539ffadb2978364986ba9e4040f06ec840a6258dfe46404c97448be",
+    "snapshot-100002527.pt": "62b621a80a0763b06938f7e14488e88f4cfd8d46acc0a876812de95a46009af8",
+    "snapshot-20002003.pt": "d1f8d35876400bef05ea7d14fcb1b8b29c295ec0bf0a4479f2f804d5006639d3",
+    "snapshot-40002223.pt": "9e9ddc590c52c1f08dd287037de62d36ad16c3169177126df2c87d5e86ddb078",
+    "snapshot-60001598.pt": "a8d7778462ddaaaf148def518fe3bfcb19cdc77904181e769474e3ab8ec3ddf6",
+    "snapshot-80001441.pt": "ecc23f283a27a924c268ae01962b7a04b631c048d9c22f796f175a1c3655cd5c",
+    "transformer.pt": "99589ae373ff93cd72b92fe32ce1b2802382e7256121cfc2d86675764a451a9b"
+  }
+}
