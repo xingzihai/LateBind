@@ -1,0 +1,19 @@
+{
+  "causal": true,
+  "grad": {
+    "attention-mean": 3.1736417230064454e-09,
+    "attention-next": 5.029380523158267e-10,
+    "multi-mean": 2.664082449311121e-07,
+    "multi-next": 2.7965518907847657e-07,
+    "read-mean": 5.542393083713826e-09,
+    "read-next": 4.843172606706579e-09
+  },
+  "labels": 128,
+  "padding": true,
+  "resume_step2": [
+    "9ca24fb3d585c630d7d2cd9ccd875b620111b5e78cf3df2d2ae3a94c85395f95",
+    "a4c0ed1d2fa7ade6c5414f746c0efad5804d4a4ffeefc86a644a962c1cc6adad",
+    "fface760979fc201915916096ed6df81ea3479e196e0c2374f7a9bc8e0864ae5"
+  ],
+  "scorer": true
+}
