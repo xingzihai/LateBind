@@ -1,0 +1,407 @@
+{
+  "P0-H": {
+    "answers": 39,
+    "answers_hash": "e460231e214015d7babdf0f5b549ddec01de3393aa243526b5038e756c7f7a8b",
+    "counts_hash": "6a2337e940a44399947300f61e5a51c57644a3a1a18faec3fb668d1c055fa1f6",
+    "facts": 1200,
+    "layout_hash": "4c8567864aa74358f83caf2265fcc4d6b5d565f2b73cdfff0af7d68a93ec5e30",
+    "names": 32,
+    "positions": {
+      "13": 2728,
+      "20": 1368,
+      "29": 1364,
+      "36": 2732
+    },
+    "questions": 8192,
+    "texts": 4096,
+    "untrained": []
+  },
+  "P1-H": {
+    "answers": 39,
+    "answers_hash": "e460231e214015d7babdf0f5b549ddec01de3393aa243526b5038e756c7f7a8b",
+    "counts_hash": "6a2337e940a44399947300f61e5a51c57644a3a1a18faec3fb668d1c055fa1f6",
+    "facts": 1206,
+    "layout_hash": "4c8567864aa74358f83caf2265fcc4d6b5d565f2b73cdfff0af7d68a93ec5e30",
+    "names": 32,
+    "positions": {
+      "13": 2728,
+      "20": 1368,
+      "29": 1364,
+      "36": 2732
+    },
+    "questions": 8192,
+    "texts": 4096,
+    "untrained": []
+  },
+  "P2-H": {
+    "answers": 39,
+    "answers_hash": "e460231e214015d7babdf0f5b549ddec01de3393aa243526b5038e756c7f7a8b",
+    "counts_hash": "6a2337e940a44399947300f61e5a51c57644a3a1a18faec3fb668d1c055fa1f6",
+    "facts": 1207,
+    "layout_hash": "4c8567864aa74358f83caf2265fcc4d6b5d565f2b73cdfff0af7d68a93ec5e30",
+    "names": 32,
+    "positions": {
+      "13": 2728,
+      "20": 1368,
+      "29": 1364,
+      "36": 2732
+    },
+    "questions": 8192,
+    "texts": 4096,
+    "untrained": []
+  },
+  "P3-H": {
+    "answers": 39,
+    "answers_hash": "e460231e214015d7babdf0f5b549ddec01de3393aa243526b5038e756c7f7a8b",
+    "counts_hash": "6a2337e940a44399947300f61e5a51c57644a3a1a18faec3fb668d1c055fa1f6",
+    "facts": 1207,
+    "layout_hash": "4c8567864aa74358f83caf2265fcc4d6b5d565f2b73cdfff0af7d68a93ec5e30",
+    "names": 32,
+    "positions": {
+      "13": 2728,
+      "20": 1368,
+      "29": 1364,
+      "36": 2732
+    },
+    "questions": 8192,
+    "texts": 4096,
+    "untrained": []
+  },
+  "city_coverage": 39,
+  "confirm-diff": {
+    "answers": 39,
+    "answers_hash": "07358b00deb5a26e70f5b78ac038181361ae67ae95075bd09a41c406517321cc",
+    "counts_hash": "be702ce81c63bdaaa1fb6527885751673f382d9c888f99428648f4478d27046b",
+    "facts": 506,
+    "layout_hash": "eae99ac0c870a3eec9e54b16fa74be472fb4cecefb2ddd61f13c23c785a3f050",
+    "names": 16,
+    "positions": {
+      "13": 680,
+      "20": 344,
+      "29": 340,
+      "36": 684
+    },
+    "questions": 2048,
+    "texts": 1024,
+    "untrained": []
+  },
+  "confirm-first": {
+    "answers": 39,
+    "answers_hash": "07358b00deb5a26e70f5b78ac038181361ae67ae95075bd09a41c406517321cc",
+    "counts_hash": "be702ce81c63bdaaa1fb6527885751673f382d9c888f99428648f4478d27046b",
+    "facts": 530,
+    "layout_hash": "eae99ac0c870a3eec9e54b16fa74be472fb4cecefb2ddd61f13c23c785a3f050",
+    "names": 16,
+    "positions": {
+      "13": 680,
+      "20": 344,
+      "29": 340,
+      "36": 684
+    },
+    "questions": 2048,
+    "texts": 1024,
+    "untrained": []
+  },
+  "confirm-last": {
+    "answers": 39,
+    "answers_hash": "07358b00deb5a26e70f5b78ac038181361ae67ae95075bd09a41c406517321cc",
+    "counts_hash": "be702ce81c63bdaaa1fb6527885751673f382d9c888f99428648f4478d27046b",
+    "facts": 516,
+    "layout_hash": "eae99ac0c870a3eec9e54b16fa74be472fb4cecefb2ddd61f13c23c785a3f050",
+    "names": 16,
+    "positions": {
+      "13": 680,
+      "20": 344,
+      "29": 340,
+      "36": 684
+    },
+    "questions": 2048,
+    "texts": 1024,
+    "untrained": []
+  },
+  "confirm-mask": {
+    "answers": 39,
+    "answers_hash": "07358b00deb5a26e70f5b78ac038181361ae67ae95075bd09a41c406517321cc",
+    "counts_hash": "6c7b6a3f2b027069ce6dc1379af40d4568af87e588ea0e16133e7b2eeafee75b",
+    "facts": 506,
+    "layout_hash": "eae99ac0c870a3eec9e54b16fa74be472fb4cecefb2ddd61f13c23c785a3f050",
+    "names": 16,
+    "positions": {
+      "13": 680,
+      "20": 344,
+      "29": 340,
+      "36": 684
+    },
+    "questions": 1024,
+    "texts": 1024,
+    "untrained": [
+      "人",
+      "某"
+    ]
+  },
+  "confirm-neutral": {
+    "answers": 39,
+    "answers_hash": "07358b00deb5a26e70f5b78ac038181361ae67ae95075bd09a41c406517321cc",
+    "counts_hash": "be702ce81c63bdaaa1fb6527885751673f382d9c888f99428648f4478d27046b",
+    "facts": 506,
+    "layout_hash": "eae99ac0c870a3eec9e54b16fa74be472fb4cecefb2ddd61f13c23c785a3f050",
+    "names": 16,
+    "positions": {
+      "13": 680,
+      "20": 344,
+      "29": 340,
+      "36": 684
+    },
+    "questions": 2048,
+    "texts": 1024,
+    "untrained": []
+  },
+  "confirm-rect3": {
+    "answers": 39,
+    "answers_hash": "6f672168e45634e49677feaee284a306c4a44f06c5a9b37227f6a487790139e5",
+    "counts_hash": "507d5bdef997b9de642467600901a6238cba6e1e5a5c389a5dc4f9e211dfec40",
+    "facts": 584,
+    "layout_hash": "1f39873c0e219de09b30cb919aa2151579a6cb4e801efec6c2ac21e49fb1edb9",
+    "names": 16,
+    "positions": {
+      "13": 680,
+      "20": 344,
+      "29": 340,
+      "36": 684,
+      "52": 1024
+    },
+    "questions": 3072,
+    "texts": 1024,
+    "untrained": []
+  },
+  "confirm-rect4": {
+    "answers": 39,
+    "answers_hash": "b5d63853ac5922e22540bec0ad12256ff241de31aa1139615bac7b3ecd80ec82",
+    "counts_hash": "8f87e9671d68cf8b600df221f082414a2bd3f17bb3710081262bf09f829e9868",
+    "facts": 603,
+    "layout_hash": "5121c726c0b51c65f8fb673de4f54522a485d376becda788a78945d6b372b868",
+    "names": 16,
+    "positions": {
+      "13": 680,
+      "20": 344,
+      "29": 340,
+      "36": 684,
+      "45": 340,
+      "52": 684,
+      "68": 1024
+    },
+    "questions": 4096,
+    "texts": 1024,
+    "untrained": []
+  },
+  "confirm-reverse": {
+    "answers": 39,
+    "answers_hash": "07358b00deb5a26e70f5b78ac038181361ae67ae95075bd09a41c406517321cc",
+    "counts_hash": "be702ce81c63bdaaa1fb6527885751673f382d9c888f99428648f4478d27046b",
+    "facts": 506,
+    "layout_hash": "cc144c1c76abf2fe399698c67e7e6f7806dd8925f5bd545540660df8e5fc984e",
+    "names": 16,
+    "positions": {
+      "5": 680,
+      "12": 344,
+      "21": 340,
+      "28": 684
+    },
+    "questions": 2048,
+    "texts": 1024,
+    "untrained": []
+  },
+  "confirm-seen": {
+    "answers": 39,
+    "answers_hash": "07358b00deb5a26e70f5b78ac038181361ae67ae95075bd09a41c406517321cc",
+    "counts_hash": "be702ce81c63bdaaa1fb6527885751673f382d9c888f99428648f4478d27046b",
+    "facts": 704,
+    "layout_hash": "eae99ac0c870a3eec9e54b16fa74be472fb4cecefb2ddd61f13c23c785a3f050",
+    "names": 32,
+    "positions": {
+      "13": 680,
+      "20": 344,
+      "29": 340,
+      "36": 684
+    },
+    "questions": 2048,
+    "texts": 1024,
+    "untrained": []
+  },
+  "dev-diff": {
+    "answers": 39,
+    "answers_hash": "871a4a488ac99be458c1d03f829ea428dccc5936403e70306aedf02209337cc3",
+    "counts_hash": "1b9fcddb7612483a4956ce215fac91c61520a497a188848779f8daacf8b4fbab",
+    "facts": 516,
+    "layout_hash": "eae99ac0c870a3eec9e54b16fa74be472fb4cecefb2ddd61f13c23c785a3f050",
+    "names": 16,
+    "positions": {
+      "13": 680,
+      "20": 344,
+      "29": 340,
+      "36": 684
+    },
+    "questions": 2048,
+    "texts": 1024,
+    "untrained": []
+  },
+  "dev-first": {
+    "answers": 39,
+    "answers_hash": "871a4a488ac99be458c1d03f829ea428dccc5936403e70306aedf02209337cc3",
+    "counts_hash": "1b9fcddb7612483a4956ce215fac91c61520a497a188848779f8daacf8b4fbab",
+    "facts": 530,
+    "layout_hash": "eae99ac0c870a3eec9e54b16fa74be472fb4cecefb2ddd61f13c23c785a3f050",
+    "names": 16,
+    "positions": {
+      "13": 680,
+      "20": 344,
+      "29": 340,
+      "36": 684
+    },
+    "questions": 2048,
+    "texts": 1024,
+    "untrained": []
+  },
+  "dev-last": {
+    "answers": 39,
+    "answers_hash": "871a4a488ac99be458c1d03f829ea428dccc5936403e70306aedf02209337cc3",
+    "counts_hash": "1b9fcddb7612483a4956ce215fac91c61520a497a188848779f8daacf8b4fbab",
+    "facts": 508,
+    "layout_hash": "eae99ac0c870a3eec9e54b16fa74be472fb4cecefb2ddd61f13c23c785a3f050",
+    "names": 16,
+    "positions": {
+      "13": 680,
+      "20": 344,
+      "29": 340,
+      "36": 684
+    },
+    "questions": 2048,
+    "texts": 1024,
+    "untrained": []
+  },
+  "dev-mask": {
+    "answers": 39,
+    "answers_hash": "871a4a488ac99be458c1d03f829ea428dccc5936403e70306aedf02209337cc3",
+    "counts_hash": "748be58a6a0809e7e320c61364931bdfb7a50f914fc981084f0fbf27cb607014",
+    "facts": 516,
+    "layout_hash": "eae99ac0c870a3eec9e54b16fa74be472fb4cecefb2ddd61f13c23c785a3f050",
+    "names": 16,
+    "positions": {
+      "13": 680,
+      "20": 344,
+      "29": 340,
+      "36": 684
+    },
+    "questions": 1024,
+    "texts": 1024,
+    "untrained": [
+      "人",
+      "某"
+    ]
+  },
+  "dev-neutral": {
+    "answers": 39,
+    "answers_hash": "871a4a488ac99be458c1d03f829ea428dccc5936403e70306aedf02209337cc3",
+    "counts_hash": "1b9fcddb7612483a4956ce215fac91c61520a497a188848779f8daacf8b4fbab",
+    "facts": 516,
+    "layout_hash": "eae99ac0c870a3eec9e54b16fa74be472fb4cecefb2ddd61f13c23c785a3f050",
+    "names": 16,
+    "positions": {
+      "13": 680,
+      "20": 344,
+      "29": 340,
+      "36": 684
+    },
+    "questions": 2048,
+    "texts": 1024,
+    "untrained": []
+  },
+  "dev-rect3": {
+    "answers": 39,
+    "answers_hash": "7ebaed99e945649005f69f3afc14034e29db0ad9755bff879a7882549eb69a7b",
+    "counts_hash": "756bdc57f5d2858faea527cdaa980d828653b525a24df9ec20ed03335c16bdbe",
+    "facts": 567,
+    "layout_hash": "1f39873c0e219de09b30cb919aa2151579a6cb4e801efec6c2ac21e49fb1edb9",
+    "names": 16,
+    "positions": {
+      "13": 680,
+      "20": 344,
+      "29": 340,
+      "36": 684,
+      "52": 1024
+    },
+    "questions": 3072,
+    "texts": 1024,
+    "untrained": []
+  },
+  "dev-rect4": {
+    "answers": 39,
+    "answers_hash": "67f1180e73f540eccea52902c1536d9ef1a08e9417700affb961dc6a47ad950d",
+    "counts_hash": "7829f5464819388e00a4f097e985ec7a6e5a9d692c4539f57527538eb7701c40",
+    "facts": 599,
+    "layout_hash": "5121c726c0b51c65f8fb673de4f54522a485d376becda788a78945d6b372b868",
+    "names": 16,
+    "positions": {
+      "13": 680,
+      "20": 344,
+      "29": 340,
+      "36": 684,
+      "45": 340,
+      "52": 684,
+      "68": 1024
+    },
+    "questions": 4096,
+    "texts": 1024,
+    "untrained": []
+  },
+  "dev-reverse": {
+    "answers": 39,
+    "answers_hash": "871a4a488ac99be458c1d03f829ea428dccc5936403e70306aedf02209337cc3",
+    "counts_hash": "1b9fcddb7612483a4956ce215fac91c61520a497a188848779f8daacf8b4fbab",
+    "facts": 516,
+    "layout_hash": "cc144c1c76abf2fe399698c67e7e6f7806dd8925f5bd545540660df8e5fc984e",
+    "names": 16,
+    "positions": {
+      "5": 680,
+      "12": 344,
+      "21": 340,
+      "28": 684
+    },
+    "questions": 2048,
+    "texts": 1024,
+    "untrained": []
+  },
+  "dev-seen": {
+    "answers": 39,
+    "answers_hash": "871a4a488ac99be458c1d03f829ea428dccc5936403e70306aedf02209337cc3",
+    "counts_hash": "1b9fcddb7612483a4956ce215fac91c61520a497a188848779f8daacf8b4fbab",
+    "facts": 734,
+    "layout_hash": "eae99ac0c870a3eec9e54b16fa74be472fb4cecefb2ddd61f13c23c785a3f050",
+    "names": 32,
+    "positions": {
+      "13": 680,
+      "20": 344,
+      "29": 340,
+      "36": 684
+    },
+    "questions": 2048,
+    "texts": 1024,
+    "untrained": []
+  },
+  "old": {
+    "overlap": {
+      "confirm": 3,
+      "dev": 4,
+      "train": 19
+    },
+    "rect4": [
+      117,
+      510,
+      0,
+      55,
+      0,
+      0
+    ],
+    "total": 682
+  }
+}
