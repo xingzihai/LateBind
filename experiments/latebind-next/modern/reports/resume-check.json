@@ -1,0 +1,8 @@
+{
+  "identical_arrays": 150,
+  "identical_training_metrics": true,
+  "interrupted_at": 1,
+  "mode": "read",
+  "peak": 0.0003,
+  "steps": 2
+}

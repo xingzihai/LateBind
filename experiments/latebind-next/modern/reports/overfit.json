@@ -1,0 +1,30 @@
+[
+  {
+    "before_update_nll": 9.075702330645393,
+    "end_after_gold": 8,
+    "examples": 8,
+    "free_correct": 0,
+    "step": 1
+  },
+  {
+    "before_update_nll": 2.708693840924431,
+    "end_after_gold": 8,
+    "examples": 8,
+    "free_correct": 6,
+    "step": 10
+  },
+  {
+    "before_update_nll": 0.4490598567268428,
+    "end_after_gold": 8,
+    "examples": 8,
+    "free_correct": 8,
+    "step": 20
+  },
+  {
+    "before_update_nll": 0.0366420721196953,
+    "end_after_gold": 8,
+    "examples": 8,
+    "free_correct": 8,
+    "step": 30
+  }
+]
