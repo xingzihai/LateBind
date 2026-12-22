@@ -1,0 +1,22 @@
+{
+  "steps": 26536,
+  "seen": 100000802,
+  "scope": 0,
+  "answers": 45826914,
+  "seconds": 1838.6898654134711,
+  "peak_MiB": 1245.9287109375,
+  "fallback": 0,
+  "sha256": {
+    "S.pt": "2fe4596ccb23845ac893843a9773f6dd3add3e31f2a8045ddaea9d458f51cbbc",
+    "Taux.pt": "e69d85dd9c781860c78c088493c8950de6cc1bb8ef51660c29ad5b243809cdbc",
+    "base.pt": "cb0261f4aa2cb35faac5afe4f4509e58e89d9460cd19457fca873b1813634e37",
+    "pair.pt": "947f4811c135f12d8f9b59c7ed6bc7d157a30723e30b1f3cee275b94e66a84fe",
+    "shuffle.pt": "941cf61745c8d4a708b3902c2dd2e5da7a0137433323709ffcf904d5704a23e0",
+    "snapshot-100000802.pt": "90b917c5848f02725ff0a2b565a63223b56dd71bad0b1409d21d679aea3570ec",
+    "snapshot-20003727.pt": "7cf3f2d5cad35fe9b5a63b39a7e1c0ac41503528e8c1ed433706a355583ec6a9",
+    "snapshot-40003527.pt": "0e528e5b5e446e76cabe8f6e8b50da74fe1c7b4aeb2bf5f3257e57aed253ac98",
+    "snapshot-60000906.pt": "c56d9d01ea864092e756c499710e3a83cb3ca564cb2e0d71667ca2f1b3beb913",
+    "snapshot-80002132.pt": "26276c7227cf648674d6aad9617ca4fe1c43b0c7908e57eef04f7133df689315",
+    "transformer.pt": "d939f16cfec0b44b0e42178c9c4f9f65fbb8f59cf972f1d1033afe6a884171fb"
+  }
+}

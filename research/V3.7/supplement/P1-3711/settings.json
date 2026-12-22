@@ -1,0 +1,52 @@
+{
+  "phase": "P1",
+  "seed": 3711,
+  "arms": [
+    "transformer",
+    "Taux",
+    "shuffle",
+    "base",
+    "S"
+  ],
+  "shuffle": {
+    "seed": 37107,
+    "n": 199442,
+    "changed": {
+      "row": 199234,
+      "return": 127004,
+      "operation": 120033,
+      "comparison": 127636,
+      "number1": 175259,
+      "number2": 175590,
+      "number3": 128139,
+      "argument1": 5209,
+      "argument2": 18420
+    },
+    "sha256": "c9ccbe9ded225eafa911087486e5347a2732181e0e4e2bc03893ad858e854ae8"
+  },
+  "params": 7137920,
+  "tokens": 100000000,
+  "pack": "a35cd463cf830dc472ff4811ecee2da0a92306b73e7dcb016d2ae3bae6cb01d8",
+  "scope": null,
+  "precision": "amp",
+  "lr": 0.00065,
+  "aux": 0.2,
+  "version": 0.2,
+  "torch": "2.12.1+cu126",
+  "hardware": "Tesla V100-SXM2-16GB",
+  "cuda": "12.6",
+  "code": {
+    "train37.py": "e609cfc0f6bbee8346e40d9f3dd1fe1b6d6a736180fc7c0d5e772f741b1c7a74",
+    "models37.py": "6462360079644650668e21984ee72b28e7938eefe38cf9c9a0bdf64b9c0a1dcd",
+    "stream37.py": "63f2f0cb640daa02074db064ff813a0bdabb350aeeb4e6c889d3b698259a5fa7",
+    "common.py": "14b85f1e15202b99e16344c61e6bf3c68177c3cd8b663e2d48c9e133d4a21cfa",
+    "graph37.py": "851f0238b26467a25f1a2ec512f45d0cdb366af604cecdfed97e28ac9b142620",
+    "plan34.py": "852928dd5e4c51e5ed28412295872eaa541c1dd4e91a5717c3585bf96c95d531",
+    "labels34.py": "221476bd375ab0d52e1034839fee53ed52478d8a654f43223afdd6faa830a6ad",
+    "pair.py": "cb6ed6e7ca62d29570ed0c10d5a838fd98f9b478982caed773d4c7c466a1179f",
+    "train36.py": "8ac7aa8fba5e461769c315bf1eec1626b05508e84f59b0207f54542080e194bd",
+    "binding32.py": "f77cc53351203afe3a1205f527d4e677aa5adfb8306277d760e234dbbe0163b4",
+    "model.py": "a9695f47739ca660b803acf06a93b5d6114896e98cf9caa44df9fd0c3f06c2cb",
+    "train.py": "5c451e95d225c6e0bb719c2af88978f813db88dd489f52382fbeaa67580a7067"
+  }
+}
