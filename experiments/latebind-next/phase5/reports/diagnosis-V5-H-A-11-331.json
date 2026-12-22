@@ -1,0 +1,39 @@
+{
+  "Gpositive": 127,
+  "all": 62,
+  "both": 124,
+  "changed": 124,
+  "changed_n": 128,
+  "docs": 128,
+  "em": 252,
+  "endpoint": 0,
+  "groups": 64,
+  "loss": 0.023380826225912366,
+  "lost": 0,
+  "lost_endpoint": 0,
+  "lost_other": 0,
+  "lost_person": 0,
+  "lost_punctuation": 0,
+  "lost_special": 0,
+  "lost_yesterday": 0,
+  "margin_quantiles": [
+    8.66985034942627,
+    23.447322845458984,
+    65.71826028823853
+  ],
+  "max_grad": {
+    "0W": 0.18988893926143646,
+    "7W": 0.003991346340626478,
+    "E": 0.6806974411010742,
+    "span": 0.0187426395714283
+  },
+  "n": "V5-H-A-11-331",
+  "other": 0,
+  "person": 4,
+  "punctuation": 0,
+  "questions": 256,
+  "rank": 124,
+  "rank_ties": 0,
+  "special": 0,
+  "yesterday": 0
+}
