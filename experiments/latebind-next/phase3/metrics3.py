@@ -2,7 +2,9 @@
 import numpy as np
 def events(actual,gold):
     assert actual.shape==gold.shape and actual.shape[1:]==(2,2,2)
-    ok=actual==gold
+    return outcomes(actual,actual==gold)
+
+def outcomes(actual,ok):
     return dict(em=ok,both=ok.all(3),person=ok.all(2),changed=actual[:,:,:,0]!=actual[:,:,:,1],
                 four=ok.all((2,3)))
 def checks():
