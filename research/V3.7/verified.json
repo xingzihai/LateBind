@@ -1,0 +1,14 @@
+{
+  "train": {
+    "positive": 12288,
+    "opposite_fails": 12288
+  },
+  "dev": {
+    "positive": 192,
+    "opposite_fails": 192
+  },
+  "confirm": {
+    "positive": 1536,
+    "opposite_fails": 1536
+  }
+}

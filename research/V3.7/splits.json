@@ -1,0 +1,95 @@
+{
+  "train": {
+    "rows": 16384,
+    "mothers": 2048,
+    "rejected": {
+      "behavior": 4556
+    },
+    "same_plan": {
+      "comp": 0,
+      "inline": 0,
+      "local": 2048
+    },
+    "unique": {
+      "text": 16384,
+      "prompt": 16384,
+      "ast": 4096,
+      "behavior": 4096
+    },
+    "overlap": {
+      "text": 0,
+      "prompt": 0,
+      "ast": 0,
+      "behavior": 0
+    },
+    "shortcuts_correct": {
+      "first": 8192,
+      "last": 8192,
+      "fixed_test": 8192,
+      "relation": 16384
+    },
+    "sha256": "9a35beb662b56fbaf133c707ed7b46b47f0695725a5c9cc0bbe21cfa5c23fa43"
+  },
+  "dev": {
+    "rows": 256,
+    "mothers": 32,
+    "rejected": {
+      "behavior": 1179
+    },
+    "same_plan": {
+      "comp": 0,
+      "inline": 0,
+      "local": 32
+    },
+    "unique": {
+      "text": 256,
+      "prompt": 256,
+      "ast": 64,
+      "behavior": 64
+    },
+    "overlap": {
+      "text": 0,
+      "prompt": 0,
+      "ast": 0,
+      "behavior": 0
+    },
+    "shortcuts_correct": {
+      "first": 128,
+      "last": 128,
+      "fixed_test": 128,
+      "relation": 256
+    },
+    "sha256": "68e4a34ffa3cdda8330fbbb5648388bd786728bb1a19b7241b9cebd18193a8b1"
+  },
+  "confirm": {
+    "rows": 2048,
+    "mothers": 256,
+    "rejected": {
+      "behavior": 3966
+    },
+    "same_plan": {
+      "comp": 0,
+      "inline": 0,
+      "local": 256
+    },
+    "unique": {
+      "text": 2048,
+      "prompt": 2048,
+      "ast": 512,
+      "behavior": 512
+    },
+    "overlap": {
+      "text": 0,
+      "prompt": 0,
+      "ast": 0,
+      "behavior": 0
+    },
+    "shortcuts_correct": {
+      "first": 1024,
+      "last": 1024,
+      "fixed_test": 1024,
+      "relation": 2048
+    },
+    "sha256": "26869212ebb7785ec7ba272a03963b52f360ce3b39520836c7807af809ce119a"
+  }
+}
