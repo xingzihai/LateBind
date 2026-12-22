@@ -1,0 +1,26 @@
+{
+  "attention-11": {
+    "identical": true,
+    "sha256": "dd0c69fd4461cda427e6d4575942496844fe40010146209c7eea14dd1865579a"
+  },
+  "attention-23": {
+    "identical": true,
+    "sha256": "69955100d349c9d6bc9543cc1f6290d4a092cd7d42812d607e051ea3961ed41b"
+  },
+  "attention-47": {
+    "identical": true,
+    "sha256": "5bca69bc0832c498f7cda3899cffa01810f892448f2b78a92528e5ce20c8faec"
+  },
+  "read-11": {
+    "identical": true,
+    "sha256": "77e43d3e0728ffe775cd91a2df15ab1384bae19594c8c9e513d85bf75c077c65"
+  },
+  "read-23": {
+    "identical": true,
+    "sha256": "aec1d5f9b1c83a0a20017b0f4924920d5802d4532533ac885eb428750d8f072a"
+  },
+  "read-47": {
+    "identical": true,
+    "sha256": "64f486a60d4e39f9db4d515ac27359094f37c5f4b49d191dae6e6a0221fb6fb8"
+  }
+}

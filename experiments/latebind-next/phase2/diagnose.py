@@ -3,7 +3,7 @@ import time,json,sys,collections
 from shortcuts import *
 from address import job,params,inputs,extract,objective,prepare,np
 from decode import load
-from common import digest,dump
+from common import digest,dump,key
 from pathlib import Path
 
 def measures(rows,pred):
