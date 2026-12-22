@@ -28,14 +28,15 @@ def panel_csv(split,names):
             for p,v in panels.items():w.writerow([n,p,*[s for k in GROUP_KEYS for s in v.get(k,('',''))]])
 
 def group(n):
+    if n.endswith('-joint'):return 'joint-'+group(n[:-6])
     items=n.split('-')
     return '-'.join(items[:-2]+[items[-1]])
 def by_model(names):
     groups=defaultdict(list)
     for name in names:groups[group(name)].append(name)
     for names1 in groups.values():
-        names1.sort(key=lambda n:int(n.split('-')[-2]))
-        assert [int(n.split('-')[-2]) for n in names1]==SEED
+        names1.sort(key=lambda n:int(n.split('-')[3]))
+        assert [int(n.split('-')[3]) for n in names1]==SEED
     return groups
 def totals(split,names):
     results=matrix(split,names)
