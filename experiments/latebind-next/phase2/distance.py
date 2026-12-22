@@ -4,7 +4,7 @@ from common import digest
 from collections import defaultdict
 import random
 
-def run():
+def run(ablate=False):
     w=load(OUT/'mix-read-span-11.npz')
     theta=load(OUT/'mix-read-span-11-router.npz')['theta']
     c=prepare('char')
@@ -26,6 +26,8 @@ def run():
         conditions['prefix-'+str(len(pad))]=(pad,'')
         conditions['suffix-'+str(len(pad))]=('',pad)
     specs=[('fifo',None,'float32'),('fifo',8,'float32'),('learned',8,'float32'),('learned',32,'int8'),('fifo',64,'float32')]
+    if ablate:
+        specs=[('learned',8,'float32',rate) for rate in (.985,.997,1.)]
     results={}
     original={}
     for condition,(pref,suff) in conditions.items():
@@ -43,7 +45,8 @@ def run():
                     keys=np.zeros((len(b),K,256),'f')
                     pay=np.zeros((len(b),K,4),'i')
                     for i,count in enumerate(n):
-                        s=config(spec,theta,4,count)
+                        s=config(spec[:3],theta,4,count)
+                        if ablate: s.retention=spec[-1]
                         for j in range(count): s.add(h[i,j+3],ids[i,j+3])
                         keys[i],pay[i]=s.readout()
                 other=copy.copy(cell)
@@ -56,9 +59,11 @@ def run():
             ok=np.array([z==r['a'] for r,z in zip(rows,ans,strict=True)])
             if condition=='clean': original[spec]=ok
             both=ok&original[spec]
-            results[condition][title(*spec)]=dict(n=len(rows),hits=int(ok.sum()),correct_in_both=int(both.sum()),
+            results[condition][str(spec[-1]) if ablate else title(*spec)]=dict(n=len(rows),hits=int(ok.sum()),correct_in_both=int(both.sum()),
                 retained=float(both.sum()/original[spec].sum()),literal=d['by_type']['literal'],pair_accuracy=d['pair_accuracy'])
         print(condition,[v['hits'] for v in results[condition].values()],flush=True)
-    write(REPORT/'distance.json',dict(groups=[r['group'] for r in rows[::2]],seed=2961,
+    write(REPORT/('decay.json' if ablate else 'distance.json'),dict(groups=[r['group'] for r in rows[::2]],seed=2961,
         model=digest(OUT/'mix-read-span-11.npz'),scores=results))
-if __name__=='__main__': run()
+if __name__=='__main__':
+    import sys
+    run('--decay' in sys.argv)

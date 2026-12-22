@@ -7,7 +7,9 @@ from inference import *
 from segmentation import prepare
 
 class Slots:
-    def __init__(self,capacity,width=256,L=4,policy='fifo',precision='float32',router=None):
+    def __init__(self,capacity,width=256,L=4,policy='fifo',precision='float32',router=None,retention=.985):
+        if not 0.<=retention<=1.: raise ValueError(retention)
+        self.retention=retention
         self.K,self.L,self.policy,self.router=capacity,L,policy,router
         if policy=='learned' and router is None: raise ValueError('router required')
         self.keys=np.zeros((capacity,width),dtype=precision)
@@ -49,7 +51,7 @@ class Slots:
             j=i%self.K
             priority=1.
         else:
-            self.priority*=.985
+            self.priority*=self.retention
             priority=float(1/(1+np.exp(-np.clip(hidden@self.router[:-1]+self.router[-1],-16,16))))
             if self.L==1 and np.any(self.bytes[:,0]==token):
                 j=int(np.argmax(self.bytes[:,0]==token))
