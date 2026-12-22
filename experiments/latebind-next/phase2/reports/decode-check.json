@@ -1,0 +1,26 @@
+{
+  "post-generate": {
+    "nll_gap": 1.803823877821742e-06,
+    "state_gap": 0.0
+  },
+  "post-span": {
+    "nll_gap": 3.2122073037044174e-06,
+    "state_gap": 0.0
+  },
+  "post-token": {
+    "nll_gap": 2.695828044352311e-06,
+    "state_gap": 0.0
+  },
+  "read-generate": {
+    "nll_gap": 4.2913606534966675e-07,
+    "state_gap": 0.0
+  },
+  "read-span": {
+    "nll_gap": 9.90932562672242e-07,
+    "state_gap": 0.0
+  },
+  "read-token": {
+    "nll_gap": 4.6951501531111717e-07,
+    "state_gap": 0.0
+  }
+}
