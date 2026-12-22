@@ -1,0 +1,56 @@
+{
+  "packed_answers": 28718,
+  "public_dev": {
+    "any_unseen_token": 1375,
+    "exact_seen": 97,
+    "in_view": 3074,
+    "mean_tokens": 9.431811121466295,
+    "questions": 3219,
+    "single_token": 77,
+    "token_span": 2861,
+    "tokens": 30361
+  },
+  "scenes-challenge": {
+    "any_unseen_token": 3956,
+    "exact_seen": 0,
+    "in_view": 11894,
+    "mean_tokens": 2.0174878089793173,
+    "questions": 11894,
+    "single_token": 0,
+    "token_span": 11840,
+    "tokens": 23996
+  },
+  "scenes-train": {
+    "any_unseen_token": 0,
+    "exact_seen": 28500,
+    "in_view": 28500,
+    "mean_tokens": 1.0526315789473684,
+    "questions": 28500,
+    "single_token": 27000,
+    "token_span": 17338,
+    "tokens": 30000
+  },
+  "scenes-tune": {
+    "any_unseen_token": 1082,
+    "exact_seen": 128,
+    "in_view": 2432,
+    "mean_tokens": 2.0,
+    "questions": 2432,
+    "single_token": 0,
+    "token_span": 2420,
+    "tokens": 4864
+  },
+  "top_token_occurrences": 5166,
+  "tune": {
+    "any_unseen_token": 575,
+    "exact_seen": 25,
+    "in_view": 975,
+    "mean_tokens": 17.910679611650487,
+    "questions": 1030,
+    "single_token": 14,
+    "token_span": 916,
+    "tokens": 18448
+  },
+  "unique_answer_tokens": 3326,
+  "unique_answers": 1451
+}

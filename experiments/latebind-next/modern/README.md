@@ -93,3 +93,32 @@ python modern/tests/resume_checks.py
 ```
 
 [小样本检查](reports/overfit.json) 重新初始化 read，只看合成训练集最前面八段的首问。检查贪心短答与给定完整答案后能否输出专用结束符。该模型不写入试跑目录的权重文件。它在第 20 步的两个指标均为 8/8，只说明能拟合训练例。[断点检查](reports/resume-check.json) 比较 read 从头运行两步和第一步保存后恢复至第二步，模型、两个优化器矩及训练指标完全一致。计时与进程内存不参与比较。检查需额外临时空间约 260 MB。
+
+## 答案分词检查
+
+```sh
+python modern/exposure.py
+for mode in read attention; do
+  for setting in original char; do
+    python modern/segmentation.py "$mode" "$setting"
+  done
+done
+```
+
+[词元覆盖](reports/exposure.json) 直接从打包矩阵中提取实际参与监督的 28,718 个回答，按词元序列统计。分区中的分母是该分区所有问题，排除信息不足与证据冲突，每题只取第一参考答案。exact_seen 表示完整词元序列曾经作为训练答案，any_unseen_token 表示至少一个词元未出现在训练答案中，它可能已在正文中出现。in_view 为可见原文中含有该答案，token_span 还要求分词边界重合。
+
+分词消融是在观察训练与挑战分区的长度差异后增加的探索实验。每个模型重新初始化，只训练相同的 8,192 个单问，固定批次与顺序，128 次更新，学习率峰值 0.0008，种子 11。char 关闭双字合并，保持词表、输出维度和初始化一致。每次最多生成 10 词元。按题数配平，输入位置与监督量不同，不比较每词元损失。额外评测包括 512 个已训练问题、用训练模板和名字池另造的 768 个问题，以及完整的 3,072 个合成调参问题。该消融不读挑战集，也不替换主试跑的权重。
+
+## 汇总与保存
+
+四组各自运行完 assess.py 和 contrast.py 后执行下列命令。summarize.py 在 reports 下按结构生成汇总，只保留统计及仓库已有开发用例的短回答。bundle.py 导出四份所选 FP32 权重、词表和清单，逐项校验 SHA-256。文件已存在时拒绝覆盖。
+
+```sh
+python modern/progress.py --save
+python modern/summarize.py
+python modern/bundle.py runs/pilot.zip
+unzip runs/pilot.zip -d runs/inference
+LATEBIND_RUN=runs/inference python modern/decode.py read '上海在浙江和江苏之间。' '上海在哪里？' --weights runs/inference/read.npz
+```
+
+推理包无需下载原始语料，不含优化器和训练游标。恢复训练使用本地任务目录中的 resume.npz。清单中的权重与词表散列可和各组汇总交叉核对。
