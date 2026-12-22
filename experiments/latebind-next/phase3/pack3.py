@@ -21,6 +21,10 @@ def add_models(dest,names):
                 rel=name+'/'+fn
                 z.write(path/fn,rel,compress_type=ZIP_STORED if fn.endswith('npz') else ZIP_DEFLATED)
                 meta[rel]=digest(path/fn)
+        if set(CARM).issubset(names):
+            mid=MAIN[1]+'/mid.npz'
+            z.write(OUT/mid,mid,compress_type=ZIP_DEFLATED)
+            meta[mid]=digest(OUT/mid)
         meta['vocab.json']=digest(RUN/'vocab.json')
         z.writestr('manifest.json',json.dumps(dict(models=names,sha256=meta),sort_keys=True,indent=2))
     with ZipFile(dest) as z:
