@@ -23,7 +23,7 @@ def check_all(src):
         for n in ns:
             r=json.loads((d/n/'done.json').read_text())
             assert r['sha']==digest(d/n/'model.npz')
-            if n.endswith(('gate','query')):
+            if '-gate' in n or n.endswith('query'):
                 from head4 import rebuild
                 w=rebuild(n,d/n/'model.npz')
             else:w=restore(n,d/n/'model.npz')
