@@ -1,0 +1,20 @@
+{
+  "phase3/METHODS.md": "38d09728bcd4939f8cc50bdf8bf618a819d5e801",
+  "phase3/REPORT.md": "9650e8c9a57f7fc4dd2272e6f8161acc15fcd2c8",
+  "phase3/HANDOFF.md": "f7dc457eeee1d273f406848a08c148163a4d5fa3",
+  "phase4/TASK.md": "914b1784cf327b3cc2d59e59923cdefafc39ce98",
+  "phase3/REPRODUCE.md": "3fea50e2c9272399c80d40a87c2da856f21e00a8",
+  "phase3/fit3.py": "95a6c984633a07aa498c29355de2a020623f9acc",
+  "phase3/p3data.py": "b62bf9b24e971f96515bc9a45e747afe923d59f2",
+  "phase3/reports/confirm-forms.csv": "af9dabb65b238d24afa3cff1d554664e79b9a937",
+  "modern/pilot.py": "63b1cdff1cb10c75da4cd36b0b10cb80c2e20981",
+  "phase2/address.py": "8045870b17d15f48497f311d691be4e5e98a2c66",
+  "modern/pointer.py": "18e40b546602e976626e1939322a6687876c9213",
+  "modern/net.py": "697b21738bfd9e4ec745432fdacdce4fed51796c",
+  "phase3/metrics3.py": "2a90a0b04e18511fb8e92eda3894acb1a70fa07b",
+  "phase3/score3.py": "20479a84cccf38488bb7a29a4d6e3f30fbb0de07",
+  "modern/common.py": "c5d97c48ba7cee274bd2e569ea37e18d9e413f29",
+  "next.json": "df2ccc75951677ab662380b36f20c80b8d10e654",
+  "modern/tokenizer.py": "033725567e981b35e88bd89d3b8f8c5a80ed791a",
+  "modern/segmentation.py": "2fafe0591bfbbdd4c333b9b635d97ab5264ba23b"
+}
