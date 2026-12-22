@@ -1,0 +1,10 @@
+{
+  "epochs": 3,
+  "labels": 89749,
+  "model": "01fa67de7cccf1f4e4450d594394560149466a78b8504824d5df08c0da641600",
+  "optimizer_steps": 528,
+  "parameters": 257,
+  "positive": 9161,
+  "rows": 2048,
+  "weights": "3591e495608bceb7746894aee59800874078ec2618abfb6137298b6674734923"
+}

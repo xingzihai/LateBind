@@ -1,0 +1,302 @@
+{
+  "add": {
+    "result": {
+      "alias": {
+        "all_four": 0.0,
+        "changed_query_changed_output": 1.0,
+        "em": 0.0,
+        "questions": 512,
+        "same_story_both": 0.0,
+        "swapped_both": 0.0
+      },
+      "eight": {
+        "all_four": 1.0,
+        "em": 1.0,
+        "questions": 512,
+        "same_story_both": 1.0
+      },
+      "longer": {
+        "all_four": 0.0,
+        "em": 0.0,
+        "questions": 512,
+        "same_story_both": 0.0
+      },
+      "prior": {
+        "all_four": 1.0,
+        "changed_query_changed_output": 1.0,
+        "em": 1.0,
+        "questions": 1024,
+        "same_story_both": 1.0,
+        "swapped_both": 1.0
+      },
+      "reverse": {
+        "all_four": 1.0,
+        "changed_query_changed_output": 1.0,
+        "em": 1.0,
+        "questions": 512,
+        "same_story_both": 1.0,
+        "swapped_both": 1.0
+      },
+      "rewrite": {
+        "all_four": 0.0,
+        "changed_query_changed_output": 0.8984375,
+        "em": 0.0,
+        "questions": 512,
+        "same_story_both": 0.0,
+        "swapped_both": 0.0
+      },
+      "separate": {
+        "all_four": 0.0,
+        "em": 0.0,
+        "questions": 512,
+        "same_story_both": 0.0
+      },
+      "three": {
+        "all_four": 1.0,
+        "changed_query_changed_output": 1.0,
+        "em": 1.0,
+        "questions": 512,
+        "same_story_both": 1.0,
+        "swapped_both": 1.0
+      }
+    },
+    "theta": [
+      [
+        -0.17444318532943726,
+        -0.035735078155994415,
+        3.145871639251709,
+        -0.03212108463048935,
+        5.861006259918213,
+        -0.01648407243192196,
+        0.0,
+        0.0,
+        -0.14802822470664978,
+        -0.015826981514692307,
+        3.3788042068481445,
+        -0.01602131500840187,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.035735052078962326,
+        -0.17444312572479248,
+        -0.03212103992700577,
+        3.1458752155303955,
+        -0.01648404449224472,
+        5.861008167266846,
+        0.0,
+        0.0,
+        -0.015826955437660217,
+        -0.1480281800031662,
+        -0.016021287068724632,
+        3.3788070678710938,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "joint": {
+    "result": {
+      "alias": {
+        "all_four": 0.0,
+        "changed_query_changed_output": 0.0,
+        "em": 0.0,
+        "questions": 512,
+        "same_story_both": 0.0,
+        "swapped_both": 0.0
+      },
+      "eight": {
+        "all_four": 1.0,
+        "em": 1.0,
+        "questions": 512,
+        "same_story_both": 1.0
+      },
+      "longer": {
+        "all_four": 0.0,
+        "em": 0.0,
+        "questions": 512,
+        "same_story_both": 0.0
+      },
+      "prior": {
+        "all_four": 1.0,
+        "changed_query_changed_output": 1.0,
+        "em": 1.0,
+        "questions": 1024,
+        "same_story_both": 1.0,
+        "swapped_both": 1.0
+      },
+      "reverse": {
+        "all_four": 1.0,
+        "changed_query_changed_output": 1.0,
+        "em": 1.0,
+        "questions": 512,
+        "same_story_both": 1.0,
+        "swapped_both": 1.0
+      },
+      "rewrite": {
+        "all_four": 0.0,
+        "changed_query_changed_output": 0.9296875,
+        "em": 0.0,
+        "questions": 512,
+        "same_story_both": 0.0,
+        "swapped_both": 0.0
+      },
+      "separate": {
+        "all_four": 0.0078125,
+        "em": 0.109375,
+        "questions": 512,
+        "same_story_both": 0.0078125
+      },
+      "three": {
+        "all_four": 1.0,
+        "changed_query_changed_output": 1.0,
+        "em": 1.0,
+        "questions": 512,
+        "same_story_both": 1.0,
+        "swapped_both": 1.0
+      }
+    },
+    "theta": [
+      [
+        -0.38591864705085754,
+        -0.38591864705085754,
+        -0.2797362506389618,
+        -0.2797362506389618,
+        -0.15544945001602173,
+        -0.15544945001602173,
+        0.0,
+        0.0,
+        -1.9910264015197754,
+        -0.1239553838968277,
+        4.383504867553711,
+        -0.25084906816482544,
+        4.935499668121338,
+        -0.1239553838968277,
+        0.0,
+        0.0
+      ],
+      [
+        -0.38591939210891724,
+        -0.38591939210891724,
+        -0.27973687648773193,
+        -0.27973687648773193,
+        -0.15544967353343964,
+        -0.15544967353343964,
+        0.0,
+        0.0,
+        -0.12395550310611725,
+        -1.9910281896591187,
+        -0.25084951519966125,
+        4.383505344390869,
+        -0.12395550310611725,
+        4.935497283935547,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "last": {
+    "result": {
+      "alias": {
+        "all_four": 0.0,
+        "changed_query_changed_output": 1.0,
+        "em": 0.0,
+        "questions": 512,
+        "same_story_both": 0.0,
+        "swapped_both": 0.0
+      },
+      "eight": {
+        "all_four": 0.21875,
+        "em": 0.44140625,
+        "questions": 512,
+        "same_story_both": 0.21875
+      },
+      "longer": {
+        "all_four": 0.0,
+        "em": 0.0,
+        "questions": 512,
+        "same_story_both": 0.0
+      },
+      "prior": {
+        "all_four": 0.0,
+        "changed_query_changed_output": 1.0,
+        "em": 0.0,
+        "questions": 1024,
+        "same_story_both": 0.0,
+        "swapped_both": 0.0
+      },
+      "reverse": {
+        "all_four": 1.0,
+        "changed_query_changed_output": 1.0,
+        "em": 1.0,
+        "questions": 512,
+        "same_story_both": 1.0,
+        "swapped_both": 1.0
+      },
+      "rewrite": {
+        "all_four": 0.0,
+        "changed_query_changed_output": 0.0,
+        "em": 0.0,
+        "questions": 512,
+        "same_story_both": 0.0,
+        "swapped_both": 0.0
+      },
+      "separate": {
+        "all_four": 0.0,
+        "em": 0.0,
+        "questions": 512,
+        "same_story_both": 0.0
+      },
+      "three": {
+        "all_four": 0.0,
+        "changed_query_changed_output": 1.0,
+        "em": 0.0,
+        "questions": 512,
+        "same_story_both": 0.0,
+        "swapped_both": 0.0
+      }
+    },
+    "theta": [
+      [
+        -0.3433619439601898,
+        -0.3433619439601898,
+        3.328019857406616,
+        -0.26521191000938416,
+        -0.11426322162151337,
+        -0.11426322162151337,
+        0.0,
+        0.0,
+        -0.15519291162490845,
+        -0.15519291162490845,
+        5.631009101867676,
+        -0.16644532978534698,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.3433612287044525,
+        -0.3433612287044525,
+        -0.2652112543582916,
+        3.3280229568481445,
+        -0.11426255851984024,
+        -0.11426255851984024,
+        0.0,
+        0.0,
+        -0.15519224107265472,
+        -0.15519224107265472,
+        -0.1664445847272873,
+        5.631011962890625,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  }
+}
