@@ -35,3 +35,18 @@ python modern/evaluate.py --split tune --export
 可选分区为 tune、scenes-tune、public_dev、scenes-challenge。导出的 prompts.jsonl 只含 id、text、q。模型只读取正文和问题，id 仅用于对齐。预测文件每行形如 `{"id":"…","answer":"…"}`，运行 `python modern/evaluate.py --split tune --pred 文件路径`。重复、缺失和多余 ID 均报错，空答案算错。
 
 [基线统计](reports/baselines.json) 使用本地规范化短答完全匹配与字符多重集 F1，从合法参考中取最高值，不等同于官方评分器。overlap 在字词重合度最高的句子中抽取日期、数字或浅层短语；last2 返回末两字；abstain 固定答信息不足。首个基线按文档或整对场景重采样 5,000 次。报告单问、整段、全部六问、首问反事实对、深度及未知与冲突 F1。合成题使用独立提问，一个问题不附之前的金标准答案。有些句子有省略或歧义，自动生成结果仅用于诊断，正式人工盲测另建。
+
+## 700 万参数 CPU 参考实现
+
+使用 Python 3.12 与 NumPy 2.3.5，运行前设置 `export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1`。因初始环境不含 PyTorch 或 GPU，本实现手写反传并使用 FP32。对照数值的独立逐步解码器只用于检查。
+
+```sh
+python modern/pack.py
+python modern/tests/model_checks.py
+```
+
+[网络](net.py) 提供 post、read、multi 和 attention 四个等参数组。前三组使用仿射更新，注意力使用四头 RoPE。实际训练使用顺序递归，未做 GPU 算子或并行扫描优化。[核对记录](reports/checks.json) 覆盖小模型 FP64 中心差分、实际宽度 64 位置 FP32 批量与逐步读出、隔离和截断前缀。
+
+[试跑批次](reports/packed.json) 固定种子 11，4,096 个 512 位置的输入块。总计 2,097,152 输入位置，其中 1,161,322 个受监督。segment ID 在拼接处隔离递归与注意力。自然文本长段可切分，问答样本必须完整容纳，问题与上下文不计入问答损失。多轮样本训练时仅可见之前的对话，独立问题单独计分。每个模型用相同顺序。
+
+本次试跑实际输入约 51.6% 自然正文、10.8% 合成多轮、19.2% 合成单问、18.4% 阅读问答。没有重复自然正文段来凑原定的 60%。问答会重用相应文章上下文。合成对话不能代替真实对话。根据数据可用性调整配比，未将域外对话混入训练。正式训练前仍须扩充语料并重新登记配比。

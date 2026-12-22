@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "reading": 385626,
+    "reading_labels": 16697,
+    "single": 402798,
+    "single_labels": 31141,
+    "text": 1082391,
+    "text_labels": 1082391,
+    "turns": 226337,
+    "turns_labels": 31093
+  },
+  "fingerprint": "97bae938329a561ad38af6b03f04526f35717efaa931c4601e7b4a6cfa108137",
+  "inputs": 2097152,
+  "labels": 1161322,
+  "seed": 11,
+  "vocab": "cea9e1f7bdad96d159d8047f47682f6ba6e84ceec1690266afcd13cf876be425"
+}
