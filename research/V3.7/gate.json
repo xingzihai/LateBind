@@ -1,0 +1,73 @@
+{
+  "P1": {
+    "steps": 112,
+    "seen": 423568,
+    "scope": 0,
+    "answers": 197024,
+    "seconds": 14.810295492017758,
+    "peak_MiB": 1245.595703125,
+    "fallback": 0,
+    "sha256": {
+      "S.pt": "ee2e24624774030c728b4dd3bc1431ca63bff0c89d3e7fe8dc371029d10d9fcd",
+      "Taux.pt": "40450960d1d18bcef30a6d433a7726826d896a4855ed24c4fb5fa80de78dddf6",
+      "base.pt": "12ce33cf0ddb891a9b62cc43e67ef31592c058f9116237791024e864f59a1cfa",
+      "pair.pt": "0ca087c3220d7e1b52eee977f0f5fc27688ea5c364f53aa89ab24c1c81009346",
+      "shuffle.pt": "764472b83447d6c72d2e50ad85fa759b31016b85887d707aaa2841f0239f92bc",
+      "snapshot-423568.pt": "211791d15bd1dd59152b7447309b01b692fb46f667bde99f45656776ea58a82f",
+      "transformer.pt": "7e6ad87e6bd4da2bf1248101bfc2390153cbf6e20ad3e8cc15d29437639ae3ff"
+    },
+    "first_delta": {
+      "transformer": 0.1322626918554306,
+      "Taux": 0.13225317001342773,
+      "shuffle": 0.1322527527809143,
+      "base": 0.13229022920131683,
+      "S": 0.1322878897190094
+    }
+  },
+  "O": {
+    "steps": 112,
+    "seen": 423568,
+    "scope": 0,
+    "answers": 197024,
+    "seconds": 6.88057719898643,
+    "peak_MiB": 812.02978515625,
+    "fallback": 0,
+    "sha256": {
+      "LO.pt": "01e67d117742b3aa4b7749957b581723be520b54e95bb81495b7b83d825f68ed",
+      "TO.pt": "be1ecc8eeb078fa9fd3351da2318fea8d80e2a27477b0a6f7ea14ac1778e3a06",
+      "pair.pt": "f7d2543677e1be6a19d96679df4879ccc25d9a8c2abd40fa57ec34d0f7db595e",
+      "snapshot-423568.pt": "5a79a31209e433fc6f451cc714c6e4685e1c1563c1b8a14bd06de8a8f4eb97b7"
+    },
+    "first_delta": {
+      "TO": 0.13225317001342773,
+      "LO": 0.13228049874305725
+    }
+  },
+  "mix": {
+    "steps": 110,
+    "seen": 420020,
+    "scope": 86392,
+    "answers": 188286,
+    "seconds": 18.863572988047963,
+    "peak_MiB": 1424.42822265625,
+    "fallback": 0,
+    "sha256": {
+      "LD.pt": "0a2b330c915ef578e08d10bf5ea8e1898793afeb845494b8e3073388c9a78f48",
+      "LN.pt": "c5fe6b2064a615138c71eb1cd6df269afd4144afeaa88a30396934c89579c629",
+      "LV.pt": "dc38957ff1a975a3eed279f318719c8b41cf91126b08095c6bc2b5f9fcb2a2e3",
+      "TD.pt": "45c5a30da5bd8183dd9b90e1f0450f0bf01977d5a2967cd20eb678894566602f",
+      "TN.pt": "9d8ab8c544c16eeefa8b81f1f9a42a0f4d9f71fd20f3b3afbf8989f94f605b8a",
+      "TV.pt": "4ce30d5d22b6e8ae06c0708cc3a894463f58aaf8119abec8d3f15f1ec2085166",
+      "pair.pt": "3ed099f52d251dd074509fd9a582085d52653e2e30d850dc2b8a861ca0036e20",
+      "snapshot-420020.pt": "025454c2e4dd93950683e133dbd91ecd24ccd8ec84253dfc6fb2913cfd1079bc"
+    },
+    "first_delta": {
+      "TD": 0.13225317001342773,
+      "TV": 0.13225317001342773,
+      "TN": 0.13225317001342773,
+      "LD": 0.13228049874305725,
+      "LV": 0.13228049874305725,
+      "LN": 0.13228049874305725
+    }
+  }
+}
