@@ -1,0 +1,22 @@
+{
+  "compared_steps": 2,
+  "device": "cpu",
+  "identical_tensors": 204,
+  "interrupted_after": 1,
+  "seed": 11,
+  "torch": "2.8.0+cpu",
+  "trace": [
+    {
+      "gn": 14.560239791870117,
+      "labels": 249,
+      "loss": 5.750429724913267,
+      "step": 1
+    },
+    {
+      "gn": 14.04293155670166,
+      "labels": 285,
+      "loss": 4.781543139963538,
+      "step": 2
+    }
+  ]
+}

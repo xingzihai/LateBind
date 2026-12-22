@@ -1,0 +1,70 @@
+{
+  "cases": {
+    "attention-extract": {
+      "loss_gap": 0.0,
+      "max_abs_grad": 2.220446049250313e-15
+    },
+    "attention-generate": {
+      "loss_gap": 0.0,
+      "max_abs_grad": 7.993605777301127e-15
+    },
+    "attention-span": {
+      "loss_gap": 7.105427357601002e-15,
+      "max_abs_grad": 7.105427357601002e-15
+    },
+    "attention-token": {
+      "loss_gap": 7.105427357601002e-15,
+      "max_abs_grad": 6.217248937900877e-15
+    },
+    "multi-extract": {
+      "loss_gap": 0.0,
+      "max_abs_grad": 6.217248937900877e-15
+    },
+    "multi-generate": {
+      "loss_gap": 0.0,
+      "max_abs_grad": 1.4654943925052066e-14
+    },
+    "multi-span": {
+      "loss_gap": 0.0,
+      "max_abs_grad": 1.1546319456101628e-14
+    },
+    "multi-token": {
+      "loss_gap": 0.0,
+      "max_abs_grad": 1.5987211554602254e-14
+    },
+    "post-extract": {
+      "loss_gap": 0.0,
+      "max_abs_grad": 1.2434497875801753e-14
+    },
+    "post-generate": {
+      "loss_gap": 0.0,
+      "max_abs_grad": 8.881784197001252e-14
+    },
+    "post-span": {
+      "loss_gap": 0.0,
+      "max_abs_grad": 1.1368683772161603e-13
+    },
+    "post-token": {
+      "loss_gap": 0.0,
+      "max_abs_grad": 1.1013412404281553e-13
+    },
+    "read-extract": {
+      "loss_gap": 1.7763568394002505e-15,
+      "max_abs_grad": 1.9539925233402755e-14
+    },
+    "read-generate": {
+      "loss_gap": 0.0,
+      "max_abs_grad": 5.3290705182007514e-14
+    },
+    "read-span": {
+      "loss_gap": 0.0,
+      "max_abs_grad": 1.5631940186722204e-13
+    },
+    "read-token": {
+      "loss_gap": 0.0,
+      "max_abs_grad": 1.5276668818842154e-13
+    }
+  },
+  "device": "cpu",
+  "version": "2.8.0+cpu"
+}
