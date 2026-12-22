@@ -1,0 +1,66 @@
+{
+  "bigrams": 2338,
+  "bytes": 256,
+  "chars": 5590,
+  "sha256": "cea9e1f7bdad96d159d8047f47682f6ba6e84ceec1690266afcd13cf876be425",
+  "size": 8192,
+  "special": 8,
+  "splits": {
+    "dialog_dev": {
+      "byte_fraction": 0.044598,
+      "byte_tokens": 9959,
+      "chars": 246676,
+      "chars_per_token": 1.10465,
+      "texts": 500,
+      "tokens": 223307
+    },
+    "public_dev": {
+      "byte_fraction": 0.006583,
+      "byte_tokens": 2960,
+      "chars": 519266,
+      "chars_per_token": 1.15475,
+      "texts": 7286,
+      "tokens": 449677
+    },
+    "scenes-challenge": {
+      "byte_fraction": 0.0,
+      "byte_tokens": 0,
+      "chars": 371286,
+      "chars_per_token": 1.3124,
+      "texts": 35056,
+      "tokens": 282906
+    },
+    "scenes-train": {
+      "byte_fraction": 0.0,
+      "byte_tokens": 0,
+      "chars": 748654,
+      "chars_per_token": 1.69478,
+      "texts": 84000,
+      "tokens": 441742
+    },
+    "scenes-tune": {
+      "byte_fraction": 0.0,
+      "byte_tokens": 0,
+      "chars": 66098,
+      "chars_per_token": 1.36324,
+      "texts": 7168,
+      "tokens": 48486
+    },
+    "train": {
+      "byte_fraction": 0.0,
+      "byte_tokens": 0,
+      "chars": 1570283,
+      "chars_per_token": 1.16716,
+      "texts": 24308,
+      "tokens": 1345386
+    },
+    "tune": {
+      "byte_fraction": 0.006308,
+      "byte_tokens": 903,
+      "chars": 165226,
+      "chars_per_token": 1.15412,
+      "texts": 2307,
+      "tokens": 143162
+    }
+  }
+}

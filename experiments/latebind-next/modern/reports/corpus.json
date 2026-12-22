@@ -1,0 +1,46 @@
+{
+  "filter_counts": {
+    "duplicate_questions_removed": 17,
+    "train_near": 15,
+    "unmatched_distinct_answer_strings": 177
+  },
+  "splits": {
+    "dialog_dev": {
+      "chars": 246676,
+      "questions": 0,
+      "records": 500,
+      "sha256": "b2231bd9f0280017a7accb995fef4b82ea121313324ca005673eaa7fdafd0968",
+      "sources": {
+        "crosswoz": 500
+      }
+    },
+    "public_dev": {
+      "chars": 432061,
+      "questions": 3219,
+      "records": 848,
+      "sha256": "b8eabc46d8c4982e49c42e5ed01499b99cfed90f8aeedcc8d377e1cb8bd0b81f",
+      "sources": {
+        "cmrc": 848
+      }
+    },
+    "train": {
+      "chars": 1247189,
+      "questions": 9091,
+      "records": 6126,
+      "sha256": "3024b1f9fafca4e27b2387482032d08c9b646df585827f9f7f62aad498b071fb",
+      "sources": {
+        "cmrc": 2155,
+        "ud": 3971
+      }
+    },
+    "tune": {
+      "chars": 127423,
+      "questions": 1030,
+      "records": 247,
+      "sha256": "76587f34195673673b4ef176006dc574a9ee19eba3d65674b1377c4889b26c18",
+      "sources": {
+        "cmrc": 247
+      }
+    }
+  }
+}

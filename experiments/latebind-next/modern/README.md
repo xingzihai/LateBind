@@ -10,3 +10,16 @@
 - [Universal Dependencies Chinese GSDSimp](https://github.com/UniversalDependencies/UD_Chinese-GSDSimp)，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。只提取训练文件中的原句，忽略句法标注。缺少可靠篇章 ID，不能按原始文章或作者作完全隔离保证。
 - Zhu 等，2020，[CrossWOZ](https://github.com/thu-coai/CrossWOZ)，仓库 [Apache 2.0](https://github.com/thu-coai/CrossWOZ/blob/master/LICENSE)。仅用公开验证集做额外域外对话检查，不使用目标状态和用户资料，不作为训练文本。上游训练压缩包本次未能取回。
 - 派生语料不随代码分发。保留来源、变更说明和各自条款。原始数据下载到本地后仍可能含隐私信息，禁止直接将样本或对话日志提交到分支。
+
+## 构建顺序
+
+```sh
+python modern/corpus.py
+python modern/scenes.py
+python modern/tokenizer.py
+```
+
+- **自然文本**　上游开发集优先，其次域外对话、内部调参和训练。CMRC 训练按归一化标题散列，约一成用于调参。统一 NFC 与空白，筛查部分电话、身份证号和电子邮件模式，不能保证完全去标识化。使用规范化文本和标题去重。字符五元组倒排表剔除 Jaccard ≥ 0.8 或较短集合至少 25 项且覆盖率 ≥ 90% 的后入记录。训练中剔除与调参或公开开发问题相同的规范化问题。答案仅保留原文中出现的候选。见 [语料报告](reports/corpus.json)。
+- **合成场景**　次序、转移、时间、条件、修正、链条、指代和冲突各设最小对。按场景分配姓名池和句式，同组两题只改变关键事实或交换实体角色。每段三问。训练链深 1–4，挑战集 6、8、12。不同集共享关系类型和部分短语，不能当成完全未见的逻辑结构。公开 12 例只用于回归，不算成绩。见 [场景报告](reports/scenes.json)。
+- **分词**　只用内部训练文本及训练问题答案拟合，频率相同时按 Unicode 码点排序。8 个控制位、256 个字节回退位、单字和常用双字词共 8,192 项。双字优先，未见字符以 UTF-8 字节无损表示。文本中的控制符字样不会被当成特殊 ID。所有分区逐条核对解码，词表在本地生成，核对 [分词报告](reports/tokenizer.json) 的 SHA-256。统计中的字符数包括问题与首个答案，因此大于正文统计。
+- **评测边界**　内部 tune 才可选超参数。public_dev、dialog_dev 和 scenes-challenge 只作公开诊断。官方隐藏测试、新的人工盲评和整来源隔离的确认测试尚未执行。

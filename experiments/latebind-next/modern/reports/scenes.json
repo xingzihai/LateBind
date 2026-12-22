@@ -1,0 +1,20 @@
+{
+  "challenge": {
+    "pairs": 2504,
+    "sha256": "945ae1ebb1b46bafc9ef770142feda393ac87dafbd2795230f798d30b616c0a5",
+    "stories": 5008,
+    "unique": 5008
+  },
+  "train": {
+    "pairs": 6000,
+    "sha256": "f97027df3d7c59a62f66c2d6408706df31b01ab7b05b2c954985b549b206d9a5",
+    "stories": 12000,
+    "unique": 12000
+  },
+  "tune": {
+    "pairs": 512,
+    "sha256": "eb657202140cac1d704aafd8f1c9daa6b4a665411f21d6e69131c8f9a49fb60d",
+    "stories": 1024,
+    "unique": 1024
+  }
+}
