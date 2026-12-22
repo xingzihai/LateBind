@@ -1,0 +1,51 @@
+{
+  "gradient": {
+    "attention": 3.1736417230064454e-09,
+    "multi": 2.664082449311121e-07,
+    "read": 5.542393083713826e-09
+  },
+  "seeds": {
+    "11": {
+      "batch1": {
+        "gn": 16.186440782389003,
+        "labels": 128,
+        "loss": 3.7104151509702206,
+        "lr": 0.0002,
+        "peak_kib": 696884,
+        "positions": 3200,
+        "seconds": 2.3114339000021573,
+        "step": 1
+      },
+      "initial": "5333d2766d3b074c974bdde179d9be942c9b5b0270f35d25b55c0fe5447a078a",
+      "recovered": "0a33776a72e58e1d17bdf3c3f55a46975df69c6ea710e30762dd9004b9c9566d"
+    },
+    "23": {
+      "batch1": {
+        "gn": 16.70939714352951,
+        "labels": 128,
+        "loss": 3.753799496218562,
+        "lr": 0.0002,
+        "peak_kib": 754472,
+        "positions": 3200,
+        "seconds": 1.4500616980003542,
+        "step": 1
+      },
+      "initial": "3e206b5282e04756e5059d9ef4030770b1f16609eae1f370dc605c49fc3bf395",
+      "recovered": "5196c57917d1bac0aeed8ae68f77a05008bee4198fd366daf5fb7839eb348d0e"
+    },
+    "47": {
+      "batch1": {
+        "gn": 17.176997286438695,
+        "labels": 128,
+        "loss": 3.6734529696404934,
+        "lr": 0.0002,
+        "peak_kib": 759424,
+        "positions": 3200,
+        "seconds": 1.315447058997961,
+        "step": 1
+      },
+      "initial": "d3729c4ac665bc0eb50c01a18830443dfde5b02e943412cfef42b0d130155953",
+      "recovered": "04b5ba39ccb3830378804373ebf8d313646421f9e0d3dcdab22d9048f48a5fb0"
+    }
+  }
+}

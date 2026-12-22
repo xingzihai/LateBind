@@ -1,0 +1,240 @@
+{
+  "files": {
+    "LateBind-Next-II-Address.zip": {
+      "sha": "6262d3566df4e3cc638407d7b68c76ca0eb716d8985f824707c655a56a98ba20",
+      "verified": 13,
+      "versioned": true
+    },
+    "LateBind-Next-II-Data.zip": {
+      "sha": "c47a6ac3bf2c2ee7a6d186c2b9340ff817fe9dec8788a6cecb14a4036881239b",
+      "verified": 4,
+      "versioned": true
+    },
+    "LateBind-Next-II-Mix.zip": {
+      "sha": "cb57da06fedec29be8833bb075a0382308f3c94eeb966723a881a1f9298b1b91",
+      "verified": 10,
+      "versioned": true
+    },
+    "LateBind-Next-II-Offsets.zip": {
+      "sha": "fcb5aad7890e08d8e61afab703b20cd0ced265013bfa28d27d28596cb9eaafe2",
+      "verified": 13,
+      "versioned": true
+    },
+    "LateBind-Next-II-Order.zip": {
+      "sha": "77e0323f1733fe6f8f2b9751f927778eb76a0c8cdb7e6f0c74d7ceb2ed5e27cb",
+      "verified": 10,
+      "versioned": true
+    },
+    "LateBind-Next-II-Replica.zip": {
+      "sha": "b52f23ec9d387930e6f34bd92e287f8150c493cd0d12aee8a23a39da4de009b0",
+      "verified": 9,
+      "versioned": true
+    },
+    "LateBind-Next-II-Resume.zip": {
+      "sha": "12ffb8cc35c6b0efd22bf3cac876d3d65695c3baeac797716fc4f21ac605527a",
+      "verified": 5,
+      "versioned": true
+    },
+    "LateBind-Next-III-Joint.zip": {
+      "sha": "d4c86884d73e5cf792a257646bbf585b87204cac50ff50353efbc06e209fb9b0",
+      "verified": 13,
+      "versioned": true
+    },
+    "LateBind-Next-III-Order.zip": {
+      "sha": "dcc9a487d53b643f4173c77c5cddcd24c00be2f3aa2a799b5debb4edfe16303d",
+      "verified": 73,
+      "versioned": true
+    },
+    "LateBind-Next-III-Pilot.zip": {
+      "sha": "209a93567c6a8c3064e8acb3da7f4e3a4e47d697c909c553053ef8ddb3bc8943",
+      "verified": 25,
+      "versioned": true
+    },
+    "LateBind-Next-III-Records.zip": {
+      "sha": "6fdb6e3915fa0f9ee641cc3f7d6652afe090523cb8b3c3add8a05df719ff11bd",
+      "verified": 1151,
+      "versioned": true
+    },
+    "LateBind-Next-III-Seed23.zip": {
+      "sha": "e6898d8a6fc6e9ef7b902ed8f3844b18d586c172c0cdc9ac64c96eef6fa5a52b",
+      "verified": 33,
+      "versioned": true
+    },
+    "LateBind-Next-III-Seed47.zip": {
+      "sha": "2cd39c6407dcf01ce3ad43938289452093490dacc1806058551577b381dc44f4",
+      "verified": 25,
+      "versioned": true
+    },
+    "LateBind-Next-III-Timing.zip": {
+      "sha": "afe8c67b4f15f73118cb063877362e55886059073820353813b9a5a332c9642d",
+      "verified": 50,
+      "versioned": true
+    }
+  },
+  "legacy": {
+    "dev": [
+      "州",
+      "阳，",
+      "宁",
+      "阳，",
+      "州",
+      "阳，",
+      "宁",
+      "阳，",
+      "福州",
+      "济南",
+      "济南",
+      "福州"
+    ],
+    "forms": [
+      {
+        "both": "256",
+        "changed": "256",
+        "clusters": "64",
+        "dual": "256",
+        "em": "512",
+        "four": "128",
+        "level": "1",
+        "model": "read-mean-B-11-331",
+        "panel": "novel",
+        "partition": "form"
+      },
+      {
+        "both": "0",
+        "changed": "187",
+        "clusters": "64",
+        "dual": "167",
+        "em": "0",
+        "four": "0",
+        "level": "2",
+        "model": "read-mean-B-11-331",
+        "panel": "novel",
+        "partition": "form"
+      },
+      {
+        "both": "256",
+        "changed": "256",
+        "clusters": "64",
+        "dual": "256",
+        "em": "512",
+        "four": "128",
+        "level": "3",
+        "model": "read-mean-B-11-331",
+        "panel": "novel",
+        "partition": "form"
+      },
+      {
+        "both": "0",
+        "changed": "176",
+        "clusters": "64",
+        "dual": "137",
+        "em": "0",
+        "four": "0",
+        "level": "4",
+        "model": "read-mean-B-11-331",
+        "panel": "novel",
+        "partition": "form"
+      },
+      {
+        "both": "256",
+        "changed": "256",
+        "clusters": "64",
+        "dual": "256",
+        "em": "512",
+        "four": "128",
+        "level": "1",
+        "model": "read-mean-B-23-331",
+        "panel": "novel",
+        "partition": "form"
+      },
+      {
+        "both": "0",
+        "changed": "171",
+        "clusters": "64",
+        "dual": "98",
+        "em": "11",
+        "four": "0",
+        "level": "2",
+        "model": "read-mean-B-23-331",
+        "panel": "novel",
+        "partition": "form"
+      },
+      {
+        "both": "256",
+        "changed": "256",
+        "clusters": "64",
+        "dual": "256",
+        "em": "512",
+        "four": "128",
+        "level": "3",
+        "model": "read-mean-B-23-331",
+        "panel": "novel",
+        "partition": "form"
+      },
+      {
+        "both": "0",
+        "changed": "157",
+        "clusters": "64",
+        "dual": "92",
+        "em": "2",
+        "four": "0",
+        "level": "4",
+        "model": "read-mean-B-23-331",
+        "panel": "novel",
+        "partition": "form"
+      },
+      {
+        "both": "210",
+        "changed": "212",
+        "clusters": "64",
+        "dual": "210",
+        "em": "464",
+        "four": "102",
+        "level": "1",
+        "model": "read-mean-B-47-331",
+        "panel": "novel",
+        "partition": "form"
+      },
+      {
+        "both": "6",
+        "changed": "159",
+        "clusters": "64",
+        "dual": "132",
+        "em": "200",
+        "four": "0",
+        "level": "2",
+        "model": "read-mean-B-47-331",
+        "panel": "novel",
+        "partition": "form"
+      },
+      {
+        "both": "201",
+        "changed": "206",
+        "clusters": "64",
+        "dual": "201",
+        "em": "452",
+        "four": "99",
+        "level": "3",
+        "model": "read-mean-B-47-331",
+        "panel": "novel",
+        "partition": "form"
+      },
+      {
+        "both": "0",
+        "changed": "126",
+        "clusters": "64",
+        "dual": "108",
+        "em": "71",
+        "four": "0",
+        "level": "4",
+        "model": "read-mean-B-47-331",
+        "panel": "novel",
+        "partition": "form"
+      }
+    ],
+    "went": {
+      "both": 6,
+      "dual": 734
+    }
+  }
+}
