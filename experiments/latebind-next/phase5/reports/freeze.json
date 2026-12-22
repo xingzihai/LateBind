@@ -1,0 +1,178 @@
+{
+  "command": "python phase5/freeze5.py confirm 8",
+  "confirmed_data": "a59a765f1c5eb91d0a5437f7412b7b0b78688a58835a7b9bb6d60df1d9444214",
+  "files": {
+    "modern/README.md": "71555936d10da30761e6f7d290bcd9b1ff2c9d7f8e48153c47e95153096b8a7c",
+    "modern/common.py": "d7a6a79db3369bfd57eabb93e79f58d44f9710e6168ae7c3293afbdd3c540f49",
+    "modern/corpus.py": "26201cc6283c4c23f326febffc13ad42c5eac6064e31cacff0291e21934e96ff",
+    "modern/decode.py": "e14b996b4b04c03110ee75c9efa7e3f412096041832e9f5088bff29a051a0c4d",
+    "modern/evaluate.py": "eec5828bc6f22c18295f7e168164f880d4377f8a7bbba1ffc8542ab7ce18fd7a",
+    "modern/fetch.py": "01a15a8cc810e6d5951f70faaa9d978d4a0812fdf1204aec8c1545e5f288d01d",
+    "modern/net.py": "a3f054f9a071229bb7a44295652f1e6787f1b83482490927f1346195bc03ab7a",
+    "modern/pack.py": "addd0814cba108eb33a6b353800e56f7b28409ad9e9dd0e5ff946be87eec9294",
+    "modern/pilot.py": "07b166b5236efd70c3fa48c9a5f6239ce5f3748e5f235b4a637d4e46f6e1af2d",
+    "modern/pointer.py": "b7a9b8d90ec5922a0b811b1027964415628bce98a4c7a4408b58d212175cbe68",
+    "modern/scenes.py": "7095b56d5aeae7429cef54a0bbe8a9859dfaa41c2116e0f01646d90c4f14c55d",
+    "modern/segmentation.py": "60491f7d827206292a1100d7bba90bf86b76c86b109c96522e5b0b078445f146",
+    "modern/sources.json": "56d50d0bfa3d18d5eeb1de4c69eadd04db2962aa30ade405cde531c0bc4c7b4d",
+    "modern/tokenizer.py": "226e613c9336c95be9c908788a985d78e7395c25653ae3e9b2e3cd4c3d75c7c8",
+    "next.json": "d9e2196977351eca2a7da1673093ad6c7fa1e8a966b9c6ce275d47e971e27f6c",
+    "phase2/BACKENDS.md": "b67e462469bc779a95cfcdeb85699eff2d4b7168a362d22a4d2d78d2f7a821b8",
+    "phase2/address.py": "25ff28978f5d77081ccd191ba116aa8598e1df5c40da14bd804dae2597b55a20",
+    "phase2/shortcuts.py": "1e6d7001a39aecdcbd9d7ff80df8fc8fe062e5cb7d3190022b9665d0160d82ef",
+    "phase3/REPRODUCE.md": "6038cc2de3155f30b822fcb1adc14691a464f359f076679f08b6c1ef07bfeba8",
+    "phase3/fit3.py": "3ea1d585c3cb18e8f9f11ca6d302ae42c80d718f34fc43dac2aa51263f8dd187",
+    "phase3/metrics3.py": "ec826d252d3e2f1f660e8b18df47286ae5ab83c6d8d5f0b511b0ae798dff6eb8",
+    "phase3/p3data.py": "41a07027ecaa882c6b6fe58932c0b8298ae67cc36a72b45545a12f6ee8fcb428",
+    "phase3/score3.py": "c104bde215eb9f05f6acd60ed78b920fa8c88177b12ce48def245ca5de96fdb8",
+    "phase4/HANDOFF.md": "f6227acfb909bd1118ea194245d16e85014cc16567622e98ccad828c0f451d10",
+    "phase4/RECOVERY.md": "2f6f4f1d6dc08d4e275575d2fe2b88a890b342087bcffc0bc2085f14b4b0f87c",
+    "phase4/REPORT.md": "f697ccced8d4296f27ae75d5576667707c64e7bd143e2b34481e875df61d3b9b",
+    "phase4/REPRODUCE.md": "9da2d8cd9e8939841c059a28b1cec4f6ea183716851876277cccdfea316994f8",
+    "phase4/data4.py": "6ae159027b948cb91595380e529001718e3ede2f0812cb8e067f4f7da193cf1b",
+    "phase4/fork4.py": "7a436dc33d5072eda760adb017cb302f3e17f9840de0e5bacc904f17c371636f",
+    "phase4/panels4.py": "6760b784b0f941cdb74bd54cfe487dd490b13d79e32d034d8aef909747a9192d",
+    "phase4/reports/confirm-main.csv": "640cd64558ce3f8928657c3bd96f1d69c6dd24700f6e8ae94ab78c018e24b37b",
+    "phase4/reports/core-fit.csv": "f667d95d4b0978bd408d36083225bdf21f21c48bb9ef47608740d4d7826e1876",
+    "phase4/reports/data.json": "094843777e660e26cf5e31457c3cc36614d2e6b82c99ee50ddf2078cb971c795",
+    "phase4/reports/inputs.json": "9360359be89b506a0d4354b9a3fdb70eba2e157fe7ae13e08d6b40ae9ba19ba1",
+    "phase4/reports/panels.json": "e7726e76daf20b7c0fb551f4d87aeffc12f67c7e2c3776406e24aacb756ef808",
+    "phase4/score4.py": "3e5bdb0af5ecde31df3cb52bdbaf0d63ace208c3da73d0001b9f3a18ad835dd8",
+    "phase4/train4.py": "e30f00d9ba2dc46d73260f611128ff464db1d5ea87a36b235ddba72f9db38652",
+    "phase5/PROTOCOL.md": "ea88f1e0831b8af7315c5e6dc6de130dda304ea87baaa8ef94d705ac1b99d83a",
+    "phase5/RESEARCH_PLAN.md": "60ab090ec7560ca813b7d37795feafaa0fba3064a46639355da1d3257ac4d403",
+    "phase5/TASK.md": "0963e966725ff2f3afe145de9eb8992b61c3826f948a217406eedb655ccaf1f2",
+    "phase5/archive5.py": "15db0b691fc3dfd4941cdc7cfd3af9e70d5d1709f0f75db72e20a2f8fa1030e5",
+    "phase5/audit5.py": "a00d646cc18c18b250b213d3dfd515c1a99a0be79b2504cab3ddc434d28425b0",
+    "phase5/data5.py": "545cdcd1dedcf72337beecacb0aae2231661a7029875211311487d60cd8cb1e9",
+    "phase5/diagnose5.py": "c0277694325acd67a31bc49b247017f3dc5a27258d6fdf4e8b3a12e2a4c68d99",
+    "phase5/effects5.py": "1c67d06af2dd43690203e95257f5125e8d5bb87c58cbca4fc3f237af2c05ff37",
+    "phase5/eval5.py": "9b1a91fe96656e214e42dc6523692c0ef5dda9f9960a57b5ade2345c00488be2",
+    "phase5/explore5.py": "c4ac98f79c0fb019ba8c1b3470f693e3231b838a2d9a45f49e7d1f4a9f587e5e",
+    "phase5/freeze5.py": "03864bc85a3301c53f68c23b657a8f4ddcbda2035b2113f4500520ace9a5ac81",
+    "phase5/lock5.py": "d61c3f8d1848d91c6aa9345843255559851b8a145fa99c721f82a9ff4cc6fabf",
+    "phase5/pipeline5.py": "82e4bb1412826c249245db1f802510785452ef3e7979b3ba54625fdbe0ff4865",
+    "phase5/reports/data.json": "8b0713d939dd80e483f0f103806b0c658e787719b37afbbe9cc22e96811b9c44",
+    "phase5/reports/dev-main.csv": "a00a87951df9b32f34039e495480f9278fb794cb1daaf02f6043f6eb5733e2f6",
+    "phase5/reports/dev-stable.csv": "a52412624e6f69d69bc49a94e3e9b52c108ac5d00132314fc6106bf2dad97b9e",
+    "phase5/reports/fit.csv": "0d46fe54c410f19d8ef20e53756edfa4d83d128aa089fc80572812bc8d5522cc",
+    "phase5/reports/inputs.json": "42a4029c139844e945d69279dfc734a3e34541a91cf77bd314991e488f7b63ed",
+    "phase5/reports/prefix.csv": "906aa225382d79ee6ef967249ddee1d24111e7247b60e7ecbb5f0d40dc790d93",
+    "phase5/reports/recovery.json": "6ba2b3bda11830e9d10c03d2a61f5f3d80ccdb0de95910ddf6e8f5c2f6ba6c5c",
+    "phase5/reports/setup.json": "6361599fa13417e7a4d20ef4d39786ac8b13a77fbdb31a038b5c01d88ed52efa",
+    "phase5/reports/test.json": "6ed98a61ce3bb9198729872c97f3ab19e774bfa3843183703d911aee7647ea3e",
+    "phase5/reports/training.csv": "9dc6598d1e24980425023903aa8c924b1bfd2116b5f1ce159b19392ccbfb60e3",
+    "phase5/reports/trajectory.csv": "aa6a35556dc87569da01d77fcafa7998b37ce5ceda466f23ca565c2ec724d8b7",
+    "phase5/spool5.py": "2511751b46ceca032ecd704d88ca18601e3777451290c20281fd105a64f5d01f",
+    "phase5/stats5.py": "13b34a391778acea818939aa467477399627abb1fb6aa8fb20e0e2a231f93d3c",
+    "phase5/tiny5.py": "59b4fbc5753f30fd830ed2150c5d563255767cea77f9e1dc5c8732ec589a06dd",
+    "phase5/train5.py": "8214167406a21ea263ff41ef7f88c196042d7ac26e8a3dd3b1214d4fde37a872",
+    "phase5/verify5.py": "19a0294d1262c321da757970fe4005aafab29e7f34728f345d61fb9b06e2505b"
+  },
+  "models": {
+    "V5-H-A-11-331": {
+      "full": "e532ee1647fbfbb476da45cb6948818b1198ae4a22519f45ed20c551be811437",
+      "sha": "00a7f20183f6c0613d9d9a93d1d768eaead7b4cd167327c28226b4b86a7e73e3",
+      "step": 128
+    },
+    "V5-H-A-11-907": {
+      "full": "9c78d791a2d1df704e1b93b4703245d29fa4569f6d62222fcfee37cfa73db0ab",
+      "sha": "7a0301fd62a9fa1d90cbf65545cde0a13a6ffba7b85136ee2c5fd5800beae9ba",
+      "step": 128
+    },
+    "V5-H-A-23-331": {
+      "full": "c3e37bbc83d01e1826cf5a27e8ebf210e95d937e80f357b2fb3a321adda9abed",
+      "sha": "1b968a7670b09a63fc9d37c5779121c7aa528e7085021ecdee43b60c26cfdb33",
+      "step": 128
+    },
+    "V5-H-A-23-907": {
+      "full": "25c1fbe8e43ae814389fdbb6aeac4f2bcf5e65f442dbb88cdc8b2442df9589db",
+      "sha": "a16daa4a077d6e3bda7ff48662adfb16ebb4ab0f3b41cea323b3a4f4dfb9bdf7",
+      "step": 128
+    },
+    "V5-H-A-47-331": {
+      "full": "f3f0ad6cc3aa969e8181cf3243d631b5ab1831dd6c665e7828d198fc6e0039f3",
+      "sha": "b29195a4f3d5987c8ef862bf6c163fe91d2bf710bb7bee4438427d036d019cc5",
+      "step": 128
+    },
+    "V5-H-A-47-907": {
+      "full": "ea0a3d7f24afe1d13a11db9a4bb209daf6d2b418527f49a59fb6bcc44655b8e0",
+      "sha": "05d648f3b997d77df88d68ee95659ac800307f72f68596a84ae190749b739f28",
+      "step": 128
+    },
+    "V5-H-B-11-331": {
+      "full": "7ed109bf8cd630e2a28a3b86aee479cd652c2cb53579be3eace754a68b5ca2a3",
+      "sha": "3a530dafc0b922b5f0404533d82533f67a2bd948e70f59baa3df0cf44ec334aa",
+      "step": 512
+    },
+    "V5-H-B-11-907": {
+      "full": "2501732c2790df02969ca39d3bbe94c38ad404ae21b2a5c6b5bef7dfc69fc78b",
+      "sha": "ac352316bb4cf4716a20de622f7dfa9f364ca2c01a0b5aaf3a3ffea6e7931015",
+      "step": 512
+    },
+    "V5-H-B-23-331": {
+      "full": "df8eda074b88a9ff2b013a6cb575f35c73f058ed6fdec5e622127e4ab9268661",
+      "sha": "ac47d0019f9ed4e042fe1345e795932b100f10b3de64c7dbdd932596fcd35c5b",
+      "step": 512
+    },
+    "V5-H-B-23-907": {
+      "full": "398b15c84870b4cdf5e5ebe96ed9cebb443919d55c367499109a7a34baa7fa45",
+      "sha": "6cc87e87fa40bd0d2706e62aed9ffb355a61f2cddc2e27c30bf6a8244b9cfac5",
+      "step": 512
+    },
+    "V5-H-B-47-331": {
+      "full": "9d1079687a6714940ac19e118efc2dc200a198c07e6b837f7e852127a7638349",
+      "sha": "9f90e13dd925f63f9406f6e1167fa03caaa1f7c2242f29121b32debd8d2ded0c",
+      "step": 512
+    },
+    "V5-H-B-47-907": {
+      "full": "9a18bd4c76b3afe99b32854ab6be621f728afc841a9fe23fb8be382b094d7dac",
+      "sha": "b60a8cf070919432faffd4dffaa5b955ba15d28dc43463e1af94e24cf1385fdf",
+      "step": 512
+    },
+    "V5-H-C-11-331": {
+      "full": "1fe772e7b4ddbf2d4e96c6640b4aba8afaf4966d6e5b164a1609fbce0c413afe",
+      "sha": "3aa18d026e1276f52c9e62c4a8798a5e5837315b0931dfdf9f7b18c3085c7bae",
+      "step": 512
+    },
+    "V5-H-C-11-907": {
+      "full": "9f8b6449ab6bae1467b34647c7404589c8e4c24271e72ae43fcd1794e207bae3",
+      "sha": "d0682e4f1ad71c5c7f55c5edd27f23fb8797b0aa51fbcd766d196cd0dc00cbdc",
+      "step": 512
+    },
+    "V5-H-C-23-331": {
+      "full": "5478e39960f0a771f1dfd07856584945eeb548cee20603c0d1d3d5ccee67150a",
+      "sha": "11f28ff365e12ada3d2b0afa4a98afe24da06b22f7ff6a18949d23ee2cb4e028",
+      "step": 512
+    },
+    "V5-H-C-23-907": {
+      "full": "e3924214982f8f293264acf185863addc04bcb5f485e60a767e2d21b7c9e6379",
+      "sha": "8c7a3b8ea5360a38fdff4fc24fed934b45f726c6ad3256135392c9e6ef7c7538",
+      "step": 512
+    },
+    "V5-H-C-47-331": {
+      "full": "bacd9f7efa05148155c9991cfce63ffada20f83465b9957fa7be574c4c45bd77",
+      "sha": "ec91b5c137eb98e4f28ca920e0e9719be6170cf0d6e6e63c024618d57a25dcaf",
+      "step": 512
+    },
+    "V5-H-C-47-907": {
+      "full": "e9704fd38e910cac0cc5b4108b05a21c899a1d244c4373062592de762bb589cb",
+      "sha": "d408c5492ace0890cc1d7d9aec42124ec3d1d02199162c041ac584047882a527",
+      "step": 512
+    }
+  },
+  "panels": [
+    "diff",
+    "first",
+    "last",
+    "rect3",
+    "rect4",
+    "seen",
+    "reverse",
+    "neutral",
+    "mask"
+  ],
+  "primary": "C-B last group",
+  "replicates": 10000,
+  "seed": 55109
+}
