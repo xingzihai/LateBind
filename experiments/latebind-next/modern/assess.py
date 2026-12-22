@@ -75,5 +75,17 @@ if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('mode',choices=['read','post','multi','attention'])
     p.add_argument('splits',nargs='+',choices=['tune','scenes-tune','dialog_dev','public_dev','scenes-challenge'])
+    p.add_argument('--workers',type=int,help='Concurrent splits (attention defaults to 4, others 1)')
     args=p.parse_args()
-    run(args.mode,args.splits)
+    n=args.workers if args.workers is not None else (4 if args.mode=='attention' else 1)
+    if n<1 or len(set(args.splits))!=len(args.splits):
+        p.error('positive workers and unique splits required')
+    if n==1 or len(args.splits)==1:
+        run(args.mode,args.splits)
+    else:
+        # Each child loads the same snapshot. No shared output paths between splits.
+        from concurrent.futures import ProcessPoolExecutor
+        cost=['public_dev','scenes-challenge','tune','dialog_dev','scenes-tune']
+        with ProcessPoolExecutor(max_workers=min(n,len(args.splits))) as pool:
+            jobs=[pool.submit(run,args.mode,[s]) for s in sorted(args.splits,key=cost.index)]
+            for j in jobs: j.result()
