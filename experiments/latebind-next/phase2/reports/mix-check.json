@@ -1,0 +1,50 @@
+{
+  "attention-extract": {
+    "coordinates": 30,
+    "error": 1.684185547967676e-09
+  },
+  "attention-generate": {
+    "coordinates": 30,
+    "error": 7.769389673284444e-09
+  },
+  "attention-span": {
+    "coordinates": 30,
+    "error": 1.5926846438190282e-08
+  },
+  "attention-token": {
+    "coordinates": 30,
+    "error": 1.57561637219791e-08
+  },
+  "post-extract": {
+    "coordinates": 30,
+    "error": 2.0271358945102056e-08
+  },
+  "post-generate": {
+    "coordinates": 30,
+    "error": 2.567884422134877e-08
+  },
+  "post-span": {
+    "coordinates": 30,
+    "error": 6.16011341936229e-09
+  },
+  "post-token": {
+    "coordinates": 30,
+    "error": 5.4050828931469974e-09
+  },
+  "read-extract": {
+    "coordinates": 30,
+    "error": 1.9983333737760844e-09
+  },
+  "read-generate": {
+    "coordinates": 30,
+    "error": 7.820376202046834e-08
+  },
+  "read-span": {
+    "coordinates": 30,
+    "error": 2.2770561639170266e-08
+  },
+  "read-token": {
+    "coordinates": 30,
+    "error": 2.3400426711058316e-08
+  }
+}
