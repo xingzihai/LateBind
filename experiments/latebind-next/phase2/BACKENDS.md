@@ -75,3 +75,46 @@ LATEBIND_RUN=runs/infer python phase2/inference.py runs/infer/mix-read-span-11.n
 ```
 
 两个接口都要求正文每字恰好一个词元，遇到词表字节回退会报错。地址模型只允许一段连续文字或特殊回答。统一生成模型最多输出 17 个词元，遇到控制符结束。推理包仅对应研究检查点，不可用作可靠问答服务。
+
+## 追加复验和汇总
+
+使用前述命令已完成的工作目录。先保存 12 个主地址权重，再运行以下命令。每个试验均可单独调用。确认命令应在冻结全部方案后运行。
+
+```sh
+python phase2/table.py
+for m in post read attention multi; do
+  for seed in 11 23 47; do python phase2/filter.py "$m" "$seed"; done
+done
+python phase2/logbook.py filters
+python phase2/clauses.py
+python phase2/replicate.py replicate --workers 4
+python phase2/replicate.py confirm --workers 4
+for h in token span; do
+  for seed in 11 23 47; do python phase2/channels.py "$h" "$seed"; done
+  python phase2/memory_eval.py "$h" --split confirm
+done
+python phase2/logbook.py mix
+python phase2/paired.py
+python phase2/summarize.py
+python phase2/bench.py
+```
+
+输出包使用 `python phase2/archive.py base runs/Address.zip` 等命令制作，目标必须尚不存在。base、offset、order、mix、replica、resume 分别打包主地址、移位实验、其他随机性、初始输出头、追加种子和 read 初始种子的优化器。最后一包包含已经完成的步 512，主要用于延续研究或复核状态。修改预算续训需要新建学习率日程，不能仅修改 --stop。包内 manifest.json 给出每个成员的 SHA-256，外层压缩包的文件时间可能不同。
+
+用已验证的本轮模型包恢复时，将 mix、replica 包中模型与路由器文件放入 runs/phase2。用下面的命令恢复评测需要的只读摘要。数据、分词器按上文从固定版本重建。直接调用 inference.py 不需要这些摘要。
+
+```sh
+python - <<'PY'
+from pathlib import Path
+import json
+from common import write,digest
+from shortcuts import OUT,REPORT
+for name,rec in json.loads((REPORT/'mix-training.json').read_text()).items():
+    w=OUT/(name+'.npz')
+    if not w.exists(): continue
+    assert digest(w)==rec['sha256']
+    write(w.with_suffix('.json'),rec)
+PY
+```
+
+训练过程中中断时，保留当前 runs/phase2/*.resume，重跑相同训练命令。检验已归档的最终优化器时，运行 `python phase2/restore.py 权重包路径 新目录`，从状态中显式恢复训练历史与权重。原始训练循环在第 512 步已完成时会跳过写历史的步骤。若本机另有原始训练输出可加 --compare 核对全部张量和每步历史。恢复生成的文件不要覆盖在研权重。仅在自己的受信任副本运行。
