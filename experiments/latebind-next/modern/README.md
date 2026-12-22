@@ -1,6 +1,6 @@
 # 现代中文试验
 
-[研究方案](../PLAN.md) · [来源与版本](sources.json)
+[本轮试跑报告](RESULTS.md) · [研究方案](../PLAN.md) · [来源与版本](sources.json)
 
 所有命令均从 `experiments/latebind-next` 执行。原始语料、生成样本、缓存与权重默认只写入 `runs/modern/`。用 `LATEBIND_RUN` 可指定独立目录。提交仅包含构建方法、校验值和汇总。运行 `python modern/fetch.py` 按固定提交下载并校验，已有文件只读。离线时将清单所列原文件按 file 字段放在 raw 子目录并使用 `--offline`。
 
