@@ -154,3 +154,12 @@ LATEBIND_RUN=runs/inference python modern/extract.py read '上海在浙江和江
 ```
 
 第一次抽取对照使用种子 11。看到这次的调参得分后，又增加 23 和 47 两次初始化复核，训练问题、顺序和评测样本保持固定。使用 `python modern/pointer.py read --seed 23` 等命令复现。额外运行的文件名带种子后缀。推理包中的抽取对照统一用种子 11，没有按分数择优。种子扩展仅用于抽取分支，不等同于原始计划中自然文本训练的三种子确认。
+
+## 单步解码测时
+
+```sh
+python modern/tests/decode_checks.py
+python modern/step_bench.py
+```
+
+[完整测时](reports/step-bench.json) 用同一组固定随机词元预填至目标长度减一。每个形状预热 5 次，打乱模型顺序，交错重复 50 次。只计追加一个输入词元、更新状态并计算下一词元的全部 logits。不计预填、复制起始快照、采样与分词。历史字节按实际状态数组统计，不含权重、中间张量与进程开销。attention 每步拼接 K/V。attention_reserved 复用预分配空间，测前验证两种实现的 logits，比较时采用后者。运行期间 CPU 与其他任务共享，代码为 NumPy 单线程参考实现，无法据此推断优化内核或其他硬件的速度。

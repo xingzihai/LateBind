@@ -10,6 +10,8 @@ for mode in CFG['models']:
     w=init(mode,11)
     seqs=[list(x) for x in prompts]
     cache=Cache(w,mode,seqs)
+    reserved=Cache(w,mode,seqs) if mode=="attention" else None
+    if reserved: reserved.reserve_attention(cache.pos+6)
     peak=0
     for j in range(6):
         for b,x in enumerate(seqs):
@@ -20,5 +22,7 @@ for mode in CFG['models']:
             assert err<1e-4,(mode,b,j,err)
         ids=[777+j,111+j]
         cache.step(ids)
+        if reserved:
+            assert np.max(abs(cache.logits-reserved.step(ids)))<1e-4
         for seq,i in zip(seqs,ids):seq.append(i)
     print(mode,peak)

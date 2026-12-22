@@ -66,6 +66,17 @@ class Cache:
             h=mix(w,j,h,y)
         self.logits=norm(h[:,-1],w['final'])[0]@w['E'].T
 
+    def reserve_attention(self,capacity):
+        """Optional fixed allocation for benchmarking and streaming without KV copies."""
+        if self.mode!='attention' or capacity<self.pos:
+            raise ValueError('need attention and sufficient capacity')
+        def reserve(a):
+            z=np.empty((*a.shape[:2],capacity,a.shape[-1]),dtype=a.dtype)
+            z[:,:,:self.pos]=a
+            return z
+        self.buffers=[(reserve(k),reserve(v)) for k,v in self.state]
+        self.state=[(k[:,:,:self.pos],v[:,:,:self.pos]) for k,v in self.buffers]
+
     def step(self,ids):
         B,w=self.B,self.w
         h=w['E'][np.asarray(ids)][:,None,:]
@@ -81,8 +92,15 @@ class Cache:
                 def rope(a):
                     u,z=a[...,0::2],a[...,1::2]
                     return np.stack((u*co-z*si,u*si+z*co),axis=-1).reshape(a.shape)
-                keys=np.concatenate((cache[0],rope(k)),axis=2)
-                vals=np.concatenate((cache[1],v),axis=2)
+                if hasattr(self,'buffers'):
+                    keys,vals=self.buffers[i]
+                    if self.pos>=keys.shape[2]: raise ValueError('KV capacity reached')
+                    keys[:,:,self.pos:self.pos+1]=rope(k)
+                    vals[:,:,self.pos:self.pos+1]=v
+                    keys,vals=keys[:,:,:self.pos+1],vals[:,:,:self.pos+1]
+                else:
+                    keys=np.concatenate((cache[0],rope(k)),axis=2)
+                    vals=np.concatenate((cache[1],v),axis=2)
                 self.state[i]=(keys,vals)
                 score=(rope(q)@keys.swapaxes(-1,-2))*(d**-.5)
                 score+=np.where(np.arange(self.pos+1)<self.starts[:,None],-np.inf,0)[:,None,None,:]

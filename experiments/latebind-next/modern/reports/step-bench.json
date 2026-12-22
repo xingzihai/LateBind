@@ -1,0 +1,226 @@
+{
+  "by_shape": {
+    "1x128": {
+      "attention": {
+        "history_bytes": 2097152,
+        "p50_ms": 3.6492544999999996,
+        "p95_ms": 4.9054815
+      },
+      "attention_reserved": {
+        "history_bytes": 2097152,
+        "p50_ms": 3.565903,
+        "p95_ms": 4.5512074
+      },
+      "multi": {
+        "history_bytes": 88064,
+        "p50_ms": 2.9754055,
+        "p95_ms": 3.9021898
+      },
+      "post": {
+        "history_bytes": 8192,
+        "p50_ms": 3.1586925,
+        "p95_ms": 3.9338267
+      },
+      "read": {
+        "history_bytes": 8192,
+        "p50_ms": 2.90914,
+        "p95_ms": 3.9903483999999994
+      }
+    },
+    "1x256": {
+      "attention": {
+        "history_bytes": 4194304,
+        "p50_ms": 4.365667999999999,
+        "p95_ms": 5.10491455
+      },
+      "attention_reserved": {
+        "history_bytes": 4194304,
+        "p50_ms": 3.8342745000000003,
+        "p95_ms": 5.690393049999999
+      },
+      "multi": {
+        "history_bytes": 88064,
+        "p50_ms": 3.3162010000000004,
+        "p95_ms": 5.134675949999996
+      },
+      "post": {
+        "history_bytes": 8192,
+        "p50_ms": 3.210872,
+        "p95_ms": 3.9699442499999997
+      },
+      "read": {
+        "history_bytes": 8192,
+        "p50_ms": 3.0435334999999997,
+        "p95_ms": 3.87580605
+      }
+    },
+    "1x512": {
+      "attention": {
+        "history_bytes": 8388608,
+        "p50_ms": 4.558114,
+        "p95_ms": 6.333785549999999
+      },
+      "attention_reserved": {
+        "history_bytes": 8388608,
+        "p50_ms": 3.906844,
+        "p95_ms": 5.36546675
+      },
+      "multi": {
+        "history_bytes": 88064,
+        "p50_ms": 3.0299825,
+        "p95_ms": 3.8314727
+      },
+      "post": {
+        "history_bytes": 8192,
+        "p50_ms": 2.9352489999999998,
+        "p95_ms": 4.1213909
+      },
+      "read": {
+        "history_bytes": 8192,
+        "p50_ms": 2.893812,
+        "p95_ms": 3.8153083
+      }
+    },
+    "1x64": {
+      "attention": {
+        "history_bytes": 1048576,
+        "p50_ms": 3.528261,
+        "p95_ms": 4.3833929
+      },
+      "attention_reserved": {
+        "history_bytes": 1048576,
+        "p50_ms": 3.3498285,
+        "p95_ms": 4.445291199999999
+      },
+      "multi": {
+        "history_bytes": 88064,
+        "p50_ms": 2.9151045,
+        "p95_ms": 4.007115649999999
+      },
+      "post": {
+        "history_bytes": 8192,
+        "p50_ms": 3.087869,
+        "p95_ms": 3.876178499999999
+      },
+      "read": {
+        "history_bytes": 8192,
+        "p50_ms": 2.909165,
+        "p95_ms": 3.7868198999999994
+      }
+    },
+    "8x128": {
+      "attention": {
+        "history_bytes": 16777216,
+        "p50_ms": 11.152221,
+        "p95_ms": 15.66690855
+      },
+      "attention_reserved": {
+        "history_bytes": 16777216,
+        "p50_ms": 10.156183,
+        "p95_ms": 15.8670576
+      },
+      "multi": {
+        "history_bytes": 704512,
+        "p50_ms": 7.774002,
+        "p95_ms": 11.91612425
+      },
+      "post": {
+        "history_bytes": 65536,
+        "p50_ms": 8.291265,
+        "p95_ms": 12.1526857
+      },
+      "read": {
+        "history_bytes": 65536,
+        "p50_ms": 7.6376405,
+        "p95_ms": 11.652980399999999
+      }
+    },
+    "8x256": {
+      "attention": {
+        "history_bytes": 33554432,
+        "p50_ms": 16.783195499999998,
+        "p95_ms": 23.90312835
+      },
+      "attention_reserved": {
+        "history_bytes": 33554432,
+        "p50_ms": 14.590467499999999,
+        "p95_ms": 18.29719145
+      },
+      "multi": {
+        "history_bytes": 704512,
+        "p50_ms": 10.5399685,
+        "p95_ms": 13.315852199999998
+      },
+      "post": {
+        "history_bytes": 65536,
+        "p50_ms": 8.694492,
+        "p95_ms": 11.97814105
+      },
+      "read": {
+        "history_bytes": 65536,
+        "p50_ms": 9.874128500000001,
+        "p95_ms": 12.03034505
+      }
+    },
+    "8x512": {
+      "attention": {
+        "history_bytes": 67108864,
+        "p50_ms": 36.6910245,
+        "p95_ms": 48.75592795
+      },
+      "attention_reserved": {
+        "history_bytes": 67108864,
+        "p50_ms": 16.4763755,
+        "p95_ms": 20.703372
+      },
+      "multi": {
+        "history_bytes": 704512,
+        "p50_ms": 9.1163895,
+        "p95_ms": 12.40434245
+      },
+      "post": {
+        "history_bytes": 65536,
+        "p50_ms": 9.2137955,
+        "p95_ms": 12.5552892
+      },
+      "read": {
+        "history_bytes": 65536,
+        "p50_ms": 8.473386,
+        "p95_ms": 11.78929385
+      }
+    },
+    "8x64": {
+      "attention": {
+        "history_bytes": 8388608,
+        "p50_ms": 9.9601945,
+        "p95_ms": 14.44064435
+      },
+      "attention_reserved": {
+        "history_bytes": 8388608,
+        "p50_ms": 9.154648,
+        "p95_ms": 13.727701399999999
+      },
+      "multi": {
+        "history_bytes": 704512,
+        "p50_ms": 8.272666000000001,
+        "p95_ms": 12.32025485
+      },
+      "post": {
+        "history_bytes": 65536,
+        "p50_ms": 8.259786,
+        "p95_ms": 11.88513895
+      },
+      "read": {
+        "history_bytes": 65536,
+        "p50_ms": 7.9476165000000005,
+        "p95_ms": 12.083405149999999
+      }
+    }
+  },
+  "fp32": true,
+  "iterations": 50,
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "step_includes_logits": true,
+  "warmup": 5
+}
