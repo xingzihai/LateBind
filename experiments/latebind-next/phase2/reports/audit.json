@@ -1,0 +1,372 @@
+{
+  "comparisons": {
+    "multi-read-base-11": {
+      "ci": [
+        0.11946614583333331,
+        0.16438802083333331
+      ],
+      "delta": 0.14127604166666666
+    },
+    "multi-read-base-23": {
+      "ci": [
+        0.14778645833333331,
+        0.18717447916666666
+      ],
+      "delta": 0.16731770833333334
+    },
+    "multi-read-base-47": {
+      "ci": [
+        0.1953125,
+        0.24609375
+      ],
+      "delta": 0.2197265625
+    },
+    "multi-read-base-fixed": {
+      "ci": [
+        0.15885416666666669,
+        0.1941189236111111
+      ],
+      "delta": 0.17610677083333331
+    },
+    "multi-read-shift-11": {
+      "ci": [
+        0.1184814453125,
+        0.16276041666666666
+      ],
+      "delta": 0.13997395833333337
+    },
+    "multi-read-shift-23": {
+      "ci": [
+        0.11067708333333334,
+        0.14485677083333331
+      ],
+      "delta": 0.12760416666666669
+    },
+    "multi-read-shift-47": {
+      "ci": [
+        0.18619791666666666,
+        0.2255859375
+      ],
+      "delta": 0.20540364583333334
+    },
+    "multi-read-shift-fixed": {
+      "ci": [
+        0.14463975694444442,
+        0.1708984375
+      ],
+      "delta": 0.1576605902777778
+    },
+    "post-attention-base-11": {
+      "ci": [
+        -0.009114583333333332,
+        0.026367187499999997
+      ],
+      "delta": 0.008138020833333334
+    },
+    "post-attention-base-23": {
+      "ci": [
+        0.08984375,
+        0.12500813802083321
+      ],
+      "delta": 0.10774739583333334
+    },
+    "post-attention-base-47": {
+      "ci": [
+        -0.060546875,
+        -0.022786458333333332
+      ],
+      "delta": -0.041666666666666664
+    },
+    "post-attention-base-fixed": {
+      "ci": [
+        0.013126627604166666,
+        0.03700086805555555
+      ],
+      "delta": 0.02473958333333333
+    },
+    "post-attention-shift-11": {
+      "ci": [
+        0.003898111979166667,
+        0.04166666666666666
+      ],
+      "delta": 0.022460937499999997
+    },
+    "post-attention-shift-23": {
+      "ci": [
+        0.0927734375,
+        0.13151041666666669
+      ],
+      "delta": 0.1123046875
+    },
+    "post-attention-shift-47": {
+      "ci": [
+        -0.045581054687500004,
+        -0.006184895833333333
+      ],
+      "delta": -0.026041666666666668
+    },
+    "post-attention-shift-fixed": {
+      "ci": [
+        0.02289496527777778,
+        0.04937065972222222
+      ],
+      "delta": 0.03624131944444445
+    },
+    "read-attention-base-11": {
+      "ci": [
+        0.09537760416666666,
+        0.1396484375
+      ],
+      "delta": 0.11686197916666666
+    },
+    "read-attention-base-23": {
+      "ci": [
+        0.22688802083333331,
+        0.2587890625
+      ],
+      "delta": 0.2431640625
+    },
+    "read-attention-base-47": {
+      "ci": [
+        -0.018880208333333332,
+        0.019205729166666664
+      ],
+      "delta": 0.00032552083333333565
+    },
+    "read-attention-base-fixed": {
+      "ci": [
+        0.10828721788194444,
+        0.13216417100694441
+      ],
+      "delta": 0.1201171875
+    },
+    "read-attention-shift-11": {
+      "ci": [
+        0.0888671875,
+        0.13575032552083321
+      ],
+      "delta": 0.11197916666666667
+    },
+    "read-attention-shift-23": {
+      "ci": [
+        0.24869791666666669,
+        0.2841796875
+      ],
+      "delta": 0.2659505208333333
+    },
+    "read-attention-shift-47": {
+      "ci": [
+        -0.0087890625,
+        0.027343749999999997
+      ],
+      "delta": 0.009440104166666664
+    },
+    "read-attention-shift-fixed": {
+      "ci": [
+        0.11620822482638889,
+        0.1423611111111111
+      ],
+      "delta": 0.1291232638888889
+    },
+    "read-post-base-11": {
+      "ci": [
+        0.08854166666666666,
+        0.12923177083333331
+      ],
+      "delta": 0.10872395833333333
+    },
+    "read-post-base-23": {
+      "ci": [
+        0.1171875,
+        0.15364583333333334
+      ],
+      "delta": 0.13541666666666669
+    },
+    "read-post-base-47": {
+      "ci": [
+        0.024088541666666664,
+        0.06087239583333333
+      ],
+      "delta": 0.04199218749999999
+    },
+    "read-post-base-fixed": {
+      "ci": [
+        0.0827907986111111,
+        0.10850694444444443
+      ],
+      "delta": 0.09537760416666666
+    },
+    "read-post-shift-11": {
+      "ci": [
+        0.0703125,
+        0.10904947916666666
+      ],
+      "delta": 0.08951822916666667
+    },
+    "read-post-shift-23": {
+      "ci": [
+        0.1337890625,
+        0.173828125
+      ],
+      "delta": 0.15364583333333331
+    },
+    "read-post-shift-47": {
+      "ci": [
+        0.016601562499999997,
+        0.054361979166666664
+      ],
+      "delta": 0.03548177083333333
+    },
+    "read-post-shift-fixed": {
+      "ci": [
+        0.08051215277777778,
+        0.10557725694444445
+      ],
+      "delta": 0.09288194444444445
+    }
+  },
+  "summary": {
+    "columns": [
+      "strict",
+      "phase_I_normalized",
+      "strict_moved"
+    ],
+    "diff_all": [
+      1107,
+      1136,
+      1190
+    ],
+    "diff_concrete": [
+      1078,
+      1107,
+      1196
+    ],
+    "diff_special": [
+      29,
+      29,
+      -6
+    ]
+  },
+  "tune": {
+    "attention-11-next-227": {
+      "after": 1125,
+      "both": 908,
+      "concrete": 513,
+      "jointly_correct_concrete": 285,
+      "moved_concrete": 496,
+      "normalized": 1147,
+      "normalized_concrete": 515,
+      "strict": 1145
+    },
+    "attention-23-next-227": {
+      "after": 700,
+      "both": 626,
+      "concrete": 157,
+      "jointly_correct_concrete": 50,
+      "moved_concrete": 124,
+      "normalized": 741,
+      "normalized_concrete": 165,
+      "strict": 733
+    },
+    "attention-47-next-227": {
+      "after": 1030,
+      "both": 779,
+      "concrete": 462,
+      "jointly_correct_concrete": 237,
+      "moved_concrete": 454,
+      "normalized": 1027,
+      "normalized_concrete": 478,
+      "strict": 1011
+    },
+    "multi-11-next-227": {
+      "after": 1899,
+      "both": 1764,
+      "concrete": 1385,
+      "jointly_correct_concrete": 1211,
+      "moved_concrete": 1338,
+      "normalized": 1952,
+      "normalized_concrete": 1399,
+      "strict": 1938
+    },
+    "multi-23-next-227": {
+      "after": 1909,
+      "both": 1817,
+      "concrete": 1355,
+      "jointly_correct_concrete": 1178,
+      "moved_concrete": 1269,
+      "normalized": 1994,
+      "normalized_concrete": 1355,
+      "strict": 1994
+    },
+    "multi-47-next-227": {
+      "after": 1690,
+      "both": 1559,
+      "concrete": 1126,
+      "jointly_correct_concrete": 998,
+      "moved_concrete": 1114,
+      "normalized": 1707,
+      "normalized_concrete": 1146,
+      "strict": 1687
+    },
+    "post-11-next-227": {
+      "after": 1194,
+      "both": 1127,
+      "concrete": 536,
+      "jointly_correct_concrete": 493,
+      "moved_concrete": 560,
+      "normalized": 1192,
+      "normalized_concrete": 558,
+      "strict": 1170
+    },
+    "post-23-next-227": {
+      "after": 1045,
+      "both": 1017,
+      "concrete": 471,
+      "jointly_correct_concrete": 425,
+      "moved_concrete": 453,
+      "normalized": 1065,
+      "normalized_concrete": 472,
+      "strict": 1064
+    },
+    "post-47-next-227": {
+      "after": 950,
+      "both": 869,
+      "concrete": 288,
+      "jointly_correct_concrete": 278,
+      "moved_concrete": 347,
+      "normalized": 885,
+      "normalized_concrete": 290,
+      "strict": 883
+    },
+    "read-11-next-227": {
+      "after": 1469,
+      "both": 1435,
+      "concrete": 928,
+      "jointly_correct_concrete": 860,
+      "moved_concrete": 894,
+      "normalized": 1532,
+      "normalized_concrete": 956,
+      "strict": 1504
+    },
+    "read-23-next-227": {
+      "after": 1517,
+      "both": 1451,
+      "concrete": 846,
+      "jointly_correct_concrete": 820,
+      "moved_concrete": 886,
+      "normalized": 1490,
+      "normalized_concrete": 856,
+      "strict": 1480
+    },
+    "read-47-next-227": {
+      "after": 1059,
+      "both": 967,
+      "concrete": 436,
+      "jointly_correct_concrete": 398,
+      "moved_concrete": 490,
+      "normalized": 1029,
+      "normalized_concrete": 453,
+      "strict": 1012
+    }
+  }
+}
