@@ -1,0 +1,1122 @@
+{
+  "mix-read-extract-11-confirm": {
+    "composed_correct_by_kind": {},
+    "distinct": 428,
+    "examples": [
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "春和塘",
+        "row": 2,
+        "text": "静喜欢看书。静和草正在听音乐。春与新东侧相邻。塘与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "塘和春",
+        "row": 3,
+        "text": "静喜欢看书。静和草正在听音乐。塘与新东侧相邻。春与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "",
+        "q": "枫在草的什么方向？",
+        "ref": "北面",
+        "row": 4,
+        "text": "从潮向北走可到枫。汀和树正在听音乐。学校今天开门。从草向北走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "",
+        "q": "枫在草的什么方向？",
+        "ref": "南面",
+        "row": 5,
+        "text": "从潮向南走可到枫。汀和树正在听音乐。学校今天开门。从草向南走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "草和潮",
+        "row": 20,
+        "text": "秋和塘正在听音乐。夏的起点是草。中途经过岛。终点为潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "潮和草",
+        "row": 21,
+        "text": "秋和塘正在听音乐。夏的起点是潮。中途经过岛。终点为草。"
+      }
+    ],
+    "top": [
+      [
+        "",
+        384
+      ],
+      [
+        "证据冲突",
+        303
+      ],
+      [
+        "信息不足",
+        271
+      ],
+      [
+        "枫",
+        11
+      ]
+    ]
+  },
+  "mix-read-extract-23-confirm": {
+    "composed_correct_by_kind": {},
+    "distinct": 604,
+    "examples": [
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "春和塘",
+        "row": 2,
+        "text": "静喜欢看书。静和草正在听音乐。春与新东侧相邻。塘与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "塘和春",
+        "row": 3,
+        "text": "静喜欢看书。静和草正在听音乐。塘与新东侧相邻。春与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "",
+        "q": "枫在草的什么方向？",
+        "ref": "北面",
+        "row": 4,
+        "text": "从潮向北走可到枫。汀和树正在听音乐。学校今天开门。从草向北走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "",
+        "q": "枫在草的什么方向？",
+        "ref": "南面",
+        "row": 5,
+        "text": "从潮向南走可到枫。汀和树正在听音乐。学校今天开门。从草向南走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "草和潮",
+        "row": 20,
+        "text": "秋和塘正在听音乐。夏的起点是草。中途经过岛。终点为潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "潮和草",
+        "row": 21,
+        "text": "秋和塘正在听音乐。夏的起点是潮。中途经过岛。终点为草。"
+      }
+    ],
+    "top": [
+      [
+        "",
+        384
+      ],
+      [
+        "信息不足",
+        274
+      ],
+      [
+        "证据冲突",
+        147
+      ],
+      [
+        "枫",
+        8
+      ]
+    ]
+  },
+  "mix-read-extract-47-confirm": {
+    "composed_correct_by_kind": {},
+    "distinct": 499,
+    "examples": [
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "春和塘",
+        "row": 2,
+        "text": "静喜欢看书。静和草正在听音乐。春与新东侧相邻。塘与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "塘和春",
+        "row": 3,
+        "text": "静喜欢看书。静和草正在听音乐。塘与新东侧相邻。春与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "",
+        "q": "枫在草的什么方向？",
+        "ref": "北面",
+        "row": 4,
+        "text": "从潮向北走可到枫。汀和树正在听音乐。学校今天开门。从草向北走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "",
+        "q": "枫在草的什么方向？",
+        "ref": "南面",
+        "row": 5,
+        "text": "从潮向南走可到枫。汀和树正在听音乐。学校今天开门。从草向南走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "草和潮",
+        "row": 20,
+        "text": "秋和塘正在听音乐。夏的起点是草。中途经过岛。终点为潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "潮和草",
+        "row": 21,
+        "text": "秋和塘正在听音乐。夏的起点是潮。中途经过岛。终点为草。"
+      }
+    ],
+    "top": [
+      [
+        "",
+        384
+      ],
+      [
+        "信息不足",
+        309
+      ],
+      [
+        "证据冲突",
+        135
+      ],
+      [
+        "枫",
+        12
+      ]
+    ]
+  },
+  "mix-read-generate-11-confirm": {
+    "composed_correct_by_kind": {
+      "direction": 32
+    },
+    "distinct": 6,
+    "examples": [
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "海和海",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "春和塘",
+        "row": 2,
+        "text": "静喜欢看书。静和草正在听音乐。春与新东侧相邻。塘与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "海和海",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "塘和春",
+        "row": 3,
+        "text": "静喜欢看书。静和草正在听音乐。塘与新东侧相邻。春与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "东面",
+        "q": "枫在草的什么方向？",
+        "ref": "北面",
+        "row": 4,
+        "text": "从潮向北走可到枫。汀和树正在听音乐。学校今天开门。从草向北走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "东面",
+        "q": "枫在草的什么方向？",
+        "ref": "南面",
+        "row": 5,
+        "text": "从潮向南走可到枫。汀和树正在听音乐。学校今天开门。从草向南走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "海和海",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "草和潮",
+        "row": 20,
+        "text": "秋和塘正在听音乐。夏的起点是草。中途经过岛。终点为潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "海和海",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "潮和草",
+        "row": 21,
+        "text": "秋和塘正在听音乐。夏的起点是潮。中途经过岛。终点为草。"
+      },
+      {
+        "correct": true,
+        "group": "confirm-98",
+        "kind": "direction",
+        "out": "东面",
+        "q": "沙岛在新杉的什么方向？",
+        "ref": "东面",
+        "row": 196,
+        "text": "汀新和秋榆正在听音乐。汀新喜欢看书。从桂潮向东走可到沙岛。从新杉向东走可到桂潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-98",
+        "kind": "direction",
+        "out": "东面",
+        "q": "沙岛在新杉的什么方向？",
+        "ref": "西面",
+        "row": 197,
+        "text": "汀新和秋榆正在听音乐。汀新喜欢看书。从桂潮向西走可到沙岛。从新杉向西走可到桂潮。"
+      }
+    ],
+    "top": [
+      [
+        "信息不足",
+        618
+      ],
+      [
+        "海",
+        397
+      ],
+      [
+        "海和海",
+        256
+      ],
+      [
+        "东面",
+        128
+      ]
+    ]
+  },
+  "mix-read-generate-23-confirm": {
+    "composed_correct_by_kind": {
+      "direction": 32
+    },
+    "distinct": 6,
+    "examples": [
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "海和海",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "春和塘",
+        "row": 2,
+        "text": "静喜欢看书。静和草正在听音乐。春与新东侧相邻。塘与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "海和海",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "塘和春",
+        "row": 3,
+        "text": "静喜欢看书。静和草正在听音乐。塘与新东侧相邻。春与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "东面",
+        "q": "枫在草的什么方向？",
+        "ref": "北面",
+        "row": 4,
+        "text": "从潮向北走可到枫。汀和树正在听音乐。学校今天开门。从草向北走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "东面",
+        "q": "枫在草的什么方向？",
+        "ref": "南面",
+        "row": 5,
+        "text": "从潮向南走可到枫。汀和树正在听音乐。学校今天开门。从草向南走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "海和海",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "草和潮",
+        "row": 20,
+        "text": "秋和塘正在听音乐。夏的起点是草。中途经过岛。终点为潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "海和海",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "潮和草",
+        "row": 21,
+        "text": "秋和塘正在听音乐。夏的起点是潮。中途经过岛。终点为草。"
+      },
+      {
+        "correct": true,
+        "group": "confirm-98",
+        "kind": "direction",
+        "out": "东面",
+        "q": "沙岛在新杉的什么方向？",
+        "ref": "东面",
+        "row": 196,
+        "text": "汀新和秋榆正在听音乐。汀新喜欢看书。从桂潮向东走可到沙岛。从新杉向东走可到桂潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-98",
+        "kind": "direction",
+        "out": "东面",
+        "q": "沙岛在新杉的什么方向？",
+        "ref": "西面",
+        "row": 197,
+        "text": "汀新和秋榆正在听音乐。汀新喜欢看书。从桂潮向西走可到沙岛。从新杉向西走可到桂潮。"
+      }
+    ],
+    "top": [
+      [
+        "海",
+        576
+      ],
+      [
+        "信息不足",
+        384
+      ],
+      [
+        "海和海",
+        256
+      ],
+      [
+        "东面",
+        128
+      ]
+    ]
+  },
+  "mix-read-generate-47-confirm": {
+    "composed_correct_by_kind": {
+      "direction": 32
+    },
+    "distinct": 7,
+    "examples": [
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "海和海",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "春和塘",
+        "row": 2,
+        "text": "静喜欢看书。静和草正在听音乐。春与新东侧相邻。塘与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "海和海",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "塘和春",
+        "row": 3,
+        "text": "静喜欢看书。静和草正在听音乐。塘与新东侧相邻。春与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "东面",
+        "q": "枫在草的什么方向？",
+        "ref": "北面",
+        "row": 4,
+        "text": "从潮向北走可到枫。汀和树正在听音乐。学校今天开门。从草向北走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "东面",
+        "q": "枫在草的什么方向？",
+        "ref": "南面",
+        "row": 5,
+        "text": "从潮向南走可到枫。汀和树正在听音乐。学校今天开门。从草向南走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "海和海",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "草和潮",
+        "row": 20,
+        "text": "秋和塘正在听音乐。夏的起点是草。中途经过岛。终点为潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "海和海",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "潮和草",
+        "row": 21,
+        "text": "秋和塘正在听音乐。夏的起点是潮。中途经过岛。终点为草。"
+      },
+      {
+        "correct": true,
+        "group": "confirm-98",
+        "kind": "direction",
+        "out": "东面",
+        "q": "沙岛在新杉的什么方向？",
+        "ref": "东面",
+        "row": 196,
+        "text": "汀新和秋榆正在听音乐。汀新喜欢看书。从桂潮向东走可到沙岛。从新杉向东走可到桂潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-98",
+        "kind": "direction",
+        "out": "东面",
+        "q": "沙岛在新杉的什么方向？",
+        "ref": "西面",
+        "row": 197,
+        "text": "汀新和秋榆正在听音乐。汀新喜欢看书。从桂潮向西走可到沙岛。从新杉向西走可到桂潮。"
+      }
+    ],
+    "top": [
+      [
+        "海",
+        609
+      ],
+      [
+        "信息不足",
+        263
+      ],
+      [
+        "海和海",
+        256
+      ],
+      [
+        "证据冲突",
+        222
+      ]
+    ]
+  },
+  "mix-read-span-11-confirm": {
+    "composed_correct_by_kind": {
+      "list": 8
+    },
+    "distinct": 841,
+    "examples": [
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "新东侧",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "春和塘",
+        "row": 2,
+        "text": "静喜欢看书。静和草正在听音乐。春与新东侧相邻。塘与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "新东侧",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "塘和春",
+        "row": 3,
+        "text": "静喜欢看书。静和草正在听音乐。塘与新东侧相邻。春与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "汀和树正",
+        "q": "枫在草的什么方向？",
+        "ref": "北面",
+        "row": 4,
+        "text": "从潮向北走可到枫。汀和树正在听音乐。学校今天开门。从草向北走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "汀和树正",
+        "q": "枫在草的什么方向？",
+        "ref": "南面",
+        "row": 5,
+        "text": "从潮向南走可到枫。汀和树正在听音乐。学校今天开门。从草向南走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "草。和草。",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "草和潮",
+        "row": 20,
+        "text": "秋和塘正在听音乐。夏的起点是草。中途经过岛。终点为潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "潮。和",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "潮和草",
+        "row": 21,
+        "text": "秋和塘正在听音乐。夏的起点是潮。中途经过岛。终点为草。"
+      },
+      {
+        "correct": true,
+        "group": "confirm-82",
+        "kind": "list",
+        "out": "桂虹和春树",
+        "q": "夏远的出发地和目的地分别是哪里？",
+        "ref": "桂虹和春树",
+        "row": 164,
+        "text": "夏远的起点是桂虹。学校今天开门。秋静喜欢看书。中途经过夏静。终点为春树。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-82",
+        "kind": "list",
+        "out": "春树和。学",
+        "q": "夏远的出发地和目的地分别是哪里？",
+        "ref": "春树和桂虹",
+        "row": 165,
+        "text": "夏远的起点是春树。学校今天开门。秋静喜欢看书。中途经过夏静。终点为桂虹。"
+      }
+    ],
+    "top": [
+      [
+        "记",
+        128
+      ],
+      [
+        "信息不足",
+        108
+      ],
+      [
+        "随后",
+        24
+      ],
+      [
+        "天气暖",
+        14
+      ]
+    ]
+  },
+  "mix-read-span-23-confirm": {
+    "composed_correct_by_kind": {},
+    "distinct": 764,
+    "examples": [
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "静喜欢",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "春和塘",
+        "row": 2,
+        "text": "静喜欢看书。静和草正在听音乐。春与新东侧相邻。塘与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "静喜欢",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "塘和春",
+        "row": 3,
+        "text": "静喜欢看书。静和草正在听音乐。塘与新东侧相邻。春与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "汀和树正",
+        "q": "枫在草的什么方向？",
+        "ref": "北面",
+        "row": 4,
+        "text": "从潮向北走可到枫。汀和树正在听音乐。学校今天开门。从草向北走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "汀和树正",
+        "q": "枫在草的什么方向？",
+        "ref": "南面",
+        "row": 5,
+        "text": "从潮向南走可到枫。汀和树正在听音乐。学校今天开门。从草向南走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "秋和塘",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "草和潮",
+        "row": 20,
+        "text": "秋和塘正在听音乐。夏的起点是草。中途经过岛。终点为潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "秋和塘",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "潮和草",
+        "row": 21,
+        "text": "秋和塘正在听音乐。夏的起点是潮。中途经过岛。终点为草。"
+      }
+    ],
+    "top": [
+      [
+        "信息不足",
+        292
+      ],
+      [
+        "两份同",
+        104
+      ],
+      [
+        "一座老",
+        40
+      ],
+      [
+        "学校今",
+        18
+      ]
+    ]
+  },
+  "mix-read-span-47-confirm": {
+    "composed_correct_by_kind": {},
+    "distinct": 924,
+    "examples": [
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "静喜欢",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "春和塘",
+        "row": 2,
+        "text": "静喜欢看书。静和草正在听音乐。春与新东侧相邻。塘与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "静喜欢",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "塘和春",
+        "row": 3,
+        "text": "静喜欢看书。静和草正在听音乐。塘与新东侧相邻。春与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "潮面",
+        "q": "枫在草的什么方向？",
+        "ref": "北面",
+        "row": 4,
+        "text": "从潮向北走可到枫。汀和树正在听音乐。学校今天开门。从草向北走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "潮面",
+        "q": "枫在草的什么方向？",
+        "ref": "南面",
+        "row": 5,
+        "text": "从潮向南走可到枫。汀和树正在听音乐。学校今天开门。从草向南走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "草。中途经",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "草和潮",
+        "row": 20,
+        "text": "秋和塘正在听音乐。夏的起点是草。中途经过岛。终点为潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "潮。中途经过岛",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "潮和草",
+        "row": 21,
+        "text": "秋和塘正在听音乐。夏的起点是潮。中途经过岛。终点为草。"
+      }
+    ],
+    "top": [
+      [
+        "信息不足",
+        67
+      ],
+      [
+        "另份同",
+        59
+      ],
+      [
+        "天气暖",
+        19
+      ],
+      [
+        "树面",
+        10
+      ]
+    ]
+  },
+  "mix-read-token-11-confirm": {
+    "composed_correct_by_kind": {
+      "direction": 7
+    },
+    "distinct": 533,
+    "examples": [
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "新和相",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "春和塘",
+        "row": 2,
+        "text": "静喜欢看书。静和草正在听音乐。春与新东侧相邻。塘与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "新和相",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "塘和春",
+        "row": 3,
+        "text": "静喜欢看书。静和草正在听音乐。塘与新东侧相邻。春与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "汀",
+        "q": "枫在草的什么方向？",
+        "ref": "北面",
+        "row": 4,
+        "text": "从潮向北走可到枫。汀和树正在听音乐。学校今天开门。从草向北走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "汀",
+        "q": "枫在草的什么方向？",
+        "ref": "南面",
+        "row": 5,
+        "text": "从潮向南走可到枫。汀和树正在听音乐。学校今天开门。从草向南走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "草和终",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "草和潮",
+        "row": 20,
+        "text": "秋和塘正在听音乐。夏的起点是草。中途经过岛。终点为潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "潮和中",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "潮和草",
+        "row": 21,
+        "text": "秋和塘正在听音乐。夏的起点是潮。中途经过岛。终点为草。"
+      },
+      {
+        "correct": true,
+        "group": "confirm-338",
+        "kind": "direction",
+        "out": "北面",
+        "q": "雪树波在岛雪宁的什么方向？",
+        "ref": "北面",
+        "row": 676,
+        "text": "从波虹草向北走可到雪树波。从岛雪宁向北走可到波虹草。"
+      },
+      {
+        "correct": true,
+        "group": "confirm-338",
+        "kind": "direction",
+        "out": "南面",
+        "q": "雪树波在岛雪宁的什么方向？",
+        "ref": "南面",
+        "row": 677,
+        "text": "从波虹草向南走可到雪树波。从岛雪宁向南走可到波虹草。"
+      }
+    ],
+    "top": [
+      [
+        "一",
+        56
+      ],
+      [
+        "消",
+        51
+      ],
+      [
+        "另",
+        40
+      ],
+      [
+        "楚",
+        39
+      ]
+    ]
+  },
+  "mix-read-token-23-confirm": {
+    "composed_correct_by_kind": {
+      "list": 11
+    },
+    "distinct": 634,
+    "examples": [
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "春和新",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "春和塘",
+        "row": 2,
+        "text": "静喜欢看书。静和草正在听音乐。春与新东侧相邻。塘与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "塘和新",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "塘和春",
+        "row": 3,
+        "text": "静喜欢看书。静和草正在听音乐。塘与新东侧相邻。春与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "汀面汀",
+        "q": "枫在草的什么方向？",
+        "ref": "北面",
+        "row": 4,
+        "text": "从潮向北走可到枫。汀和树正在听音乐。学校今天开门。从草向北走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "枫面汀",
+        "q": "枫在草的什么方向？",
+        "ref": "南面",
+        "row": 5,
+        "text": "从潮向南走可到枫。汀和树正在听音乐。学校今天开门。从草向南走可到潮。"
+      },
+      {
+        "correct": true,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "草和潮",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "草和潮",
+        "row": 20,
+        "text": "秋和塘正在听音乐。夏的起点是草。中途经过岛。终点为潮。"
+      },
+      {
+        "correct": true,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "潮和草",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "潮和草",
+        "row": 21,
+        "text": "秋和塘正在听音乐。夏的起点是潮。中途经过岛。终点为草。"
+      }
+    ],
+    "top": [
+      [
+        "信息不足",
+        298
+      ],
+      [
+        "枫",
+        15
+      ],
+      [
+        "另一份",
+        13
+      ],
+      [
+        "宁",
+        13
+      ]
+    ]
+  },
+  "mix-read-token-47-confirm": {
+    "composed_correct_by_kind": {},
+    "distinct": 367,
+    "examples": [
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "静和新",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "春和塘",
+        "row": 2,
+        "text": "静喜欢看书。静和草正在听音乐。春与新东侧相邻。塘与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-1",
+        "kind": "split",
+        "out": "静和新",
+        "q": "新东西两侧按先东后西排列是哪两处？",
+        "ref": "塘和春",
+        "row": 3,
+        "text": "静喜欢看书。静和草正在听音乐。塘与新东侧相邻。春与新西侧相邻。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "潮面",
+        "q": "枫在草的什么方向？",
+        "ref": "北面",
+        "row": 4,
+        "text": "从潮向北走可到枫。汀和树正在听音乐。学校今天开门。从草向北走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-2",
+        "kind": "direction",
+        "out": "潮面",
+        "q": "枫在草的什么方向？",
+        "ref": "南面",
+        "row": 5,
+        "text": "从潮向南走可到枫。汀和树正在听音乐。学校今天开门。从草向南走可到潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "听和中",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "草和潮",
+        "row": 20,
+        "text": "秋和塘正在听音乐。夏的起点是草。中途经过岛。终点为潮。"
+      },
+      {
+        "correct": false,
+        "group": "confirm-10",
+        "kind": "list",
+        "out": "听和中",
+        "q": "夏的出发地和目的地分别是哪里？",
+        "ref": "潮和草",
+        "row": 21,
+        "text": "秋和塘正在听音乐。夏的起点是潮。中途经过岛。终点为草。"
+      }
+    ],
+    "top": [
+      [
+        "一",
+        64
+      ],
+      [
+        "信息不足",
+        55
+      ],
+      [
+        "汀",
+        50
+      ],
+      [
+        "潮",
+        47
+      ]
+    ]
+  }
+}
