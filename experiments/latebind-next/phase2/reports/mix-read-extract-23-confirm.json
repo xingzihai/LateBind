@@ -1,0 +1,125 @@
+{
+  "both": 142,
+  "by_type": {
+    "all_synthetic": {
+      "em": 0.28515625,
+      "f1": 0.3719692250617563,
+      "hits": 438,
+      "n": 1536
+    },
+    "between": {
+      "em": 0.359375,
+      "f1": 0.8512993969345871,
+      "hits": 46,
+      "n": 128
+    },
+    "composed": {
+      "em": 0.0,
+      "f1": 0.0,
+      "hits": 0,
+      "n": 384
+    },
+    "conditional": {
+      "em": 0.5,
+      "f1": 0.531312003968254,
+      "hits": 64,
+      "n": 128
+    },
+    "conflict": {
+      "em": 0.5,
+      "f1": 0.5,
+      "hits": 64,
+      "n": 128
+    },
+    "contain": {
+      "em": 0.9921875,
+      "f1": 0.9953125,
+      "hits": 127,
+      "n": 128
+    },
+    "direction": {
+      "em": 0.0,
+      "f1": 0.0,
+      "hits": 0,
+      "n": 128
+    },
+    "edit": {
+      "em": 0.1171875,
+      "f1": 0.21819575185843568,
+      "hits": 15,
+      "n": 128
+    },
+    "form-new": {
+      "em": 0.28515625,
+      "f1": 0.3719692250617563,
+      "hits": 438,
+      "n": 1536
+    },
+    "list": {
+      "em": 0.0,
+      "f1": 0.0,
+      "hits": 0,
+      "n": 128
+    },
+    "literal": {
+      "em": 0.25625,
+      "f1": 0.39515076009880995,
+      "hits": 246,
+      "n": 960
+    },
+    "past": {
+      "em": 0.0,
+      "f1": 0.284015376984127,
+      "hits": 0,
+      "n": 128
+    },
+    "repeat": {
+      "em": 0.0,
+      "f1": 0.10432900432900433,
+      "hits": 0,
+      "n": 128
+    },
+    "special": {
+      "em": 1.0,
+      "f1": 1.0,
+      "hits": 192,
+      "n": 192
+    },
+    "split": {
+      "em": 0.0,
+      "f1": 0.0,
+      "hits": 0,
+      "n": 128
+    },
+    "time": {
+      "em": 0.0,
+      "f1": 0.0,
+      "hits": 0,
+      "n": 128
+    },
+    "unknown": {
+      "em": 0.953125,
+      "f1": 0.9791666666666666,
+      "hits": 122,
+      "n": 128
+    }
+  },
+  "counts": {
+    "conflict_called": 147,
+    "conflict_tp": 64,
+    "conflict_true": 64,
+    "unknown_called": 274,
+    "unknown_tp": 128,
+    "unknown_true": 128
+  },
+  "data_sha256": "a718201df905597dbc0e041f45403fd93ab3ca4784fceb7cddf26f5fe5f7e78d",
+  "distinct": 604,
+  "mean_generator_gate": null,
+  "name": "mix-read-extract-23",
+  "pair_accuracy": 0.18489583333333334,
+  "pairs": 768,
+  "peak_kib": 165152,
+  "seconds": 18.34908219299996,
+  "split": "confirm",
+  "weights_sha256": "4f0ac9f1ca8b7f4d70a08f030eac46c16888aebdc4b0236ffb8069943c07399e"
+}
