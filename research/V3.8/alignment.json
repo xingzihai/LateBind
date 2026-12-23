@@ -1,0 +1,43 @@
+{
+  "batches": 128,
+  "seen": 486523,
+  "answers": 217185,
+  "new": 97568,
+  "changed": 598,
+  "counts": {
+    "oci": 13,
+    "scope": 25,
+    "phrases": 13,
+    "strides": 6,
+    "educational": 12,
+    "external34": 10,
+    "pairs": 6,
+    "mix": 17,
+    "compose": 8,
+    "newdata": 6,
+    "wording": 6,
+    "mbpp": 3,
+    "parts": 3
+  },
+  "samples": [
+    {
+      "source": "oci",
+      "go": 103,
+      "eos_target": 138,
+      "first_target": 37,
+      "batch": "f34c5d611505824bfcdd6312943914e7fe6e54cebe9ae10a11a8d45a2f8e377f"
+    },
+    {
+      "source": "scope",
+      "go": 74,
+      "eos_target": 113,
+      "first_target": 37,
+      "batch": "601429b769e6275200ee71f0c9fb4573a5984af9aadf9889605f288f5e23ba31"
+    }
+  ],
+  "old_metadata": [
+    10,
+    16
+  ],
+  "network_metadata": 0
+}
