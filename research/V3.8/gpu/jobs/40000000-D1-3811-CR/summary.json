@@ -1,0 +1,60 @@
+{
+  "cfg": {
+    "arm": "CR",
+    "seed": 3811,
+    "data": "D1",
+    "budget": 40000000,
+    "device": "cuda",
+    "torch": "2.12.1+cu126",
+    "code": {
+      "core38.py": "58058370775300333c1df252ed43c574c26016d993b360a48aa1a04369693530",
+      "run38.py": "0bd6719fe2fa55af20df17b5b46cea5d0ab9511c1ea8dde5b6a5cf88249f51a7",
+      "train38.py": "552fd7307e6df391aaadc27e502b60e31ae7e021c4119d80d3a4f3008f5dd348",
+      "delta38.py": "ecf6cefa02df098b2aaf3364d40d04302d84767968ac755b3de05835aa5119b3",
+      "splits38.json": "1392b6755af8171e37f80c967fde1617a89ed9f15f934a5b1d54801bd96076c5"
+    },
+    "graph": true,
+    "manifest": "d71998e6c8ed653a506e6ba628b4eaee6bfbb8412018d0a66872160e6fd34c81",
+    "precision": "fp32",
+    "scale": 1.0,
+    "cuda": "12.6",
+    "params": 7139584
+  },
+  "steps": 10560,
+  "seen": 40001547,
+  "new": 8002150,
+  "answers": 17664732,
+  "seconds": 355.73849126903224,
+  "tps": 112446.49646233606,
+  "trajectory": [
+    {
+      "step": 2640,
+      "seen": 10000959,
+      "g": 9.590000000003762e-05,
+      "dev_ce": 0.01506169738234004
+    },
+    {
+      "step": 5282,
+      "seen": 20001345,
+      "g": 1.0001345000000001,
+      "dev_ce": 0.014888049923357837
+    },
+    {
+      "step": 7923,
+      "seen": 30000909,
+      "g": 2.0,
+      "dev_ce": 0.01465154456967744
+    },
+    {
+      "step": 10560,
+      "seen": 40001547,
+      "g": 2.0,
+      "dev_ce": 0.022658744980765057
+    }
+  ],
+  "peak": 1175675392,
+  "hashes": {
+    "end.pt": "489f81572c9f5a8b9e98869a9c3e219d84189bdff314134b2e78ad7c42176cc6",
+    "resume.pt": "c2a7d5c1020707036ec03a7c7556bbb1bf099e8c333ccc70569320aaea6b86cf"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "arm": "G",
+  "device": "cuda",
+  "steps": 800,
+  "batch": 16,
+  "seconds": 184.01008847198682,
+  "stats": [
+    {
+      "step": 400,
+      "eos": 64,
+      "exact": 64
+    },
+    {
+      "step": 800,
+      "eos": 64,
+      "exact": 64
+    }
+  ],
+  "seen": 1630000,
+  "sha256": "5e4b92d3348af2231cc5f909ad08ab1c22f9c883411e7b8d6c9c457761d6b44a"
+}

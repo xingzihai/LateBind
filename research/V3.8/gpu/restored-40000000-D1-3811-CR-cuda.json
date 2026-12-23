@@ -1,0 +1,14 @@
+{
+  "job": "40000000-D1-3811-CR",
+  "device": "cuda",
+  "torch": "2.12.1+cu126",
+  "sha256": {
+    "end.pt": "489f81572c9f5a8b9e98869a9c3e219d84189bdff314134b2e78ad7c42176cc6",
+    "resume.pt": "c2a7d5c1020707036ec03a7c7556bbb1bf099e8c333ccc70569320aaea6b86cf"
+  },
+  "steps": 10560,
+  "optimizer_verified": true,
+  "identical_weights": true,
+  "matching_generations": 64,
+  "total": 64
+}

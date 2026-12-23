@@ -1,0 +1,21 @@
+{
+  "arm": "T",
+  "seed": 3811,
+  "data": "D1",
+  "budget": 40000000,
+  "device": "cuda",
+  "torch": "2.12.1+cu126",
+  "code": {
+    "core38.py": "58058370775300333c1df252ed43c574c26016d993b360a48aa1a04369693530",
+    "run38.py": "0bd6719fe2fa55af20df17b5b46cea5d0ab9511c1ea8dde5b6a5cf88249f51a7",
+    "train38.py": "552fd7307e6df391aaadc27e502b60e31ae7e021c4119d80d3a4f3008f5dd348",
+    "delta38.py": "ecf6cefa02df098b2aaf3364d40d04302d84767968ac755b3de05835aa5119b3",
+    "splits38.json": "1392b6755af8171e37f80c967fde1617a89ed9f15f934a5b1d54801bd96076c5"
+  },
+  "graph": true,
+  "manifest": "d71998e6c8ed653a506e6ba628b4eaee6bfbb8412018d0a66872160e6fd34c81",
+  "precision": "fp32",
+  "scale": 1.0,
+  "cuda": "12.6",
+  "params": 7137920
+}
