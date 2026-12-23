@@ -1,0 +1,31 @@
+{
+  "B_last": [
+    5959,
+    0,
+    5959,
+    6144
+  ],
+  "B_reverse": [
+    4019,
+    1645,
+    2374,
+    6144
+  ],
+  "columns": "rank lost both docs",
+  "net_B_C": [
+    160,
+    147,
+    448,
+    445,
+    3
+  ],
+  "parsed": {
+    "confirm-main": 162,
+    "confirm-paired": 384,
+    "confirm-stable": 108,
+    "confirm-units": 288,
+    "fit": 216,
+    "training": 18,
+    "trajectory": 108
+  }
+}
