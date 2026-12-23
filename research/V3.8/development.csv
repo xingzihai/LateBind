@@ -1,0 +1,9 @@
+run,n,passed,source,transformed,paired,pairs,all8,mothers,eos,cap,syntax,timeout
+dev-G,512,0,0,0,0,256,0,64,512,0,0,0
+dev-L,512,0,0,0,0,256,0,64,512,0,8,0
+dev-T,512,0,0,0,0,256,0,64,512,0,102,0
+probe-dev-C0,512,0,0,0,0,256,0,64,512,0,0,0
+probe-dev-C2,512,0,0,0,0,256,0,64,512,0,0,0
+probe-dev-CJ,512,0,0,0,0,256,0,64,512,0,0,0
+probe-micro-CR,512,0,0,0,0,256,0,64,512,0,0,0
+probe-pilot,512,0,0,0,0,256,0,64,512,0,0,0

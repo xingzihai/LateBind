@@ -1,0 +1,6 @@
+edit,n,passed,source,transformed,paired,pairs,all8,mothers,eos,cap,syntax,timeout,identical,opposite
+dev0,64,21,0,21,0,32,,32,64,0,0,0,21,25
+dev1,64,31,1,30,1,32,,32,64,0,0,0,31,28
+familiar,64,27,13,14,13,32,,32,64,0,0,0,27,0
+original,64,64,32,32,32,32,,32,64,0,0,0,64,0
+rename,64,0,0,0,0,32,,32,64,0,0,0,0,64

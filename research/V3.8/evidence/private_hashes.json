@@ -1,0 +1,38 @@
+{
+  "micro/CJ/end.pt": {
+    "bytes": 28579796,
+    "sha256": "e0953650c2778d9990153b5d878e92dcdc053f9f0b3937ff84788788ad6ec3b2"
+  },
+  "micro/G/end.pt": {
+    "bytes": 28567131,
+    "sha256": "6ab0c4ab4cf58f524e20d348a937aeba9d5a26d056de0191dbe81eff22726868"
+  },
+  "micro/C2/end.pt": {
+    "bytes": 28579796,
+    "sha256": "6754edaacad5b479a0625d504c5bc0ab9c4d54a379b15fb9a1a7d7b0fdac7485"
+  },
+  "micro/CR/end.pt": {
+    "bytes": 28579796,
+    "sha256": "db5daeea62917f010fecd5ec17db660b57b4e6a7632aeb87e0563510207a11fa"
+  },
+  "micro/L/end.pt": {
+    "bytes": 28564297,
+    "sha256": "41e8824795f1a11e33e6a1388d698229ccb885a22083227eea4dbf4d12495d39"
+  },
+  "micro/T/end.pt": {
+    "bytes": 28563550,
+    "sha256": "49ee7465f5fe6b88aabc360cfe3945ce21362d008a1c84315da18d65e064e48c"
+  },
+  "micro/C0/end.pt": {
+    "bytes": 28579796,
+    "sha256": "ebf9155b7f5bf3f3bee97714946f0300490aeff7cf80070a5031e94a91bfa243"
+  },
+  "pilot2/CR/end.pt": {
+    "bytes": 28579796,
+    "sha256": "06b8ef5d4ca992bba2f6784495f0bbe18b47b0960c6f59bb0a4cbfcd0e48be8d"
+  },
+  "pilot2/CR/resume.pt": {
+    "bytes": 85761142,
+    "sha256": "e82ce5a5c541b0df76a14b6dfe271c125928378d2cec6e4f9dd9b89ffc331219"
+  }
+}

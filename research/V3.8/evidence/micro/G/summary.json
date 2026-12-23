@@ -1,0 +1,21 @@
+{
+  "arm": "G",
+  "device": "cpu",
+  "steps": 128,
+  "batch": 8,
+  "seconds": 128.7648880889974,
+  "stats": [
+    {
+      "step": 64,
+      "eos": 64,
+      "exact": 5
+    },
+    {
+      "step": 128,
+      "eos": 64,
+      "exact": 64
+    }
+  ],
+  "seen": 130272,
+  "sha256": "6ab0c4ab4cf58f524e20d348a937aeba9d5a26d056de0191dbe81eff22726868"
+}
