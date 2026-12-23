@@ -16,7 +16,7 @@ def predict(folder,device,labels,out):
         dest=out/(label+'-normal.jsonl')
         if dest.exists():continue
         tasks=narrow() if label=='narrow' else suite(label)
-        answers=generate(m,c,tasks,g)
+        answers=generate(m,c,tasks,g,batch=64 if label in ('dev','narrow') else 256)
         write(dest.with_suffix('.part'),answers)
         dest.with_suffix('.part').rename(dest)
 
@@ -51,6 +51,9 @@ def lock():
             for i,x in log.items():assert x[:-1]==d1[i][:-1] and (x[3]=='scope' or x==d1[i])
     assert sha('sets/confirm.jsonl')==read(V/'splits38.json')['confirm']['sha256']
     return dict(gate=sha('gate38.json'),protocol=gate['protocol'],files=files,
+                data={p.name:sha(p) for p in [P('data/vocab.json'),P('data/manifest.json'),
+                P('sets37/confirm.jsonl'),V.parent/'V3.5/received/M/novel34.jsonl']},
+                groups=gate['jobs'],bootstrap_seed=3881,
                 splits=sha(V/'splits38.json'),weights=hashes,command='python3 -B eval38.py confirm')
 
 if __name__=='__main__':

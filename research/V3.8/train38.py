@@ -42,10 +42,15 @@ def fit(k,seed,data,budget,out,device,stop=0,smoke=False):
     if device=='cuda':
         assert 'V100' in torch.cuda.get_device_name()
         torch.backends.cuda.matmul.allow_tf32=False
+    graph=device=='cuda' and os.environ.get('LB38_GRAPH')=='1'
+    if graph:
+        from graph38 import Replay,configure
+        configure()
     formal=seed in (3811,3812,3813)
     if formal:
         assert device=='cuda' and not smoke and budget in (2000000,8000000,40000000)
         gate=read('gate38.json')
+        assert graph==gate.get('graph',False)
         assert gate['protocol']==sha(V/'PROTOCOL.md') and gate['approved']
         assert [k,seed,data,budget] in gate['jobs']
         assert not P('seal38.json').exists()
@@ -53,7 +58,7 @@ def fit(k,seed,data,budget,out,device,stop=0,smoke=False):
     else:assert seed==3800
     cfg=dict(arm=k,seed=seed,data=data,budget=budget,device=device,torch=str(torch.__version__),
         code={s:sha(V/s) for s in ('core38.py','run38.py','train38.py','delta38.py','splits38.json')},
-        manifest=sha('data/manifest.json'),precision='fp32',scale=1.,cuda=torch.version.cuda)
+        graph=graph,manifest=sha('data/manifest.json'),precision='fp32',scale=1.,cuda=torch.version.cuda)
     get=stream(seed,data)
     c=codec('data')
     tasks=suite('dev')
@@ -82,6 +87,7 @@ def fit(k,seed,data,budget,out,device,stop=0,smoke=False):
         assert not (out/'config.json').exists()
         random.seed(seed)
         dump(out/'config.json',cfg)
+    if graph:replay=Replay(m,opt)
     if device=='cuda':torch.cuda.reset_peak_memory_stats()
     with (out/f'log-{i:06}-{time.time_ns()}.jsonl').open('x') as log:
         while seen<budget:
@@ -95,7 +101,8 @@ def fit(k,seed,data,budget,out,device,stop=0,smoke=False):
             if src=='scope':new+=valid
             answers+=int((y!=-100).sum())
             lr=schedule(.00065,seen,budget)
-            ce,grad=update(m,opt,x.to(device),y.to(device),lr,g)
+            if graph:ce,grad=replay(x.to(device),y.to(device),lr,g)
+            else:ce,grad=update(m,opt,x.to(device),y.to(device),lr,g)
             elapsed=time.monotonic()-start
             seconds+=elapsed
             i+=1

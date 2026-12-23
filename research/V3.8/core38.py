@@ -40,6 +40,8 @@ def sequential(k,q,v,a,b,M,post=False):
         out.append(((M if post else U)@query.unsqueeze(-1)).squeeze(-1))
     return torch.stack(out,1),M
 
+def prefix(x):return x.cumprod(1)
+
 def memory(k,q,v,a,b,M,chunk=32,post=False):
     if not chunk or k.size(1)==1:return sequential(k,q,v,a,b,M,post)
     out=[]
@@ -48,8 +50,8 @@ def memory(k,q,v,a,b,M,chunk=32,post=False):
         idx=torch.arange(n,device=K.device)
         lower=idx[:,None]>idx[None,:]
         # L_ij = product(A[j+1:i+1]); no division, including at resets.
-        L=torch.where(lower,A[:,:,None],1.).cumprod(1)
-        p=A.cumprod(1).unsqueeze(-1)
+        L=prefix(torch.where(lower,A[:,:,None],1.))
+        p=prefix(A).unsqueeze(-1)
         S=((K@K.mT)*L*B[:,:,None]).tril(-1)
         rhs=B[:,:,None]*(V-p*(K@M.mT))
         D=torch.linalg.solve_triangular(S,rhs,upper=False,unitriangular=True)

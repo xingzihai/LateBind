@@ -1,5 +1,5 @@
 """V100 preflight, development-only calibration, freeze and run complete paired groups."""
-import shutil,subprocess as sp
+import shutil,subprocess as sp,os,fcntl
 from run38 import *
 from train38 import stream
 
@@ -58,6 +58,10 @@ def freeze(group,budget):
     assert read('replay-cuda.json')['identical']
     assert read('controls-cuda.json')['T']['params']==7137920
     assert read('verified38.json')==read(V/'verified38.json')
+    graph=os.environ.get('LB38_GRAPH')=='1'
+    if graph:
+        assert read('graph-test/replay-cuda.json')['identical']
+        assert read('product-cuda.json')['double_gradcheck']
     jobs=[];evidence={}
     for d,arms in [('D1',['CR','C2','C0','T','L']),('D1',['CJ','G'] if 'B' in group else ['CJ'] if 'J' in group else []),
                    ('D0',['T','L'] if 'C' in group else [])]:
@@ -70,20 +74,46 @@ def freeze(group,budget):
             assert len(grades)==64 and all(r['ok'] for r in grades)
             assert len(perf['log'])==110
             evidence[k]=dict(tps=perf['tps'],peak=perf['peak'],pilot=summary['sha256'])
+            if graph:
+                parity=read('graph-test/parity-'+k+'.json')
+                assert len(parity)==16 and all(p[key]==0 for p in parity for key in ('grad_err','norm_err','loss_err','param_err'))
+                if k=='CR':assert len(set(p['g'] for p in parity[4:]))>2
+                trial=read('graph-test/graph-calibration-'+k+'.json')
+                assert len(trial['seconds'])==100
+                evidence[k].update(graph_tps=trial['tps'],graph_peak=trial['peak'])
     info=hardware()
     assert info['free_space']>10*2**30+(len(jobs)+2)*140*2**20
     files={p.name:sha(p) for p in [*V.glob('*.py'),V/'splits38.json']}
-    dump('gate38.json',dict(approved=True,protocol=sha(V/'PROTOCOL.md'),files=files,hardware=info,
-            jobs=jobs,est_training_seconds=sum(b/evidence[k]['tps'] for k,s,d,b in jobs),evidence=evidence))
+    dump('gate38.json',dict(approved=True,graph=graph,protocol=sha(V/'PROTOCOL.md'),files=files,hardware=info,
+            jobs=jobs,est_training_seconds=sum(b/evidence[k]['graph_tps' if graph else 'tps'] for k,s,d,b in jobs),evidence=evidence))
 
 def run():
     from eval38 import jobname
-    for job in read('gate38.json')['jobs']:
+    lock=P('run.lock').open('a')
+    fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    gate=read('gate38.json')
+    os.environ['LB38_GRAPH']=str(int(gate.get('graph',False)))
+    for job in gate['jobs']:
         out=P('jobs')/jobname(job)
         if (out/'summary.json').exists():continue
         if P('STOP').exists():break
         print(job,hardware(),flush=True)
-        sp.run([sys.executable,'-Bu',str(V/'train38.py'),'cuda',*map(str,job),str(out)],check=True)
+        child=sp.Popen([sys.executable,'-Bu',str(V/'train38.py'),'cuda',*map(str,job),str(out)])
+        with P('monitor.jsonl').open('a') as log:
+            while child.poll() is None:
+                try:child.wait(timeout=30)
+                except sp.TimeoutExpired:
+                    try:
+                        status=hardware(False)
+                        print(json.dumps(dict(utc=time.time(),job=job,**status)),file=log,flush=True)
+                        assert status['free_space']>10*2**30
+                    except Exception:
+                        P('STOP').touch()
+                        child.wait()
+                        raise
+        if child.returncode:raise RuntimeError((job,child.returncode))
+        if P('STOP').exists():raise RuntimeError('STOP')
+        assert (out/'summary.json').exists()
 
 if __name__=='__main__':
     mode=sys.argv[1]
