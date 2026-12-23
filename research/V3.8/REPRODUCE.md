@@ -1,10 +1,8 @@
-# V3.8 复算、恢复与后续 V100 执行
+# V3.8 复算与恢复
 
-从 coder-v3.8 的干净目录开始。训练工作目录 W 必须独立于源码，所有大对象只在 W 创建。文章中的终点均为非正式 CPU 工程试跑，正式命令尚未在 V100 验证。当前下载不含权重、数据和认证信息。
+## 只用公开仓库
 
-## 仓库内复算
-
-CPU 使用 Python 3.12、PyTorch 2.14.1+cpu、NumPy。check38.py 只读取数字记录。生成的程序只能通过归档隔离器运行。
+从 coder-v3.8 的干净副本开始，使用 Python 3.12 和 NumPy。校验约需 1 GiB 临时空间，建议留 2 GiB。无需导入权重或执行预测代码。
 
 ~~~bash
 R=$(git rev-parse --show-toplevel)
@@ -12,103 +10,109 @@ V="$R/research/V3.8"
 cd "$V"
 sha256sum --quiet -c SHA256SUMS
 python3 -B check38.py
-OPENBLAS_NUM_THREADS=1 python3 -B check_core38.py
+python3 -B check_gpu38.py
 ~~~
 
-为全新复验在仓库之外或独立工作区内建立空 W。已按 V3.7 许可和复现说明取得 M 的目录含 manifest.json、vocab.json、parent.jsonl、more.jsonl。另需 V3.7 的三个 sets 文件，可在另一空目录用 scope.py 重建。下列命令均以 W 为当前目录，V 仍指本目录。
+check_gpu38.py 解包到独立临时目录，校验协议、清单、批次、确认封存、开发分档和请求顺序，依据每条已判分记录复算各表。仅最初的隔离判分需要运行生成代码。正式目录为 [gpu](gpu)，同名根目录 CSV 是前期 CPU 结果。每个 scored 文件包含原词元、代码、EOS、用例计数和判定。失败见证在 [cases.jsonl](gpu/cases.jsonl)，核对实际值时只使用原隔离器做两项单例等值测试。CPU 试跑细节参见[历史复现文档](CPU_REPRODUCE.md)，其中当时尚未完成 GPU 实验的说明已由本报告更新。
+
+## 持有私有资产时恢复
+
+在含 data、sets、jobs、outputs 的私有运行目录执行。下列命令对两个 CR 终点各核对一次端点与联合断点摘要、优化器步数、进度、随机状态、64 条原始生成。只使用信任的本次断点，先检查哈希。程序写入 restored-*.json，复查时使用独立运行目录挂接前述四个子目录。需要完整的 V3.6/src 和 V3.7/common.py 等依赖。
 
 ~~~bash
-mkdir -p "$W"
+export OMP_NUM_THREADS=3 OPENBLAS_NUM_THREADS=1
+python3 -B "$V/restore_gpu38.py" 8000000-D1-3811-CR cuda
+python3 -B "$V/restore_gpu38.py" 40000000-D1-3811-CR cuda
+~~~
+
+对未完成作业，核查上一次中断原因并保证 GPU 空闲，在原始受控运行目录用相同封存版本的 gate38.py run 恢复。保留原日志，启动时读取 resume.pt 内优化器、缩放、下一次 g、位置、步数与随机状态。数据发生器由种子和步数重建。已有 summary 的作业跳过。不要改变正式训练长度或复用已揭晓确认来筛选。
+
+## 独立重训
+
+训练环境为 V100 SXM2 16 GiB，Python 3.14，Torch 2.12.1+cu126，FP32。训练机缺 NumPy 的初始化警告保留在私有日志中，训练路径不依赖 NumPy。评测和统计在桌面使用 Python 3.12.3、bwrap、NumPy 和 CPU Torch。下文以相同的逻辑工作目录表示两端。同一台机器不能兼任时，在桌面做数据生成和判分，将相应的 sets、verified38.json、scored 目录同步到训练端。反向只取测量日志和预测，不传权重。隔离步骤用系统 Python 和归档最小只读根，禁止直接运行生成程序。命名空间自检失败应保留预测，等待隔离恢复。
+
+在仓库根目录提取冻结提交的源码。W、F 需预先指定为仓库外新的空目录的绝对路径。DATA_M、SETS37 分别指向按原许可核验的 M 目录、V3.7 划分。历史依赖应保留原布局。冻结程序会列举同目录所有 py 文件，因此重训和报告分别使用 S 和 V。
+
+~~~bash
+cd "$R"
+mkdir -p "$F" "$W"
+git archive c6ebfeb research/V3.6/src research/V3.6/protocol.json research/V3.7 research/V3.5/received/M/novel34.jsonl research/V3.8 | tar -xf - -C "$F"
+S="$F/research/V3.8"
 cd "$W"
 ln -s "$DATA_M" data
 ln -s "$SETS37" sets37
 export OMP_NUM_THREADS=3 OPENBLAS_NUM_THREADS=1
-python3 -B "$V/data38.py"
-cmp splits38.json "$V/splits38.json"
-python3 -ISB "$V/judge38.py" verify
-cmp verified38.json "$V/verified38.json"
-python3 -B "$V/audit38.py"
-python3 -B "$V/validate38.py" cpu
-python3 -B "$V/controls38.py" cpu
-python3 -B "$V/train38.py" cpu CR 3800 D1 16000 replay 2
-python3 -B "$V/train38.py" cpu CR 3800 D1 16000 replay
-python3 -B "$V/train38.py" cpu CR 3800 D1 16000 direct
-python3 -B "$V/replay38.py" replay direct
+python3 -B "$S/data38.py"
+cmp splits38.json "$S/splits38.json"
+python3 -ISB "$S/judge38.py" verify
+cmp verified38.json "$S/verified38.json"
+python3 -B "$S/audit38.py"
 ~~~
 
-隔离要求与 V3.7 相同，系统 Python 3.12、bwrap、只读最小根与独立网络命名空间。命名空间自检失败时停止判分。不要直接执行预测。参考核及训练代码仅需 PyTorch。GNU sha256sum 校验检查清单本身以外的文件。
-
-## CPU 工程复验
+先运行 GPU 验收。早期试跑在 9a0ca2f 上启动，正式提交加了图路径。未设 LB38_GRAPH 时使用普通训练。图测试子目录需要能找到 data 和 sets。
 
 ~~~bash
-OMP_NUM_THREADS=4 python3 -Bu "$V/pilot38.py" cpu 128 8 micro CR C2 C0 CJ T L G
-OMP_NUM_THREADS=6 python3 -Bu "$V/pilot38.py" cpu 800 16 pilot2 CR
-python3 -ISB "$V/judge38.py" score micro pilot
-python3 -ISB "$V/judge38.py" score pilot2 pilot
-python3 -B "$V/analyze38.py" pilot micro.csv micro
-OMP_NUM_THREADS=2 python3 -B "$V/probe38.py" micro/CR cpu probe-micro-CR narrow dev
-python3 -ISB "$V/judge38.py" score probe-micro-CR probe
-python3 -ISB "$V/witness38.py" probe-micro-CR narrow witness-micro.jsonl
-python3 -B "$V/analyze38.py" probe . probe-micro-CR
+unset LB38_GRAPH
+arms=(CR C2 C0 CJ T L G)
+python3 -B "$S/gate38.py" hardware
+python3 -B "$S/validate38.py" cuda
+python3 -B "$S/controls38.py" cuda
+python3 -B "$S/check_product38.py" cuda
+python3 -B "$S/pilot38.py" cuda 800 16 gpu-pilot "${arms[@]}"
+python3 -ISB "$S/judge38.py" score gpu-pilot pilot
+python3 -B "$S/gate38.py" calibrate "${arms[@]}"
+replay38_pair() {
+  python3 -B "$S/train38.py" cuda CR 3800 D1 64000 replay 7
+  python3 -B "$S/train38.py" cuda CR 3800 D1 64000 replay
+  python3 -B "$S/train38.py" cuda CR 3800 D1 64000 direct
+  python3 -B "$S/replay38.py" replay direct
+}
+replay38_pair
+mkdir graph-test
+cd graph-test
+ln -s ../data data
+ln -s ../sets sets
+export LB38_GRAPH=1
+python3 -B "$S/graph38.py" "${arms[@]}"
+python3 -B "$S/graph_prep38.py" "${arms[@]}"
+replay38_pair
+cd ..
 ~~~
 
-其他 Core 的训练窄集使用 2 线程，开发集用 3 线程，目录分别为 probe-micro-臂、probe-dev-臂。长试跑使用 probe-pilot。T/L/G 可调用 eval38.predict 生成 dev，目录 dev-臂。bench38.py 加 --quick 仅测两轮固定 B1/32 和 128 请求，供 CPU 通路检查。正式测速不加此开关。
-
-持有本轮私有目录时，可在空 W 仅挂接 M 和已校验的 sets，下面第二参数指向原始包含 CR/end.pt 的目录。程序先校验权重摘要，再在新进程复现 64 个输出并逐 token 核对。不同 PyTorch 构建可能出现舍入差异。pilot1 是中断日志，没有终点。pilot2 的 resume.pt 用于同参数未完成作业，切勿续训已完成终点。
+确认验收全部通过后冻结并执行。以下顺序与本次逻辑分档一致，命令串行以方便复验。原运行在 8M 诊断期间已生成完整延长名单并在 8M 测速后切换，诊断、测速按已完成文件跳过。
 
 ~~~bash
-OMP_NUM_THREADS=6 python3 -B "$V/restore38.py" pilot2 "$PRIVATE_PILOT2"
+python3 -B "$S/gate38.py" freeze ABC 8000000
+python3 -Bu "$S/gate38.py" run
+python3 -B "$S/stage38.py" decision
+python3 -ISB "$S/grade_stage38.py" outputs
+python3 -B "$S/extend38.py" record
+python3 -B "$S/stage38.py" diagnose
+python3 -B "$S/stage38.py" bench
 ~~~
 
-## V100 待执行部分
-
-在服务器独立 W 复用原有 PyTorch 环境与许可数据。先检查设备、时间、空间和隔离条件。若服务器缺少隔离器，保留原始输出，在已通过自检的桌面判分后把 scored 与 verified38.json 按原目录带回。只需同步源码及小型结果，不向仓库上传私有路径、权重和 M。以下提供分步入口，任何一步异常先查清原因，保留失败目录。
+仅在 decision.json 的 eligible 为真且资源足够时执行整个延长组。本次触发该组。
 
 ~~~bash
-python3 -B "$V/gate38.py" hardware
-python3 -B "$V/validate38.py" cuda
-python3 -B "$V/controls38.py" cuda
-python3 -B "$V/train38.py" cuda CR 3800 D1 64000 gpu-replay 7
-python3 -B "$V/train38.py" cuda CR 3800 D1 64000 gpu-replay
-python3 -B "$V/train38.py" cuda CR 3800 D1 64000 gpu-direct
-python3 -B "$V/replay38.py" gpu-replay gpu-direct
-python3 -Bu "$V/pilot38.py" cuda 800 16 gpu-pilot CR C2 C0 T L CJ G
-python3 -ISB "$V/judge38.py" score gpu-pilot pilot
-python3 -Bu "$V/gate38.py" calibrate CR C2 C0 T L CJ G
+python3 -B "$S/extend38.py" extend
+python3 -Bu "$S/gate38.py" run
+python3 -B "$S/stage38.py" diagnose
+python3 -B "$S/stage38.py" bench
 ~~~
 
-依据校准估时，按完整档位选择 A、AB、ABC，G 工程未就绪时可选 AJ、AJC。冻结前检查各臂梯度、EOS、实际通过和校准时间。清单要求入选臂长试跑在训练窄集全部过拟合。示例为 ABC，不代表已经获验收。STOP 文件在更新后触发保存和返回。长作业应在服务器本地受监控执行，检查温度、ECC 和磁盘，不依赖桌面长连接。若断线，先查日志和锁，再按原命令恢复。重放保留所有日志段，断点后的重复步骤按 step 仅计一次。
+只在预定名单全部落盘且开发阶段已结束时生成确认。seal 会复查全部批次、有效目标和代码，confirm 再次核对并按文件原子保存。后续版本应使用新的未揭晓划分。
 
 ~~~bash
-python3 -B "$V/gate38.py" freeze ABC 8000000
-python3 -Bu "$V/gate38.py" run
-python3 -Bu "$V/eval38.py" dev
+python3 -B "$S/eval38.py" seal
+python3 -B "$S/eval38.py" confirm
+python3 -ISB "$S/grade_stage38.py" outputs probes
+python3 -ISB "$S/throughput38.py" perf8000000
+python3 -ISB "$S/throughput38.py" perf40000000
+python3 -B "$S/analyze38.py" pilot pilotstats.csv gpu-pilot
+mkdir report
+python3 -ISB "$V/cases38.py" report/cases.jsonl
+python3 -B "$V/bundle38.py" bundle . report
+python3 -B "$V/bundle38.py" tables . report
 ~~~
 
-对每个 jobs/JOB 子目录，先给 outputs/JOB 判分，并在 Core 上跑 probe38.py。若考虑 D，在任何确认生成前按协议检查开发条件、整组可行性、另存 A 清单并锁定新的完整清单。当前 gate38.py 自动调度范围到 C，不自动决策或追加 D。以下操作会消耗确认集，只有正式任务到达锁定阶段才可执行。不可用 CPU 小试跑解封。
-
-~~~bash
-python3 -B "$V/eval38.py" seal
-python3 -Bu "$V/eval38.py" confirm
-for dir in outputs/*; do python3 -ISB "$V/judge38.py" score "$dir" full; done
-python3 -B "$V/analyze38.py" confirm . outputs
-mkdir perf
-for arm in CR C0 C2 T L CJ G; do
-  python3 -Bu "$V/bench38.py" "jobs/8000000-D1-3811-$arm" cuda "perf/bench-$arm.json"
-done
-python3 -ISB "$V/throughput38.py" perf
-~~~
-
-仅测验收通过并入选的臂。性能表需同时核对原始请求、输出长度和正确分子。正式结果应另附主比较、逐题失败及恢复证据，不能复用 CPU 表的分母。
-
-## 追加改名与 CPU 复测
-
-~~~bash
-cd "$W"
-OMP_NUM_THREADS=4 python3 -B "$V/edit38.py" pilot2/CR cpu-edits
-python3 -ISB "$V/judge38.py" score cpu-edits probe
-mkdir repeat
-OMP_NUM_THREADS=2 python3 -B "$V/cpu_repeat38.py"
-~~~
-
-公开的 evidence/edits 为上述 scored 内容。edit_summary38.py 在 V 下读取归档分数后重算 edits.csv。repeat.csv 为独立 CPU 复测，cpu_speed.csv 保留先前有并发负载的快速检查。运行目录中同名文件不要覆盖。
+bundle 接收显式白名单中的数值文件、批索引及生成物。原始计时、环境、内核版本和压缩库差异可能带来不同字节或速度，不应强行要求独立重训等于原运行。重新统计既有归档使用最上方 check_gpu38.py。重训不需要密码文件、SSH 配置或网络服务。
