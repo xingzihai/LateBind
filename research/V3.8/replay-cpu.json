@@ -1,0 +1,75 @@
+{
+  "steps": 5,
+  "device": "cpu",
+  "seen": 19177,
+  "answers": 8365,
+  "identical": true,
+  "trajectory": [
+    {
+      "step": 2,
+      "seen": 7775,
+      "g": 0.9437500000000001,
+      "dev_ce": 6.578309432319973
+    },
+    {
+      "step": 3,
+      "seen": 11452,
+      "g": 1.863,
+      "dev_ce": 6.45473977793818
+    },
+    {
+      "step": 4,
+      "seen": 15373,
+      "g": 2.0,
+      "dev_ce": 6.424654089886209
+    },
+    {
+      "step": 5,
+      "seen": 19177,
+      "g": 2.0,
+      "dev_ce": 6.393316517705503
+    }
+  ],
+  "batches": [
+    {
+      "step": 1,
+      "source": "oci",
+      "batch": "f34c5d611505824bfcdd6312943914e7fe6e54cebe9ae10a11a8d45a2f8e377f",
+      "ce": 7.855196475982666,
+      "grad": 2.5137321949005127,
+      "g": 0.0
+    },
+    {
+      "step": 2,
+      "source": "scope",
+      "batch": "601429b769e6275200ee71f0c9fb4573a5984af9aadf9889605f288f5e23ba31",
+      "ce": 7.515317440032959,
+      "grad": 7.2371296882629395,
+      "g": 0.0
+    },
+    {
+      "step": 3,
+      "source": "phrases",
+      "batch": "780073ddca41222180ca643504bb278ef1fdb7d2899ef2eeda13a7f7ee7a0630",
+      "ce": 7.409614562988281,
+      "grad": 6.557467460632324,
+      "g": 0.9437500000000001
+    },
+    {
+      "step": 4,
+      "source": "strides",
+      "batch": "228adb9e8b3b8aae50a7491eba295d8dcaf76dce414bdc6fd4cf261d3a089256",
+      "ce": 7.140115737915039,
+      "grad": 5.925783157348633,
+      "g": 1.863
+    },
+    {
+      "step": 5,
+      "source": "educational",
+      "batch": "ba0bccb6459cf661db55efeceefba9f31720337b1a204137a056d622d30242f0",
+      "ce": 7.2079315185546875,
+      "grad": 2.810683488845825,
+      "g": 2.0
+    }
+  ]
+}

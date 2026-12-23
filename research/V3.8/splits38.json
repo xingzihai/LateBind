@@ -1,0 +1,95 @@
+{
+  "train": {
+    "rows": 16384,
+    "sha256": "77869ebfbd9ddc7724224039ad8352efe008af0dd2d82e551600208da2c0ed2b",
+    "stats": {
+      "pieces": 743844,
+      "byte_fallback": 171632,
+      "split": 85616,
+      "prompt_tokens": 1296004,
+      "input_tokens": 2058588,
+      "position_y_correct_0": 8192,
+      "position_y_correct_1": 8192,
+      "position_y_correct_2": 8192,
+      "position_y_correct_3": 8192,
+      "position_y_correct_4": 8192,
+      "position_y_correct_5": 8192,
+      "style_0": 4096,
+      "same_bag_length": 8192,
+      "style_1": 4096,
+      "style_2": 4096,
+      "style_3": 4096
+    },
+    "rejects": {
+      "behavior": 1611
+    },
+    "unique": {
+      "behavior": 4096,
+      "text": 16384,
+      "prompt": 16384,
+      "ast": 4096
+    }
+  },
+  "D0": {
+    "rows": 16384,
+    "sha256": "821c5d0b12724012d744a4aca45d06ca763e885f8941bf3ae7d01fdb96fe3207"
+  },
+  "dev": {
+    "rows": 512,
+    "sha256": "2474ff43262085345112d6b86d4eb25ba504bfee0b29286b22518896991ca9ac",
+    "stats": {
+      "pieces": 23860,
+      "byte_fallback": 6216,
+      "split": 3400,
+      "prompt_tokens": 45252,
+      "input_tokens": 69244,
+      "position_y_correct_0": 256,
+      "position_y_correct_1": 256,
+      "position_y_correct_2": 256,
+      "position_y_correct_3": 256,
+      "position_y_correct_4": 256,
+      "position_y_correct_5": 256,
+      "same_bag_length": 256
+    },
+    "rejects": {
+      "behavior": 938
+    },
+    "unique": {
+      "behavior": 128,
+      "text": 512,
+      "prompt": 512,
+      "ast": 128
+    }
+  },
+  "extra": {
+    "rows": 1536,
+    "sha256": "ecca559b2348b60bb5d45c6d04d2a0e51ac6a8eebfa27c235033c1c5f013bea1"
+  },
+  "confirm": {
+    "rows": 2048,
+    "sha256": "1afb6acc641d590e103a112416357ed7a697ae048d3bd63f293561521be12920",
+    "stats": {
+      "pieces": 99008,
+      "byte_fallback": 23504,
+      "split": 12240,
+      "prompt_tokens": 176480,
+      "input_tokens": 274080,
+      "position_y_correct_0": 1024,
+      "position_y_correct_1": 1024,
+      "position_y_correct_2": 1024,
+      "position_y_correct_3": 1024,
+      "position_y_correct_4": 1024,
+      "position_y_correct_5": 1024,
+      "same_bag_length": 1024
+    },
+    "rejects": {
+      "behavior": 5806
+    },
+    "unique": {
+      "behavior": 512,
+      "text": 2048,
+      "prompt": 2048,
+      "ast": 512
+    }
+  }
+}

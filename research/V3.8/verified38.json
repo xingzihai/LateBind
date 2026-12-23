@@ -1,0 +1,14 @@
+{
+  "train": {
+    "references": 4096,
+    "opposite_fails": 4096
+  },
+  "dev": {
+    "references": 128,
+    "opposite_fails": 128
+  },
+  "confirm": {
+    "references": 512,
+    "opposite_fails": 512
+  }
+}

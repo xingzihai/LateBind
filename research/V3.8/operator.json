@@ -1,0 +1,28 @@
+[
+  {
+    "g": 0.0,
+    "before": [
+      0,
+      1
+    ],
+    "after": [
+      2,
+      1
+    ],
+    "old_component": 0.0,
+    "other_loss": 0.0
+  },
+  {
+    "g": 2.0,
+    "before": [
+      0,
+      1
+    ],
+    "after": [
+      2,
+      1
+    ],
+    "old_component": 0.0,
+    "other_loss": 0.0
+  }
+]
