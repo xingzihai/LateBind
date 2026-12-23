@@ -1,0 +1,2 @@
+Exploratory, synthetic generator. After pilot (seed 107) and exploratory tuning (seed 362), before running panel.
+Main contrast: pre24 minus core24 on post-edit 16/16 accuracy, 4x4 latent grid, clean first insertions, both query and edit noise .60. 12 data/basis seeds x 48 episodes. Report 95% paired t interval over 12 means; these are NOT trained LM seeds. Other comparisons descriptive. Explicitly compare equal state (96 address channels and 64-key cache) and separate editing vs reading. Do not discard failure regimes.
