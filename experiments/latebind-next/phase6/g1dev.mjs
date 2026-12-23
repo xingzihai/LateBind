@@ -45,7 +45,15 @@ const analyze=(D,G)=>{
      geo.push(rec)
    }
  }
- return {rows,geo,facts,sensitivity}
+   const early=[]
+  for(const arm of ['R0','R100'])for(const step of [128,256,384,512]){
+    const g=select(G,{arm,step}),y=g.map(v=>select(G,{model:v.model,step:512})[0].rect4)
+    const r={arm,step,units:g.length}
+    for(const k of ['rect4','joint_positive','joint_margin','start_query_same_last','start_q_pr','start_k_pr'])r[k]=round(corr(metric(g,k),y))
+    r.drops=g.filter((v,i)=>v.rect4>y[i]).length
+    early.push(r)
+  }
+  return {rows,geo,facts,sensitivity,early}
 };
 const csv=(a)=>[Object.keys(a[0]),...a.map(x=>Object.values(x))].map(x=>x.join(',')).join('\n')+'\n';
 const path=n=>new URL('./reports/'+n+'.csv',import.meta.url);
