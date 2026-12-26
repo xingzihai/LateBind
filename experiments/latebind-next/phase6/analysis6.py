@@ -36,8 +36,8 @@ def matched():
     variables=['pool','corpus','g','init','order']
     rec=[]
     for p in ['rect4','last','reverse','first','diff']:
-        for a in sorted(set(r['arm'] for r in main)):
-            sub=[r for r in main if r['panel']==p and r['arm']==a]
+        for a in sorted(set(r['arm'] for r in main))+['Q0']:
+            sub=[r for r in main if r['panel']==p and (r['arm']==a or (a=='Q0' and r['arm']=='R0' and r['g']==r['corpus']=='1'))]
             for v in variables:
                 block=defaultdict(dict)
                 for r in sub:block[tuple(r[z] for z in variables if z!=v)][int(r[v])]=int(r['all'])
