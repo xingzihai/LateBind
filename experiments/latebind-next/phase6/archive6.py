@@ -109,6 +109,7 @@ def service():
     while not (OUT/'stop-spool').exists():
         for d in sorted(OUT.glob('G*/done.json')):
             n=d.parent.name
+            if (d.parent/'installed').exists():continue
             reclaim(n)
             if not (OUT/n/'reclaimed').exists() and shutil.disk_usage(private).free>480*2**20 and len(list(private.glob('*.zip')))<3:package(n)
         time.sleep(8)

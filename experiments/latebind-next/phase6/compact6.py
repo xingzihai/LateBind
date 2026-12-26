@@ -5,10 +5,10 @@ def put(src,dst):
     if dst.exists():assert digest(src)==digest(dst),dst.name
     else:atomic(dst,src.read_bytes())
 def ingest(src):
-    m=re.fullmatch(r'LB6(B?)-(Data|G[12]C[12]P[12]I(?:61|73)O[12]-(?:P|testP|R0|R100|R25|R50|R75|Q1|Q2))\.zip',src.name)
+    m=re.fullmatch(r'LB6([BC]?)-(Data|G[12]C[12]P[12]I(?:61|73)O[12]-(?:P|testP|R0|R100|R25|R50|R75|Q1|Q2))\.zip',src.name)
     assert m,src.name
     edition,n=m.groups()
-    if n!='Data' and n.startswith('G2') and n.endswith('-P'):
+    if n!='Data' and n.startswith('G2') and n.endswith(('-P','-testP')):
         assert edition=='B','choose G2 prefixes from the complete B series'
     verify_lock()
     with TemporaryDirectory(dir=OUT) as td:
@@ -24,14 +24,15 @@ def ingest(src):
                 put(f,OUT/f.name)
         else:
             cp=tmp/'cache'/n
-            unpack(n,cp,not n.endswith('-P'))
-            fn='resume.npz' if n.endswith('-P') else 'model.npz'
+            unpack(n,cp,not n.endswith(('-P','-testP')))
+            fn='resume.npz' if n.endswith(('-P','-testP')) else 'model.npz'
             put(cp/fn,CACHE/n/fn)
             log=tmp/(n+'.log')
             put(log,OUT/log.name)
             for f in (tmp/n).glob('*.json'):
                 if f.name!='done.json':put(f,OUT/n/f.name)
             assert readj(tmp/n/'done.json')['name']==n
+            atomic(OUT/n/'installed',b'compact')
             put(tmp/n/'done.json',OUT/n/'done.json')
     print('checked',n,flush=True)
 if __name__=='__main__':
