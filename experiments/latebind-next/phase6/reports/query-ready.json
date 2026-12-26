@@ -1,0 +1,54 @@
+{
+  "baselines": 160,
+  "check": {
+    "finite_difference": 1.0580568634726333e-08,
+    "source": "341d9e19c1558f26cde42f771f32b37cf79bc6a4d0a3d9b05c6929b00a0f655b",
+    "train": [
+      {
+        "length": 9,
+        "n": 8192,
+        "neutral": 2,
+        "pool": 1
+      },
+      {
+        "length": 9,
+        "n": 8192,
+        "neutral": 2,
+        "pool": 2
+      }
+    ]
+  },
+  "gate": {
+    "failed": 3298,
+    "orders": [
+      0.8394775390625,
+      0.7579345703125
+    ],
+    "pools_fit": [
+      0.999267578125,
+      0.9971923828125
+    ],
+    "rank_failed": 3240,
+    "rect4": 0.7987060546875,
+    "triggered": true,
+    "underfit": []
+  },
+  "new": [
+    "G1C1P1I61O1-Q1",
+    "G1C1P1I61O1-Q2",
+    "G1C1P1I61O2-Q1",
+    "G1C1P1I61O2-Q2",
+    "G1C1P1I73O1-Q1",
+    "G1C1P1I73O1-Q2",
+    "G1C1P1I73O2-Q1",
+    "G1C1P1I73O2-Q2",
+    "G1C1P2I61O1-Q1",
+    "G1C1P2I61O1-Q2",
+    "G1C1P2I61O2-Q1",
+    "G1C1P2I61O2-Q2",
+    "G1C1P2I73O1-Q1",
+    "G1C1P2I73O1-Q2",
+    "G1C1P2I73O2-Q1",
+    "G1C1P2I73O2-Q2"
+  ]
+}
