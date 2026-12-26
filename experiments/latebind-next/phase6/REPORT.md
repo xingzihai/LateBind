@@ -1,4 +1,4 @@
-**已完成三臂各 32 格，合计 96 个开发终点。R25/R75 配对续跑入口为 `python phase6/wave6.py R25,R75 6 11 12 21 22`。查询与内部确认尚未运行。**
+**已完成五种比例各 32 格，共 160 个基础模型的开发统计。[五臂报告](MIX-REPORT.md)。重建并核验 G1 基线后运行 `python phase6/qstart6.py 6`。尚未确认。**
 
 # LateBind-Next 7M Phase VI 研究报告
 
