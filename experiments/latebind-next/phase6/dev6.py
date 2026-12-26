@@ -89,7 +89,7 @@ def dev(ns):
         extra=sum(r.get('extra_positions',0) for r in hist)
         timing.append(dict(**fac(n),fit=fit,fit_n=512,seconds=t['seconds'],rss_kib=t['rss'],
           extra_positions=extra,total_positions=1638400+extra,total_positions_per_second=(1638400+extra)/t['seconds'],
-          positions_per_second=1638400/t['seconds'],incremental_seconds=sum(r['seconds'] for r in hist[128:])))
+          positions_per_second=1638400/t['seconds'],incremental_seconds=sum(r['seconds'] for r in hist[0 if a.startswith('Q') else 128:])))
         for j in range(0,512,16):
             block=hist[j:j+16]
             tr.append(dict(model=n,through=j+16,loss=avg(r['loss'] for r in block),gradient=avg(r['gn'] for r in block),lr_end=block[-1]['lr'],seconds=sum(r['seconds'] for r in block)))
