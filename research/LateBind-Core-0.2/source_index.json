@@ -1,0 +1,172 @@
+[
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/DATA.md",
+    "sha": "289d90cc0dc119862d6cabd6c1178f38c9ae7ace"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/DETAIL.md",
+    "sha": "bb04cee1db1b27e01f9c9fec7d8735eedc7dc256"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/HANDOFF.md",
+    "sha": "0e864632ecc531fb706e4a51d99941e79355f793"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/METHODS.md",
+    "sha": "be47a7c3db51031c71d67748a03a1096fb9154b3"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/OPEN_QUESTIONS.md",
+    "sha": "63a9892a4668d422981ada96068758dd73ece380"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/README.md",
+    "sha": "3071f9013ef6d17b6e4db9b87425f8e477841be0"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/REPORT.md",
+    "sha": "22738f8d9a0c0a92ec70aaff40a31aa14f9f3b3d"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/REPRODUCE.md",
+    "sha": "2e663453b1cde2f74d78b030ea7a3c7669e47253"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/SPEED.md",
+    "sha": "275735a1b9ff2f1046d4a350b6bc38dcc246e166"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/architecture_configs.json",
+    "sha": "0a4c87b48193307751cbda6c83de6a15da85c7a7"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/data_statistics.json",
+    "sha": "bb325ab6cb0672d8ffec25fedbb499d37997cc23"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/eval_groups.csv",
+    "sha": "f447d56f98a3050bdd808ff6558526d294cc665d"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/evaluation_metrics.csv",
+    "sha": "65c8f262792f290d8ed8421d92a173ac3278004b"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/experiment_summary.json",
+    "sha": "699b640d7cbfee41f07d90e62beb9d295e076fab"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/heldout_nll.json",
+    "sha": "5248841e8aff716011cce945e039e283b251cd06"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/inference_benchmarks.csv",
+    "sha": "91c57c105cacb6962a8aa10976fef1f6a6eb84e1"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/learning.csv",
+    "sha": "1ca42235d9bcf5feb12bb2ef0a620349e787a9ad"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/learning.png",
+    "sha": "79279a09e714e37f050bf9085f06dc3058839871"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/paired_comparisons.csv",
+    "sha": "3ec1f27f5b5f179e8d0592221fb88ce5a062b021"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/pool.png",
+    "sha": "26061d32e9256ed58c8e4bab3a5d642b17a5ca1d"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/repo.png",
+    "sha": "464a6548f127528220272feff885e3fb060a5030"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/source_exposure.csv",
+    "sha": "61bb8ecc66d3f8b0f0968a179484a56ca427787d"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/train_groups.csv",
+    "sha": "5b7cd0b842ae4c33673deb248303c8be82cd0dea"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/training_metrics.csv",
+    "sha": "a2270104119d3c08e5edbbcbbd48de379b3ad171"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/verify.py",
+    "sha": "e7a789355ed72bcfbb767bc90faf310328337970"
+  },
+  {
+    "commit": "9dd763a735cb42a87fa141132f2250bec08fd796",
+    "path": "research/V100-72h-results/SHA256SUMS",
+    "sha": "97945ef2bb38999e7895eae063ce318f6c5e0c6c"
+  },
+  {
+    "commit": "31c498675f5cc1926041971eda55d9cca5d27ff1",
+    "path": "research/V100-72h/README.md",
+    "sha": "0dcb771012d5f79fbe8019d9b2136502394de375"
+  },
+  {
+    "commit": "31c498675f5cc1926041971eda55d9cca5d27ff1",
+    "path": "research/V100-72h/LateBind-V100-72h.md",
+    "sha": "d412ea41974b92159462974d9a718f11b68c5ffb"
+  },
+  {
+    "commit": "d31633eb2f6f78cab8c4197323469d038463fd75",
+    "path": "research/V3.8/core38.py",
+    "sha": "fa949f6f68edabb2d0dc34d15b47e074171f8d35"
+  },
+  {
+    "commit": "d31633eb2f6f78cab8c4197323469d038463fd75",
+    "path": "research/V3.8/delta38.py",
+    "sha": "b793984f5bf4fcaa778724921e9edaeb5680deb1"
+  },
+  {
+    "commit": "d31633eb2f6f78cab8c4197323469d038463fd75",
+    "path": "research/V3.8/REPORT.md",
+    "sha": "365f6eb7c16e92f7ea33ed96e2fa917e67c84df4"
+  },
+  {
+    "commit": "d31633eb2f6f78cab8c4197323469d038463fd75",
+    "path": "research/V3.8/HANDOFF.md",
+    "sha": "4263f9ded88e9f6fba84b69f9e9e1121ac1472bf"
+  },
+  {
+    "commit": "d31633eb2f6f78cab8c4197323469d038463fd75",
+    "path": "research/V3.8/bench38.py",
+    "sha": "9a278ca92869e8fcb75302e3ba744a4a9587fa46"
+  },
+  {
+    "commit": "d31633eb2f6f78cab8c4197323469d038463fd75",
+    "path": "research/V3.6/src/LateBind-Coder-V3/binding32.py",
+    "sha": "817b6ae3f017f39d260449d09b44ffd25932fa6a"
+  }
+]
