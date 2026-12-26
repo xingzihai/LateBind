@@ -1,3 +1,5 @@
+> 历史执行记录。当前研究已冻结并完成唯一确认。请使用 [最终复算说明](REPRODUCE.md)，不要再次运行下文的冻结和确认命令。
+
 # Phase VI 续跑、恢复与封存
 
 起点为 research/latebind-next 的 c76a6da894f3a13efed4cc568983efb0e9db0b85。仅云端 CPU，Python 3.12、NumPy 2.3.5。保持原 [训练锁](reports/lock.json) 和 [预登记](PROTOCOL.md)。所有命令从 experiments/latebind-next 执行，先按 [复现说明](REPRODUCE.md) 的运行配置设置目录、单线程变量与 original 备份。原首格前缀复跑已登记，不重复计样。
