@@ -1,0 +1,130 @@
+{
+ "audit": {
+  "test_csn": {
+   "count": 3000,
+   "n": 811082,
+   "y": 494413,
+   "licenses": {
+    "mit": 955,
+    "apache-2.0": 1200,
+    "bsd-3-clause": 644,
+    "bsd-2-clause": 169,
+    "isc": 32
+   },
+   "repos": 72,
+   "length_p50_p95_max": [
+    253.0,
+    474,
+    512
+   ]
+  },
+  "dev_csn": {
+   "count": 128,
+   "n": 38272,
+   "y": 17281,
+   "licenses": {
+    "mit": 128
+   },
+   "repos": 2,
+   "length_p50_p95_max": [
+    293.0,
+    473,
+    504
+   ]
+  },
+  "train_csn": {
+   "count": 75431,
+   "n": 19452753,
+   "y": 11802768,
+   "licenses": {
+    "mit": 33850,
+    "bsd-3-clause": 13047,
+    "apache-2.0": 23846,
+    "bsd-2-clause": 4221,
+    "isc": 467
+   },
+   "repos": 2170,
+   "length_p50_p95_max": [
+    240,
+    467,
+    512
+   ]
+  },
+  "train_cp": {
+   "count": 245686,
+   "n": 60547271,
+   "y": 37897059,
+   "licenses": {
+    "bsd-3-clause": 53089,
+    "mit": 123893,
+    "apache-2.0": 54712,
+    "bsd-2-clause": 12259,
+    "isc": 1733
+   },
+   "repos": 44452,
+   "length_p50_p95_max": [
+    228.0,
+    467,
+    512
+   ]
+  },
+  "train": {
+   "content": 79036673,
+   "byte_tokens": 64857285
+  },
+  "dev": {
+   "content": 37888,
+   "byte_tokens": 30579
+  },
+  "test": {
+   "content": 802082,
+   "byte_tokens": 664138
+  },
+  "train_dev": {
+   "repo": 0,
+   "family": 0,
+   "hash": 0
+  },
+  "train_test": {
+   "repo": 0,
+   "family": 0,
+   "hash": 0
+  },
+  "dev_test": {
+   "repo": 0,
+   "family": 0,
+   "hash": 0
+  }
+ },
+ "frozen": {
+  "stage": 36,
+  "test": 3000,
+  "dev": 128,
+  "U": 80000024,
+  "answers": 49699827,
+  "functions": 321117,
+  "bytes_fallback": 64857285,
+  "train": 321117,
+  "counts": {
+   "M_oci": 1707404,
+   "old_rows": 255250,
+   "old_parsed": 255250,
+   "M_mix": 3319008,
+   "M_mbpp": 31104,
+   "M_pairs": 42964,
+   "M_strides": 534528,
+   "M_educational": 1746350,
+   "M_wording": 2064508,
+   "M_parts": 39210,
+   "M_newdata": 409077,
+   "M_phrases": 3480340,
+   "M_compose": 68722,
+   "M_external34": 466583,
+   "duplicate": 257564,
+   "no_license": 295617,
+   "invalid": 155529
+  },
+  "D": 160000000,
+  "d": 160000000
+ }
+}
