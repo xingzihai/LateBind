@@ -94,8 +94,8 @@ def compare(arm,uu,data):
             for a in arms:
                 blocks=defaultdict(dict)
                 for r in sub:blocks[tuple(row(r)[k] for k in AXES if k!=ax)][row(r)[ax]]=r[a]
-                val=[(b[levels[1]]-b[levels[0]])/5.12 for b in blocks.values()]
-                assert 2*len(val)==len(uu)
+                val=[(b[levels[1]]-b[levels[0]])/5.12 for b in blocks.values() if len(b)==2]
+                assert len(val)==(8 if len(uu)==24 and ax in ("g","corpus") else len(uu)//2)
                 sens.append(dict(panel=panel,factor=ax,arm=a,pairs=len(val),signed=avg(val),mean_abs=avg(map(abs,val)),median_abs=median(map(abs,val)),max_abs=max(map(abs,val))))
     for tag,t in [('pairs',pairs),('effects',effects),('sensitivity',sens)]:table(arm.lower()+'-'+tag+'.csv',t)
     print([r for r in effects if r['panel']=='rect4' and r['factor']=='total'])

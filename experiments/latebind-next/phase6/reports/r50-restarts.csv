@@ -1,0 +1,6 @@
+model,resumed_from,last_checkpoint,repeated_logged_steps,logged_losses_match,logical_steps
+G2C1P1I73O1-R50,384,512,400 416,True,512
+G2C1P1I73O2-R50,384,512,400 416,True,512
+G2C1P2I61O1-R50,384,512,400,True,512
+G2C1P2I61O2-R50,384,512,400 416 432,True,512
+G2C1P2I73O2-R50,256,512,,True,512
