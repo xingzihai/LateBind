@@ -1,0 +1,3 @@
+unit,arm,step,state_equal,record_equal,seconds
+G2C1P1I61O1,R0,129,True,True,3.0894730659999823
+G2C1P1I61O1,R100,129,True,True,3.2005732640000133

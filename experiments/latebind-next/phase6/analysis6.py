@@ -5,7 +5,7 @@ def association(x,y):
     if not len(x) or np.std(x)==0 or np.std(y)==0:return ''
     return float(np.corrcoef(x,y)[0,1])
 def geometry():
-    geom=rows(REP/'geometry.csv')
+    geom=rows(REP/'closure-geometry.csv')
     def expand(r):
         a={k:float(v) for k,v in r.items() if k not in ('model','arm') and v}
         for l in ['start','end']:
